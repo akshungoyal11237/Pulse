@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T18:21:04.007945+00:00",
- "prices_generated": "2026-11-28T19:27:27.531976+00:00",
+ "generated": "2026-11-29T09:10:29.875334+00:00",
+ "prices_generated": "2026-11-29T09:10:29.875334+00:00",
  "ai": "gemini",
- "pulse": null,
+ "pulse": "Indian markets saw a decline today as investors exercised caution amid shifting crude oil sourcing strategies and broader skepticism ahead of upcoming policy decisions. Conversely, US markets rallied strongly as investors reacted to positive sentiment in the tech sector. Meanwhile, precious metals like gold and silver experienced significant price jumps, possibly driven by investors seeking safety ahead of the upcoming US Federal Reserve meeting.",
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -253,12 +253,11 @@
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 59278.2305,
-   "change": -588.1406,
-   "pct": -0.98,
-   "pct_1m": -27.06,
+   "price": 58708.5,
+   "change": -612.9219,
+   "pct": -1.03,
+   "pct_1m": -24.52,
    "spark": [
-    81267.5859,
     77775.1094,
     77198.2109,
     77434.75,
@@ -289,19 +288,19 @@
     60378.1992,
     60494.7109,
     59866.3711,
-    59278.2305
+    59321.4219,
+    58708.5
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1644.49,
-   "change": -16.5933,
-   "pct": -1.0,
-   "pct_1m": -30.25,
+   "price": 1625.24,
+   "change": -20.751,
+   "pct": -1.26,
+   "pct_1m": -27.75,
    "spark": [
-    2357.624,
     2249.4983,
     2241.0544,
     2252.7478,
@@ -332,19 +331,19 @@
     1690.769,
     1687.7418,
     1661.0833,
-    1644.49
+    1645.991,
+    1625.24
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 70.39,
-   "change": -1.1903,
-   "pct": -1.66,
-   "pct_1m": -31.2,
+   "price": 69.83,
+   "change": -0.6283,
+   "pct": -0.89,
+   "pct_1m": -26.88,
    "spark": [
-    102.3075,
     95.4941,
     96.2188,
     95.3482,
@@ -375,9 +374,10 @@
     70.3932,
     70.9328,
     71.5803,
-    70.39
+    70.4583,
+    69.83
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
@@ -413,7 +413,7 @@
     92.4499,
     92.99
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
@@ -449,7 +449,7 @@
     101.342,
     101.6567
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
@@ -520,17 +520,16 @@
     121.1632,
     121.7704
    ],
-   "asof": "2026-11-28"
+   "asof": "2026-11-29"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3639.6001,
-   "change": 103.8,
-   "pct": 2.94,
-   "pct_1m": -10.17,
+   "price": 3668.5,
+   "change": 132.7,
+   "pct": 3.75,
+   "pct_1m": -9.0,
    "spark": [
-    4051.6001,
     4031.3999,
     3898.8999,
     3969.6001,
@@ -551,19 +550,18 @@
     3651.3999,
     3561.8999,
     3535.8,
-    3639.6001
+    3668.5
    ],
    "asof": "2026-11-27"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 43.167,
-   "change": 3.115,
-   "pct": 7.78,
-   "pct_1m": -19.25,
+   "price": 43.702,
+   "change": 3.65,
+   "pct": 9.11,
+   "pct_1m": -16.27,
    "spark": [
-    53.457,
     52.191,
     49.097,
     50.72,
@@ -584,7 +582,7 @@
     43.147,
     40.76,
     40.052,
-    43.167
+    43.702
    ],
    "asof": "2026-11-27"
   },
@@ -594,9 +592,8 @@
    "price": 83.08,
    "change": -0.6,
    "pct": -0.72,
-   "pct_1m": -19.17,
+   "pct_1m": -18.55,
    "spark": [
-    102.78,
     102.0,
     104.12,
     96.46,
@@ -624,12 +621,11 @@
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 95.44,
-   "change": 0.83,
-   "pct": 0.88,
-   "pct_1m": -17.24,
+   "price": 90.84,
+   "change": -3.77,
+   "pct": -3.98,
+   "pct_1m": -20.93,
    "spark": [
-    115.32,
     114.88,
     117.64,
     104.77,
@@ -650,7 +646,7 @@
     89.37,
     91.4,
     94.61,
-    95.44
+    90.84
    ],
    "asof": "2026-11-27"
   },
@@ -975,322 +971,248 @@
    "label": "India",
    "articles": [
     {
-     "id": "2943798c7f59",
-     "title": "7 women among 8 killed after vehicle falls into 300-metre gorge in Uttarakhand",
-     "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-accident-death-toll-updates/article71755407.ece",
+     "id": "c9c9dae4795d",
+     "title": "For the first time, two women cadets top their streams at NDA",
+     "link": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T17:09:53+00:00",
-     "summary": "Eight people, including seven women, were killed when their vehicle plunged into a 300-meter gorge in Uttarakhand's Pauri district.",
-     "explain": "A gorge is a narrow, deep valley between hills or mountains. In this context, the accident highlights the inherent dangers of traveling on treacherous mountain roads, where a single loss of control can lead to fatal drops.",
-     "related": [
-      {
-       "date": "2026-10-25",
-       "title": "One killed as off-road vehicle plunges into gorge at Kakkadampoyil in Keralam’s Kozhikode",
-       "link": "https://www.thehindu.com/news/national/kerala/one-killed-as-off-road-vehicle-plunges-into-gorge-at-kakkadampoyil-in-keralams-kozhikode/article71624454.ece",
-       "source": "India Latest News: Top National Headline"
-      }
-     ],
-     "story": {
-      "id": "india-uttarakhand-fatal-road-accident",
-      "title": "Uttarakhand Fatal Road Accident",
-      "so_far": "Road accidents in the mountainous terrain of Uttarakhand are a recurring concern due to narrow roads, steep cliffs, and frequent landslides. Local authorities rely on the SDRF for rapid response and rescue efforts in these remote, high-altitude regions.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "A tragic vehicle crash in Pauri district resulted in eight fatalities, prompting a recovery operation by local police and the State Disaster Response Force (SDRF).",
-        "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-accident-death-toll-updates/article71755407.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "6d080fe21b2c",
-     "title": "INDIA bloc to oppose delimitation Bills; Rahul warns of 'murder' of democracy",
-     "link": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T16:40:18+00:00",
-     "summary": "The INDIA bloc has united to oppose the government's upcoming delimitation bills, which they argue threaten democratic representation.",
-     "explain": "Delimitation is the act of redrawing the boundaries of Parliamentary and Assembly constituencies to ensure each vote has similar weight. The Opposition fears these specific bills may alter the balance of power in the Presidential electoral college and disproportionately affect southern states, potentially diluting their political voice.",
+     "published": "2026-11-29T07:03:36+00:00",
+     "summary": "Two women cadets have achieved top positions in the National Defence Academy (NDA) academic streams for the first time.",
+     "explain": "The NDA is the military academy where cadets are trained before entering the Army, Navy, or Air Force. This milestone is significant because it highlights the increasing success and integration of women in India's military ranks in a traditionally male-led institution.",
      "related": [],
      "story": {
-      "id": "india-opposition-to-delimitation-bills",
-      "title": "Opposition to Delimitation Bills",
-      "so_far": "Delimitation is the process of redrawing electoral boundaries to reflect population changes. It is a politically sensitive issue in India because it impacts the number of seats states hold in the parliament, often leading to tensions between northern and southern states regarding political influence.",
+      "id": "india-women-cadets-excel-at-nda",
+      "title": "Women Cadets Excel at NDA",
+      "so_far": "The National Defence Academy (NDA) is a premier training institution for the Indian Armed Forces. Historically male-dominated, the institution began opening its doors to women cadets in 2021 following a Supreme Court directive, marking a significant shift in India's military training and gender inclusivity.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Opposition leaders, led by Rahul Gandhi and Mallikarjun Kharge, are organizing a national campaign and reaching out to allies to stall the new delimitation and constitutional amendment bills.",
-        "link": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Mallikarjun Kharge compared the potential consequences of the government's move to political structures in China, intensifying the rhetoric against the legislative proposal.",
-        "link": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "The proposed 132nd Amendment Bill and Delimitation (Second) Bill could shift the value of MP and MLA votes in the Presidential election, raising concerns about the future balance of power between different government houses.",
-        "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Congress is actively lobbying Chief Ministers of southern states to publicly oppose the delimitation exercise, describing the proposed policy as 'divisive.'",
-        "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
+        "date": "2026-11-29",
+        "text": "Two women cadets have achieved top positions in the National Defence Academy (NDA) academic streams for the first time.",
+        "link": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "49c7484015e2",
-     "title": "\"Threat To Democracy\": INDIA Bloc To Oppose Delimitation Move",
-     "link": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
+     "id": "280caba625bd",
+     "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
+     "link": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:37:44+00:00",
+     "summary": "Former Vice-President Jagdeep Dhankhar is moving to a temporary apartment in Delhi while awaiting his official government accommodation.",
+     "explain": "When high-ranking officials retire in India, the government provides specific housing entitlements. The delay in his official accommodation has necessitated a temporary move to an apartment in Delhi.",
+     "related": [],
+     "story": {
+      "id": "india-former-vp-residence-relocation",
+      "title": "Former VP Residence Relocation",
+      "so_far": "Jagdeep Dhankhar served as the 14th Vice President of India. He resigned from his post on July 21, 2025, citing health concerns, more than a year before the current reports of his residence transition.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Former Vice-President Jagdeep Dhankhar is moving to a temporary apartment in Delhi while awaiting his official government accommodation.",
+        "link": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "95d93c7cce1c",
+     "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:37:38+00:00",
+     "summary": "The INDIA bloc is actively debating its stance on the upcoming Delimitation Bill, with leaders travelling to meet regional allies to discuss representation concerns.",
+     "explain": "The Delimitation Bill is a legislative effort to reorganize electoral districts. Opposition parties, particularly those representing southern and eastern states, worry that using older census data or current population growth trends could reduce their states' political influence and representation in the national parliament.",
+     "related": [],
+     "story": {
+      "id": "india-parliamentary-delimitation-bill-debate",
+      "title": "Parliamentary Delimitation Bill Debate",
+      "so_far": "Delimitation is the process of redrawing the boundaries of Lok Sabha (Parliament) and state legislative assembly constituencies. It is based on census data and aims to ensure fair representation according to population changes. The proposed bill has become a point of contention regarding which census year should serve as the baseline.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "The INDIA bloc is actively debating its stance on the upcoming Delimitation Bill, with leaders travelling to meet regional allies to discuss representation concerns.",
+        "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "796ee165a36f",
+     "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
+     "link": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:36:28+00:00",
+     "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minor",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "0815f5a072fb",
+     "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+     "link": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:34:53+00:00",
+     "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "48c357fbb1ca",
+     "title": "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:29:24+00:00",
+     "summary": "It was stated that top leaders of INDIA bloc will be making a last minute effort to persuade DMK to vote agaisnt the Delimitation Bill",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "d24d0102edfb",
+     "title": "'Will Place My Head At Sharad Pawar's Feet And Apologise If...': Congress MLA On 'Backstabber' Remark",
+     "link": "https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand",
      "source": "NDTV News Search Records Found 1000",
-     "published": "2026-11-28T14:21:50+00:00",
-     "summary": "The INDIA bloc continues its protest against the government's proposed delimitation measures, labeling the move a threat to democratic integrity.",
-     "explain": "The Opposition is criticizing the government's planned changes to constituency borders. They believe these changes could undermine the democratic process, suggesting that shifting political weight could lead to centralized control, which they contrast against India's parliamentary democratic system.",
+     "published": "2026-11-29T08:22:26+00:00",
+     "summary": "Congress MLA Vijay Wadettiwar has offered to retire from politics if Sharad Pawar demands it, following a controversial 'backstabber' remark.",
+     "explain": "This reflects the delicate balancing act required to maintain opposition unity. In Indian politics, alliances often depend on strong interpersonal relationships between leaders, and public insults can threaten these strategic partnerships.",
      "related": [],
      "story": {
-      "id": "india-opposition-to-delimitation-bills",
-      "title": "Opposition to Delimitation Bills",
-      "so_far": "Delimitation is the process of redrawing electoral boundaries to reflect population changes. It is a politically sensitive issue in India because it impacts the number of seats states hold in the parliament, often leading to tensions between northern and southern states regarding political influence.",
+      "id": "india-political-realignments-and-legal-battles",
+      "title": "Political Realignments and Legal Battles",
+      "so_far": "Legislative Council elections involve complex power dynamics where alliances are often tested. Internal dissent and accusations of failing to support party-aligned candidates reflect broader instability within party hierarchies.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Opposition leaders, led by Rahul Gandhi and Mallikarjun Kharge, are organizing a national campaign and reaching out to allies to stall the new delimitation and constitutional amendment bills.",
-        "link": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
+        "date": "2026-11-05",
+        "text": "The Supreme Court formally declined to hear the disqualification plea, referring the issue to the Calcutta High Court.",
+        "link": "https://www.ndtv.com/india-news/sc-asks-calcutta-hc-to-decide-plea-for-direction-on-disqualification-of-rebel-tmc-mlas-12286753#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-05",
+        "text": "A senior BJP leader has publicly rejected allegations of political conspiracy against the TVK government, shifting the blame onto the ruling party for unethical recruitment.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/nainar-nagenthran-rejects-tn-ministers-charge-of-aiadmk-bjp-conspiracy-to-bring-down-tvk-government/article71669007.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-11-28",
-        "text": "Mallikarjun Kharge compared the potential consequences of the government's move to political structures in China, intensifying the rhetoric against the legislative proposal.",
-        "link": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
+        "date": "2026-11-10",
+        "text": "A rare internal 'implosion' has occurred in the National Conference, with the old guard attempting to reassert influence over Omar Abdullah's administration.",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/return-of-patriarch-farooq-steps-in-as-nc-old-guard-reasserts-influence-to-check-omar/article71683985.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-10",
+        "text": "Tensions within the United Democratic Front (UDF) have surfaced as senior leaders debate the frequency of ruling front meetings.",
+        "link": "https://www.thehindu.com/news/national/kerala/in-veiled-dig-at-satheesan-udf-convener-adoor-prakash-questions-delay-in-convening-meeting-of-ruling-front/article71685846.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-16",
+        "text": "The Punjab BJP has officially established committees to outline its future policy goals and grievances against the opposition.",
+        "link": "https://www.thehindu.com/news/national/punjab/punjab-bjp-forms-manifesto-chargesheet-committees/article71706608.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-22",
+        "text": "Congress party members are actively countering controversial remarks made by a party leader, underscoring internal dissent.",
+        "link": "https://www.ndtv.com/india-news/congress-leader-mumtaz-patel-counters-party-mp-on-mohammed-siraj-row-slams-hate-politics-12361146#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-24",
+        "text": "A formal police complaint has been registered by a high-ranking bureaucrat against a sitting legislator, intensifying political friction.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/collector-files-complaint-against-kallakurichi-tvk-mla/article71736185.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-24",
+        "text": "A public spat between senior party leaders suggests deepening internal fractures within the Congress party in Kerala.",
+        "link": "https://www.thehindu.com/news/national/kerala/rift-within-congress-rajmohan-unnithan-challenges-shafi-parambil-to-public-debate-warns-teacher-and-disciple-will-be-exposed/article71738065.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-24",
+        "text": "The state government informed the High Court that there is a discrepancy regarding whether a formal complaint was ever submitted in the case involving a legislator and a bureaucrat.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-chief-secretary-did-not-receive-complaint-from-woman-ias-officer-over-kallakurichi-tvk-mlas-alleged-misbehaviour-madras-hc-told/article71733781.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "A court ruling has invalidated a legislator's election following findings of procedural errors in their initial filing documents.",
+        "link": "https://www.ndtv.com/india-news/up-bjp-mla-om-kumars-election-set-aside-by-allahabad-high-court-over-nomination-paper-anomalies-12382443#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        },
        {
         "date": "2026-11-28",
-        "text": "The proposed 132nd Amendment Bill and Delimitation (Second) Bill could shift the value of MP and MLA votes in the Presidential election, raising concerns about the future balance of power between different government houses.",
-        "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Congress is actively lobbying Chief Ministers of southern states to publicly oppose the delimitation exercise, describing the proposed policy as 'divisive.'",
-        "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "62f7f6218c38",
-     "title": "Six arrested in Ongole gold dacoity case",
-     "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-arrested-in-ongole-gold-dacoity-case/article71755433.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T18:16:37+00:00",
-     "summary": "Police in Ongole have arrested six individuals, including a family member, in connection with a major gold theft.",
-     "explain": "Dacoity is a legal term in South Asia referring to robbery committed by a group of five or more people. The recovery of the stolen goods is a key step in ensuring accountability for the theft.",
-     "related": [
-      {
-       "date": "2026-10-22",
-       "title": "Three accused in Pilathara gold robbery case in Keralam’s Kannur arrested",
-       "link": "https://www.thehindu.com/news/national/kerala/three-accused-in-pilathara-gold-robbery-case-in-keralams-kannur-arrested/article71610416.ece",
-       "source": "India Latest News: Top National Headline"
-      }
-     ],
-     "story": {
-      "id": "india-ongole-gold-dacoity-case",
-      "title": "Ongole Gold Dacoity Case",
-      "so_far": "Dacoity, or armed robbery, remains a serious criminal offense in India. Local police investigations in towns like Ongole often involve tracking complex networks of perpetrators when incidents involve high-value assets like gold.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Authorities recovered over 500 grams of gold worth ₹60 lakh after apprehending suspects involved in the heist.",
-        "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-arrested-in-ongole-gold-dacoity-case/article71755433.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "88bc2f4f7717",
-     "title": "Chithra recalls encouragement extended by Telugu music lovers",
-     "link": "https://www.thehindu.com/news/national/andhra-pradesh/chithra-recalls-encouragement-extended-by-telugu-music-lovers/article71754619.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T18:13:52+00:00",
-     "summary": "Playback singer Chithra is preparing for live musical concerts in Vijayawada and Visakhapatnam this December.",
-     "explain": "A playback singer is a professional who records songs that are used in films, with actors performing the lyrics on screen. These concerts are major cultural events, highlighting the deep regional popularity of cinematic music in Andhra Pradesh.",
-     "related": [],
-     "story": {
-      "id": "india-chithra-musical-concert-tour",
-      "title": "Chithra Musical Concert Tour",
-      "so_far": "Playback singing is a central element of the Indian film industry, where professional singers record tracks that actors lip-sync to on screen. Artists like Chithra maintain significant cultural influence and draw large crowds for live performances.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "The singer announced upcoming performances at the IGMC stadium and Radisson Blu Resort to celebrate her connection with Telugu audiences.",
-        "link": "https://www.thehindu.com/news/national/andhra-pradesh/chithra-recalls-encouragement-extended-by-telugu-music-lovers/article71754619.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "0353e628bf23",
-     "title": "Fresh tension erupts at SRFTI as police removes makeshift stage set up by students",
-     "link": "https://www.thehindu.com/news/cities/kolkata/fresh-tension-erupts-at-srfti-as-police-removes-makeshift-stage-set-up-by-students/article71753767.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T18:13:49+00:00",
-     "summary": "Tensions rose at the Satyajit Ray Film and Television Institute (SRFTI) after police cleared a student-built stage.",
-     "explain": "SRFTI is an autonomous film school in India. When students erect stages or protests, it often signals an ongoing dispute regarding student rights or academic policies, leading to a visible police presence intended to maintain order on campus grounds.",
-     "related": [],
-     "story": {
-      "id": "india-srfti-campus-tensions",
-      "title": "SRFTI Campus Tensions",
-      "so_far": "SRFTI is a premier film training institute in Kolkata. Conflicts between student bodies and administration often arise over issues of campus expression, governance, or administrative policy, sometimes leading to police intervention.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Police barricaded the entrance and removed a makeshift stage erected by students, leading to fresh unrest on campus.",
-        "link": "https://www.thehindu.com/news/cities/kolkata/fresh-tension-erupts-at-srfti-as-police-removes-makeshift-stage-set-up-by-students/article71753767.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "0706dc30e97f",
-     "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
-     "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T18:01:00+00:00",
-     "summary": "New constitutional and delimitation bills are set to alter the Presidential electoral college, potentially reducing the influence of the Rajya Sabha.",
-     "explain": "The Presidential electoral college consists of elected members of both houses of Parliament and legislative assemblies. By changing how boundaries are drawn and potentially freezing seat counts while population changes, the bills shift how much 'weight' each representative's vote carries, directly changing how the President is selected.",
-     "related": [],
-     "story": {
-      "id": "india-opposition-to-delimitation-bills",
-      "title": "Opposition to Delimitation Bills",
-      "so_far": "Delimitation is the process of redrawing electoral boundaries to reflect population changes. It is a politically sensitive issue in India because it impacts the number of seats states hold in the parliament, often leading to tensions between northern and southern states regarding political influence.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Opposition leaders, led by Rahul Gandhi and Mallikarjun Kharge, are organizing a national campaign and reaching out to allies to stall the new delimitation and constitutional amendment bills.",
-        "link": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Mallikarjun Kharge compared the potential consequences of the government's move to political structures in China, intensifying the rhetoric against the legislative proposal.",
-        "link": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
+        "text": "Leaders like Sanjay Raut have criticized the NCP(SP) leadership's recent political maneuvers regarding the Delimitation Bill, highlighting tension within the opposition bloc.",
+        "link": "https://www.ndtv.com/india-news/cracks-within-maharashtra-opposition-uddhav-sena-mp-sanjay-raut-attacks-sharad-pawar-over-delimitation-move-12388434#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        },
        {
-        "date": "2026-11-28",
-        "text": "The proposed 132nd Amendment Bill and Delimitation (Second) Bill could shift the value of MP and MLA votes in the Presidential election, raising concerns about the future balance of power between different government houses.",
-        "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Congress is actively lobbying Chief Ministers of southern states to publicly oppose the delimitation exercise, describing the proposed policy as 'divisive.'",
-        "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "21834e5caf7e",
-     "title": "Denmark and Europe must build a stronger partnership with India: Rasmussen",
-     "link": "https://www.thehindu.com/news/national/india-is-a-great-power-whose-rise-we-will-continue-to-witness-danish-fm-as-5-year-action-plan-adopted/article71754760.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T17:57:06+00:00",
-     "summary": "Danish Foreign Minister Rasmussen called for stronger partnerships between India and Europe to address global instability.",
-     "explain": "Multilateral collaboration refers to cooperation between multiple countries or organizations. Strengthening ties with Europe is strategic for India, as it opens doors for technology transfers, green energy cooperation, and shared security initiatives.",
-     "related": [],
-     "story": {
-      "id": "india-india-europe-diplomatic-ties",
-      "title": "India-Europe Diplomatic Ties",
-      "so_far": "India’s foreign policy increasingly emphasizes 'multi-alignment,' maintaining strong strategic ties with Western nations, the EU, and other global powers to navigate current geopolitical tensions.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Denmark is advocating for increased multilateral collaboration with India to resolve ongoing international conflicts.",
-        "link": "https://www.thehindu.com/news/national/india-is-a-great-power-whose-rise-we-will-continue-to-witness-danish-fm-as-5-year-action-plan-adopted/article71754760.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "270fb1f15149",
-     "title": "Congress reaches out to DMK, other Opposition parties to stall passage of delimitation Bill",
-     "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T17:54:35+00:00",
-     "summary": "The Congress party is mobilizing opposition state leaders to campaign against the government's delimitation bills.",
-     "explain": "The Opposition is utilizing a state-level lobbying strategy to challenge federal legislation. By involving Chief Ministers, they hope to amplify regional concerns that the redrawing of electoral maps might favor some states at the expense of others, specifically targeting the political power balance between India's diverse regions.",
-     "related": [],
-     "story": {
-      "id": "india-opposition-to-delimitation-bills",
-      "title": "Opposition to Delimitation Bills",
-      "so_far": "Delimitation is the process of redrawing electoral boundaries to reflect population changes. It is a politically sensitive issue in India because it impacts the number of seats states hold in the parliament, often leading to tensions between northern and southern states regarding political influence.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Opposition leaders, led by Rahul Gandhi and Mallikarjun Kharge, are organizing a national campaign and reaching out to allies to stall the new delimitation and constitutional amendment bills.",
-        "link": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Mallikarjun Kharge compared the potential consequences of the government's move to political structures in China, intensifying the rhetoric against the legislative proposal.",
-        "link": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
+        "date": "2026-11-29",
+        "text": "Internal tensions within the INDIA bloc have surfaced as a Congress leader seeks to mend relations with NCP leader Sharad Pawar after making a derogatory public comment.",
+        "link": "https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "The proposed 132nd Amendment Bill and Delimitation (Second) Bill could shift the value of MP and MLA votes in the Presidential election, raising concerns about the future balance of power between different government houses.",
-        "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Congress is actively lobbying Chief Ministers of southern states to publicly oppose the delimitation exercise, describing the proposed policy as 'divisive.'",
-        "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
-        "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "668b4899e507",
-     "title": "Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-     "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-11-28T17:46:53+00:00",
-     "summary": "Opposition parties are critiquing a proposed Delimitation Bill, with leaders warning that redrawing electoral boundaries could threaten federalism and unfairly impact the representation of southern states.",
-     "explain": "Delimitation is intended to ensure that each electoral district has a roughly equal number of voters, maintaining the principle of 'one person, one vote.' Critics fear that if the process relies solely on the most recent census, states that have successfully implemented family planning and population control will lose parliamentary seats. This has created a deep political rift between the Union government and several state governments.",
+     "id": "a31d189faaab",
+     "title": "Pakistani Man Crosses Line Of Control, Enters J&K's Poonch, Gets Arrested",
+     "link": "https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-11-29T08:21:45+00:00",
+     "summary": "A Pakistani national, Mohammad Jameel, was arrested after crossing the Line of Control into Poonch, Jammu and Kashmir.",
+     "explain": "The LoC separates Indian and Pakistani-administered territories in Kashmir. Crossing it is illegal and raises immediate national security concerns, leading to arrests and interrogations to ensure the individual is not an infiltrator or involved in espionage.",
      "related": [],
      "story": {
-      "id": "india-delimitation-bill-legislative-debate",
-      "title": "Delimitation Bill Legislative Debate",
-      "so_far": "Delimitation is the process of redrawing the boundaries of Lok Sabha and Assembly constituencies based on population data. It is a highly sensitive political topic in India because it changes the electoral weight of states, potentially diminishing the influence of states with lower population growth, such as those in South India, while increasing it for those with higher growth.",
+      "id": "india-security-incident-at-line-of-control",
+      "title": "Security Incident at Line of Control",
+      "so_far": "The Line of Control (LoC) is the de facto military-controlled border between India and Pakistan in the Kashmir region. It is one of the most heavily militarized borders in the world, with frequent security patrols and strict monitoring to prevent infiltration.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Opposition parties are critiquing a proposed Delimitation Bill, with leaders warning that redrawing electoral boundaries could threaten federalism and unfairly impact the representation of southern states.",
-        "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
-        "source": "India Latest News: Top National Headline"
-       },
+        "date": "2026-11-29",
+        "text": "A Pakistani national, Mohammad Jameel, was arrested after crossing the Line of Control into Poonch, Jammu and Kashmir.",
+        "link": "https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       }
+      ]
+     }
+    },
+    {
+     "id": "74a72c548499",
+     "title": "Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session",
+     "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-11-29T08:17:57+00:00",
+     "summary": "Delimitation Bill LIVE Updates: Lok Sabha to reconvene on Monday for a special sitting of Parliament.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "15bc1cfa7a2c",
+     "title": "The changing scents of a warming world",
+     "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-11-29T08:11:16+00:00",
+     "summary": "Research indicates that climate change is beginning to alter the profiles of volatile organic compounds (VOCs) emitted by nature, potentially changing the scents of forests and gardens.",
+     "explain": "Volatile organic compounds (VOCs) are chemicals emitted by plants and trees that create scents. This research suggests that as temperatures rise, the chemical signals plants use for communication and pollination are changing, which could have downstream effects on ecosystem health.",
+     "related": [],
+     "story": {
+      "id": "india-climate-change-and-ecological-scents",
+      "title": "Climate Change and Ecological Scents",
+      "so_far": "Climate change refers to long-term shifts in global temperatures and weather patterns. Scientists are increasingly studying how these shifts affect the biological and chemical processes of plants and ecosystems.",
+      "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Opposition representatives continue to vocalize concerns that the delimitation process will favor Northern states at the expense of Southern representation.",
-        "link": "https://www.thehindu.com/news/national/kerala/delimitation-bill-a-bid-to-reduce-political-representation-of-south-indian-states-chennithala/article71754017.ece",
+        "date": "2026-11-29",
+        "text": "Research indicates that climate change is beginning to alter the profiles of volatile organic compounds (VOCs) emitted by nature, potentially changing the scents of forests and gardens.",
+        "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
@@ -1302,243 +1224,295 @@
    "label": "World",
    "articles": [
     {
-     "id": "ef4124b3ff9a",
-     "title": "Putin unveils new nuclear submarine",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-11-28T13:32:51+00:00",
-     "summary": "Russian President Vladimir Putin attended the commissioning of a new nuclear-powered submarine.",
-     "explain": "A nuclear-powered submarine uses a nuclear reactor as its primary power source, allowing it to stay submerged for long periods without needing to surface for fuel. This makes them difficult to track and essential for naval strategic deterrence. Such commissioning events are often used by leaders to demonstrate military strength to domestic and international audiences.",
-     "related": [],
-     "story": {
-      "id": "world-russia-commissions-new-nuclear-submarine",
-      "title": "Russia Commissions New Nuclear Submarine",
-      "so_far": "Russia maintains one of the world's largest nuclear arsenals and naval fleets. The development and deployment of new nuclear-powered submarines are consistent with Russia's ongoing strategy to modernize its military capabilities and project naval power globally.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "President Putin officially commissioned a new nuclear-powered submarine into the Russian navy.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "9aba0bc9dc99",
-     "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
-     "link": "https://www.thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
+     "id": "5802234bb40f",
+     "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+     "link": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-11-28T18:01:55+00:00",
-     "summary": "Israeli leader Benjamin Netanyahu is attempting to secure his political future by reaching out to rival Gadi Eisenkot amid a potential loss of power.",
-     "explain": "In Israel's parliamentary system, no single party usually wins an outright majority, requiring the Prime Minister to form a 'coalition' of several parties. If a leader loses the support of enough coalition members, they risk a vote of no confidence and may lose power. A 'unity appeal' refers to an attempt to bridge deep ideological divides to form a government that can withstand political pressure.",
-     "related": [],
+     "published": "2026-11-29T08:50:25+00:00",
+     "summary": "Pakistan has deployed troops to Saudi Arabia to strengthen defense cooperation between the two nations. The decision follows a recent high-level meeting of the Makkah Defence Alliance in Islamabad.",
+     "explain": "The Makkah Defence Alliance is a regional security grouping focused on military coordination. This move reflects Pakistan's ongoing effort to support Saudi Arabia's security objectives, which is significant given the geopolitical influence both nations wield in the Islamic world.",
+     "related": [
+      {
+       "date": "2026-11-27",
+       "title": "Pakistan set to host talks with Saudi Arabia, Turkey under trilateral defence pact",
+       "link": "https://www.thehindu.com/news/international/pakistan-set-to-host-talks-with-saudi-arabia-turkey-under-trilateral-defence-pact/article71750047.ece",
+       "source": "World News: Latest International News & "
+      }
+     ],
      "story": {
-      "id": "world-netanyahu-s-coalition-survival-efforts",
-      "title": "Netanyahu's Coalition Survival Efforts",
-      "so_far": "Israeli politics is currently characterized by high instability and frequent coalition negotiations. Benjamin Netanyahu, a long-serving prime minister, frequently navigates complex electoral mathematics to maintain a parliamentary majority, which is required to stay in power.",
+      "id": "world-pakistan-saudi-arabia-defense-cooperatio",
+      "title": "Pakistan-Saudi Arabia Defense Cooperation",
+      "so_far": "Pakistan and Saudi Arabia have maintained a long-standing strategic partnership characterized by military training and arms cooperation. This deployment marks a deepening of these security ties within the context of the Makkah Defence Alliance, which seeks to coordinate defense strategies among participating nations.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Netanyahu is seeking a unity deal with political rival Gadi Eisenkot after Eisenkot made separate coalition agreements with other parties.",
-        "link": "https://www.thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
+        "date": "2026-11-29",
+        "text": "Pakistan officially deployed military personnel to Saudi Arabia to bolster bilateral defense ties following a regional security summit.",
+        "link": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
         "source": "World News: Latest International News & "
        }
       ]
      }
     },
     {
-     "id": "c197789788fc",
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "id": "d99e15ff406c",
+     "title": "Awami League activist killed in fresh violence in Bangladesh",
+     "link": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-11-29T08:47:59+00:00",
+     "summary": "Violence including bombings and arson has erupted across Bangladesh following the announcement that former Prime Minister Sheikh Hasina plans to return to the country in December. Security has been tightened as political tensions rise.",
+     "explain": "Sheikh Hasina, who previously led the country, is a polarizing figure whose influence remains significant. The violence underscores deep-seated divisions and the potential for civil unrest during election cycles or leadership transitions.",
+     "related": [],
+     "story": {
+      "id": "world-political-unrest-in-bangladesh",
+      "title": "Political Unrest in Bangladesh",
+      "so_far": "Bangladesh has faced a period of significant political instability characterized by protests and shifts in government power. The Awami League, the country's oldest political party, remains a central and polarizing force in these ongoing internal power struggles.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Escalating violence and protests have broken out in Bangladesh in anticipation of the return of former leader Sheikh Hasina.",
+        "link": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "15451be3b6df",
+     "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-11-29T08:45:43+00:00",
+     "summary": "Mexico and Canada have secured their spots in both the upcoming Women's World Cup and the Los Angeles Olympics after winning their respective CONCACAF quarterfinals.",
+     "explain": "Qualifying for the World Cup and the Olympics is a major milestone for national teams, providing visibility and resources for the development of the sport. CONCACAF is the regional confederation that manages these matches.",
+     "related": [],
+     "story": {
+      "id": "world-concacaf-women-s-football-success",
+      "title": "CONCACAF Women's Football Success",
+      "so_far": "The CONCACAF region, governing soccer in North America, Central America, and the Caribbean, hosts high-stakes tournaments to determine qualification for global sporting events. National teams in this region are currently vying for limited spots in upcoming international competitions.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Mexico and Canada qualified for the World Cup and the 2028 Los Angeles Olympics after recent tournament victories.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b6e782cfde7d",
+     "title": "IFFI 2026 | Turkish filmmaker Faysal Soysal dedicates IFFI Gandhi Medal for ‘Rahma’ to Palestinians; Israeli diplomat objects",
+     "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-11-29T08:31:16+00:00",
+     "summary": "Turkish filmmaker Faysal Soysal dedicated an award at the International Film Festival of India (IFFI) to the people of Gaza, prompting a diplomatic protest from the Israeli Consul General.",
+     "explain": "The IFFI is a prominent film festival hosted by India. Diplomatic friction arises when cultural platforms are used to make political statements regarding sensitive international conflicts, reflecting how deeply the regional crisis impacts global discourse.",
+     "related": [],
+     "story": {
+      "id": "world-israel-gaza-conflict-cultural-disputes",
+      "title": "Israel-Gaza Conflict Cultural Disputes",
+      "so_far": "The conflict between Israel and Gaza continues to trigger intense global reaction, frequently spilling over into international diplomatic, academic, and cultural spheres. Artists and public figures often use global platforms to highlight the humanitarian crisis resulting from the ongoing conflict.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "A filmmaker's pro-Palestinian statement at an Indian film festival drew an official objection from an Israeli diplomat.",
+        "link": "https://www.thehindu.com/entertainment/movies/iffi-2026-turkish-filmmaker-faysal-soysal-dedicates-iffi-gandhi-medal-for-rahma-to-palestinians-israeli-diplomat-objects/article71757120.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "fb4649c48e97",
+     "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+     "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-11-29T08:30:03+00:00",
+     "summary": "Ukrainian President Zelenskyy stated that recent Ukrainian military actions in Libya were not aimed at the Libyan people or its ports, emphasizing that Ukraine respects Libya's sovereignty.",
+     "explain": "Sovereignty refers to the authority of a nation to govern itself without foreign interference. Ukraine’s clarification highlights the delicate balance it must maintain while conducting long-range operations against Russian forces operating in third-party countries.",
+     "related": [
+      {
+       "date": "2026-11-23",
+       "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
+       "link": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      },
+      {
+       "date": "2026-11-24",
+       "title": "Russian strike kills two in Ukraine, days after ship attack off Libya",
+       "link": "https://www.aljazeera.com/news/2026/11/24/russian-attack-kills-two-people-in-ukraines-zaporizhzhia?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      },
+      {
+       "date": "2026-11-24",
+       "title": "Libya’s Haftar visits Turkiye days after Ukraine hits Russian warship",
+       "link": "https://www.aljazeera.com/news/2026/11/24/libyas-haftar-visits-turkiye-days-after-ukraine-hits-russian-warship?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-ukraine-s-military-reach-in-libya",
+      "title": "Ukraine's Military Reach in Libya",
+      "so_far": "Since the 2022 Russian invasion, Ukraine has expanded its military operations to target Russian assets and logistics networks abroad. This global effort to disrupt Russian capabilities sometimes intersects with countries experiencing their own internal instability, such as Libya.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "President Zelenskyy addressed concerns regarding Ukrainian military operations in Libya, asserting commitment to the nation's sovereignty.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "26c513d95bc9",
+     "title": "Myanmar nationalists protest UN court's genocide ruling",
+     "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-11-29T08:27:35+00:00",
+     "summary": "Nationalist groups in Myanmar are protesting against a ruling by the International Court of Justice (ICJ) that labeled the 2017 crackdown on the Rohingya minority as genocide.",
+     "explain": "The International Court of Justice is the principal judicial organ of the UN. A 'genocide' ruling is a grave legal declaration that the state intended to destroy an ethnic group. Protests in Myanmar reflect ongoing domestic denial of these international legal findings.",
+     "related": [
+      {
+       "date": "2026-11-19",
+       "title": "Myanmar guilty of genocide against Rohingya, says top UN court",
+       "link": "https://www.thehindu.com/news/international/icj-verdict-on-rohingya-crackdown-killings-in-myanmar/article71719604.ece",
+       "source": "World News: Latest International News & "
+      },
+      {
+       "date": "2026-11-19",
+       "title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
+       "link": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      },
+      {
+       "date": "2026-11-26",
+       "title": "Myanmar refuses to comply with parts of ICJ genocide ruling",
+       "link": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      }
+     ],
+     "story": {
+      "id": "world-myanmar-genocide-ruling-protests",
+      "title": "Myanmar Genocide Ruling Protests",
+      "so_far": "In 2017, the Myanmar military conducted a violent campaign against the Rohingya, a Muslim ethnic minority in Rakhine state, forcing hundreds of thousands to flee to Bangladesh. The ICJ has since investigated these events, which have left a lasting mark on international human rights law.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Myanmar nationalists are rallying against the International Court of Justice's official genocide determination.",
+        "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "1ebc09b34ec6",
+     "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-11-29T08:24:37+00:00",
+     "summary": "George Russell took pole position for the Qatar Grand Prix, with Mercedes teammate Andrea Kimi Antonelli placing second and Lando Norris qualifying third.",
+     "explain": "Pole position is the starting spot at the front of the grid, awarded to the fastest driver in qualifying. The Qatar GP is a significant night race in the F1 calendar known for its high-tech circuit at Lusail.",
+     "related": [],
+     "story": {
+      "id": "world-2026-formula-1-season",
+      "title": "2026 Formula 1 Season",
+      "so_far": "The Formula 1 season involves a global tour of races where teams compete for the World Drivers' and Constructors' Championships. Mercedes and McLaren are currently among the top teams battling for track dominance as the season nears its conclusion.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "George Russell secured pole position at the Qatar Grand Prix during the ongoing F1 racing calendar.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c059246170e2",
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-11-28T18:01:05+00:00",
-     "summary": "A legal challenge from Argentina to block oil and gas exploration near the Falkland Islands has been rejected.",
-     "explain": "The dispute centers on who owns the rights to extract natural resources found in the seabed around the islands. Sovereign claims over territorial waters often dictate which nations can authorize commercial drilling. Rejecting Argentina's bid means the planned exploration project can proceed under British-authorized licenses.",
-     "related": [],
+     "published": "2026-11-29T08:04:28+00:00",
+     "summary": "Spaniards are heading to the polls for a general election called by Prime Minister Pedro Sanchez following a legislative impasse over housing laws. The election is highly competitive.",
+     "explain": "A snap election is an election called earlier than the scheduled date, usually when the government loses a major vote in parliament. The outcome could lead to a significant shift in Spain's government composition and policy direction.",
+     "related": [
+      {
+       "date": "2026-10-31",
+       "title": "Pope Leo becomes first pontiff to vote in US general election",
+       "link": "https://www.aljazeera.com/news/2026/10/31/pope-leo-becomes-first-pontiff-to-vote-in-us-general-election?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
      "story": {
-      "id": "world-falkland-islands-oil-exploration-dispute",
-      "title": "Falkland Islands Oil Exploration Dispute",
-      "so_far": "The Falkland Islands, known as Las Malvinas in Argentina, have been a source of long-standing territorial dispute between the UK and Argentina. The UK maintains control of the islands, while Argentina continues to assert sovereignty over the territory and its surrounding waters, including potential natural resources.",
+      "id": "world-spain-general-election",
+      "title": "Spain General Election",
+      "so_far": "Spain's political landscape has been marked by a fragmented parliament, making it difficult for the government to pass major legislation without broad consensus. Economic issues, particularly housing affordability, have become a dominant theme in Spanish national politics.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "The attempt by Argentina to halt a joint UK-Israeli oil and gas exploration venture near the Falkland Islands was dismissed.",
-        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-29",
+        "text": "Prime Minister Sanchez faces a critical snap election after parliament blocked his proposed housing reforms.",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "254f830e8c26",
-     "title": "Dozens reported killed in series of Myanmar air attacks",
-     "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-11-28T17:29:28+00:00",
-     "summary": "A series of air attacks in Myanmar has resulted in dozens of deaths, targeting civilian areas including a wedding, school, and refugee camp.",
-     "explain": "Myanmar is governed by a military junta, a government led by military leaders who took power by force. The civil war involves these government forces fighting against 'resistance groups' that seek to restore democratic rule or gain autonomy. Air strikes in densely populated areas like schools and markets represent a frequent and devastating tactic in this ongoing internal conflict.",
-     "related": [],
-     "story": {
-      "id": "world-escalating-civil-war-in-myanmar",
-      "title": "Escalating Civil War in Myanmar",
-      "so_far": "Since the 2021 military coup that removed Aung San Suu Kyi from power, Myanmar has been embroiled in a brutal civil war. The military government faces persistent armed resistance from various ethnic minority groups and pro-democracy militias, leading to widespread violence and thousands of civilian casualties.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Deadly aerial strikes have hit multiple civilian locations, compounding the humanitarian toll of the ongoing civil war.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
        },
        {
-        "date": "2026-11-28",
-        "text": "A specific airstrike on a wedding has caused roughly 20 deaths, as the civil war continues to impact civilian life.",
-        "link": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
+        "date": "2026-11-29",
+        "text": "The snap election is underway, with housing and immigration serving as the defining issues for the electorate.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e0840bfd13ae",
+     "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
+     "link": "https://www.thehindu.com/news/international/philippines-challenges-chinese-vessel-over-illegal-survey-off-northern-province/article71757178.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-11-29T08:04:04+00:00",
+     "summary": "The Philippines has formally challenged the presence of a Chinese deep-sea research vessel operating within its Exclusive Economic Zone (EEZ), labeling the survey as illegal.",
+     "explain": "An Exclusive Economic Zone (EEZ) is a sea zone extending 200 nautical miles from a nation's coast, where it has special rights to explore and use marine resources. Claims here are frequently contested by China under its 'nine-dash line' policy.",
+     "related": [],
+     "story": {
+      "id": "world-south-china-sea-territorial-disputes",
+      "title": "South China Sea Territorial Disputes",
+      "so_far": "The South China Sea is a major flashpoint for territorial disputes, with China claiming vast swathes of the sea and neighboring countries like the Philippines asserting their own maritime rights. Research vessels are frequently used by China to bolster its presence in contested waters.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "The Philippines has issued a challenge against a Chinese research vessel conducting surveys in its maritime territory.",
+        "link": "https://www.thehindu.com/news/international/philippines-challenges-chinese-vessel-over-illegal-survey-off-northern-province/article71757178.ece",
         "source": "World News: Latest International News & "
        }
       ]
      }
     },
     {
-     "id": "4a7cc1cd388e",
-     "title": "Somali pirates hijack UAE ship from Yemen, say security officials",
-     "link": "https://www.thehindu.com/news/international/somali-pirates-hijack-uae-ship-from-yemen-say-security-officials/article71755549.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-11-28T17:13:05+00:00",
-     "summary": "Security officials report that Somali pirates have hijacked a UAE-owned ship off the coast of Yemen.",
-     "explain": "Piracy involves attackers using small, fast boats to board and seize control of merchant vessels. The Horn of Africa is near major shipping lanes where international trade passes; kidnappings of crews and demands for ransom are common motivations for these attacks. This resurgence creates significant risks for international maritime security and the global supply chain.",
-     "related": [],
-     "story": {
-      "id": "world-resurgence-of-somali-piracy",
-      "title": "Resurgence of Somali Piracy",
-      "so_far": "Somali piracy surged in the mid-2000s, peaking around 2011 before declining due to international naval patrols and improved vessel security. However, recent geopolitical instability in the Red Sea and Horn of Africa regions has created conditions that allow criminal groups to return to hijacking vessels for ransom.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "The hijacking of a UAE ship marks one of at least 16 piracy incidents since April, indicating a significant regional security problem.",
-        "link": "https://www.thehindu.com/news/international/somali-pirates-hijack-uae-ship-from-yemen-say-security-officials/article71755549.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "4e1eb335537b",
-     "title": "Taipei mayor re-elected in tight race",
-     "link": "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-11-28T17:09:06+00:00",
-     "summary": "Chiang Wan-an of the KMT party has been re-elected as mayor of Taipei.",
-     "explain": "The Kuomintang (KMT) is one of Taiwan's two major political parties. Historically, the KMT has advocated for warmer ties with Beijing, whereas the rival Democratic Progressive Party (DPP) emphasizes Taiwanese identity and autonomy. A mayor in a city like Taipei is a high-profile political position that often serves as a springboard for national presidential bids.",
-     "related": [],
-     "story": {
-      "id": "world-taipei-mayoral-election",
-      "title": "Taipei Mayoral Election",
-      "so_far": "Taipei is the capital of Taiwan, a self-governing democracy that faces constant political pressure from mainland China. Elections in Taiwan often hinge on political parties' approaches to cross-strait relations—the degree to which they prioritize economic integration with China versus maintaining distinct sovereignty.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Chiang Wan-an won a tight race to retain his position as the mayor of Taipei.",
-        "link": "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "5d7460977218",
-     "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+     "id": "597b73ee9565",
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-11-28T17:07:44+00:00",
-     "summary": "Pakistan and Sri Lanka are scheduled to compete in the final of the 2026 ACC Men’s Asia Cup Rising Stars tournament.",
-     "explain": "This tournament is a professional cricket competition between nations in the Asian region. Cricket is the most popular sport in countries like Pakistan and Sri Lanka, and such regional cups are major cultural events. Being a 'Rising Stars' final means it features up-and-coming players who are not yet necessarily on the primary national teams.",
+     "published": "2026-11-29T08:01:46+00:00",
+     "summary": "Voters in Spain are participating in a pivotal general election shaped by intense debates over housing affordability and immigration policies, with the potential for a far-right entry into government.",
+     "explain": "This election represents a potential turning point for Spain's parliamentary makeup. Issues like immigration and housing are currently driving voter turnout, reflecting broader trends across Europe where economic hardship and changing demographics are impacting national politics.",
      "related": [],
      "story": {
-      "id": "world-asia-cup-rising-stars-final",
-      "title": "Asia Cup Rising Stars Final",
-      "so_far": "The Asian Cricket Council (ACC) organizes various tournaments to develop regional talent and promote cricket. The 'Rising Stars' series focuses on emerging talent, and these matches are highly significant for sports enthusiasts in the participating nations.",
+      "id": "world-spain-general-election",
+      "title": "Spain General Election",
+      "so_far": "Spain's political landscape has been marked by a fragmented parliament, making it difficult for the government to pass major legislation without broad consensus. Economic issues, particularly housing affordability, have become a dominant theme in Spanish national politics.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Pakistan and Sri Lanka have reached the final match of the 2026 cricket tournament.",
-        "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "959d4afc0fb7",
-     "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-11-28T17:05:47+00:00",
-     "summary": "Luka Doncic was shoved by a spectator during a game, leading to a security intervention.",
-     "explain": "NBA players are protected by league policies that forbid fans from entering the court or making physical contact with athletes. Shoving or throwing objects at players is considered a serious breach of conduct. Such incidents often result in the fan receiving a lifetime ban from the arena and potential legal action.",
-     "related": [],
-     "story": {
-      "id": "world-nba-fan-player-security-incident",
-      "title": "NBA Fan-Player Security Incident",
-      "so_far": "Professional sports organizations, such as the NBA, have strict protocols regarding fan behavior to ensure the safety of players and staff. Incidents involving physical contact between fans and players are rare but treated with extreme severity by league officials and arena security.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "A fan tossed a wristband and shoved NBA star Luka Doncic after a game between the San Antonio Spurs and LA Lakers.",
-        "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2b490450a096",
-     "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-11-28T17:00:58+00:00",
-     "summary": "Brentford defeated Manchester United 4-0 in Mauricio Pochettino's debut game at Old Trafford, leaving United near the relegation zone.",
-     "explain": "The 'Premier League' is the top tier of English professional football. The 'relegation zone' refers to the bottom three spots in the league table; teams that finish the season in these spots are demoted to a lower tier of competition. Pochettino is a high-profile coach, and a loss of this scale in his opening match creates immediate uncertainty regarding his management of the team.",
-     "related": [],
-     "story": {
-      "id": "world-manchester-united-performance-struggles",
-      "title": "Manchester United Performance Struggles",
-      "so_far": "Manchester United is one of the most famous and historically successful football clubs in the English Premier League, but has struggled to maintain its dominance in recent years. Managers at the club face intense media and fan scrutiny during periods of poor form.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "A crushing 4-0 defeat by Brentford has heightened pressure on the team and new manager Mauricio Pochettino.",
-        "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "6c9d96edcce9",
-     "title": "Airstrike on Myanmar wedding venue kills around 20, say witnesses",
-     "link": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-11-28T16:54:11+00:00",
-     "summary": "Witnesses report that an airstrike on a wedding venue in Myanmar killed approximately 20 people.",
-     "explain": "Myanmar's ongoing conflict involves the military junta using air power against groups opposing their rule. When air strikes target civilian gatherings like weddings, it causes international outcry and adds to the massive death toll documented by monitoring groups like ACLED (Armed Conflict Location & Event Data Project). The situation illustrates the severe danger posed to civilians during the civil war.",
-     "related": [],
-     "story": {
-      "id": "world-escalating-civil-war-in-myanmar",
-      "title": "Escalating Civil War in Myanmar",
-      "so_far": "Since the 2021 military coup that removed Aung San Suu Kyi from power, Myanmar has been embroiled in a brutal civil war. The military government faces persistent armed resistance from various ethnic minority groups and pro-democracy militias, leading to widespread violence and thousands of civilian casualties.",
-      "timeline": [
-       {
-        "date": "2026-11-28",
-        "text": "Deadly aerial strikes have hit multiple civilian locations, compounding the humanitarian toll of the ongoing civil war.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
+        "date": "2026-11-29",
+        "text": "Prime Minister Sanchez faces a critical snap election after parliament blocked his proposed housing reforms.",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
        },
        {
-        "date": "2026-11-28",
-        "text": "A specific airstrike on a wedding has caused roughly 20 deaths, as the civil war continues to impact civilian life.",
-        "link": "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
-        "source": "World News: Latest International News & "
+        "date": "2026-11-29",
+        "text": "The snap election is underway, with housing and immigration serving as the defining issues for the electorate.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
        }
       ]
      }
@@ -1549,291 +1523,360 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "dad4cf7795cd",
-     "title": "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts' plea",
-     "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
+     "id": "791080d98187",
+     "title": "Archer Hospitality targets ₹300 cr revenue, 750 keys by 2031; plans ₹200 cr investment",
+     "link": "https://www.thehindubusinessline.com/companies/archer-hospitality-targets-300-cr-revenue-750-keys-by-2031-plans-200-cr-investment/article71757026.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-11-28T13:51:39+00:00",
-     "summary": "Tata Sons has filed legal caveats to ensure it is heard if Tata Trusts appeals a recent Bombay High Court ruling.",
-     "explain": "A caveat is a formal legal notice filed with a court to prevent any order from being passed without giving the filing party a chance to be heard. This dispute centers on internal governance disagreements within the philanthropic Tata Trusts and the management of Tata Sons, which is the holding company for the massive Tata Group conglomerate.",
-     "related": [
-      {
-       "date": "2026-11-27",
-       "title": "With no HC relief for Tata Trusts, Tata Sons board to meet on Monday",
-       "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
+     "published": "2026-11-29T06:47:11+00:00",
+     "summary": "Archer Hospitality announced plans to reach ₹300 crore in revenue and 750 hotel keys by 2031. The company intends to fund its growth through internal accruals and bank loans rather than immediate equity fundraising.",
+     "explain": "Archer Hospitality is a hotel chain operator. A 'key' in the hospitality industry refers to an individual hotel room available for booking. By aiming for 750 keys, the company is signaling its target to manage or own a total of 750 rooms across various properties.",
+     "related": [],
      "story": {
-      "id": "business-tata-trusts-governance-dispute",
-      "title": "Tata Trusts Governance Dispute",
-      "so_far": "Venu Srinivasan and Vijay Singh, who have been associated with Tata entities, filed complaints alleging governance failures within Tata Trusts. The Charity Commissioner of Maharashtra is currently reviewing the matter to determine if the trust acted in compliance with regulatory standards. Meanwhile, Tata Sons is attempting to move forward with a board meeting to finalize IPO plans, which is currently the subject of the court's scrutiny.",
+      "id": "business-archer-hospitality-expansion-strategy",
+      "title": "Archer Hospitality Expansion Strategy",
+      "so_far": "Archer Hospitality is an emerging player in the Indian hospitality sector. The company currently maintains a debt-free status as it begins its multi-year expansion project into the luxury and mid-market hotel segments.",
       "timeline": [
        {
-        "date": "2026-10-19",
-        "text": "Tata Trusts filed a legal response with the Charity Commissioner of Maharashtra refuting claims of mismanagement.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-trusts-files-response-to-venu-srinivasan-vijay-singhs-complaints-with-charity-commissioner-of-maharashtra/article71602913.ece",
+        "date": "2026-11-29",
+        "text": "Archer Hospitality has outlined a long-term growth plan to expand its portfolio to 750 keys by 2031 with a projected revenue of ₹300 crore.",
+        "link": "https://www.thehindubusinessline.com/companies/archer-hospitality-targets-300-cr-revenue-750-keys-by-2031-plans-200-cr-investment/article71757026.ece",
         "source": "Business News Today: Latest Business New"
        },
        {
-        "date": "2026-11-02",
-        "text": "Trustee Darius Khambata has resigned, citing concerns over recent board-level decisions involving leadership retention.",
-        "link": "https://www.livemint.com/companies/people/who-is-darius-khambata-harvard-alumnus-exits-tata-trusts-says-september-17-events-sullied-tata-sons-reputation-11793612555315.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "Khambata formally expressed that 'spin doctoring' cannot mask governance concerns following his resignation.",
-        "link": "https://www.thehindubusinessline.com/companies/darius-khambata-steps-down-from-tata-trusts-says-tata-sons-reputation-sullied-following-september-17-board-meet/article71656292.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "Noel Tata is continuing to push for access to internal records regarding a specific September board meeting.",
-        "link": "https://www.thehindubusinessline.com/companies/noel-tata-renews-demand-for-september-17-board-meeting-recording/article71725853.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The charitable arm of Tata is pushing for greater board influence and is actively blocking a stock market listing for the group's holding company.",
-        "link": "https://www.thehindubusinessline.com/companies/inside-tata-sons-the-rules-the-rift-and-what-happens-next/article71749777.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The Bombay High Court cleared the way for Tata Sons to hold a board meeting regarding IPO plans despite ongoing legal challenges from Tata Trusts.",
-        "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The court confirmed that Tata Sons can hold its meeting, with all decisions made therein remaining subject to the court’s final ruling.",
-        "link": "https://www.livemint.com/companies/tata-trusts-vs-tata-sons-bombay-high-court-11795785693009.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "850575eb2dfa",
-     "title": "Tata Sons files caveats in Bombay HC, SC ahead of possible Tata trusts' appeal over board meeting: All about the row",
-     "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
-     "source": "mint - companies",
-     "published": "2026-11-28T06:24:08+00:00",
-     "summary": "Tata Sons has filed legal caveats to ensure it is heard if Tata Trusts appeals a recent Bombay High Court ruling.",
-     "explain": "A caveat is a formal legal notice filed with a court to prevent any order from being passed without giving the filing party a chance to be heard. This dispute centers on internal governance disagreements within the philanthropic Tata Trusts and the management of Tata Sons, which is the holding company for the massive Tata Group conglomerate.",
-     "related": [
-      {
-       "date": "2026-11-23",
-       "title": "Tata Sons board meeting deferred to November 30",
-       "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-meeting-deferred-to-november-30/article71735338.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-tata-trusts-governance-dispute",
-      "title": "Tata Trusts Governance Dispute",
-      "so_far": "Venu Srinivasan and Vijay Singh, who have been associated with Tata entities, filed complaints alleging governance failures within Tata Trusts. The Charity Commissioner of Maharashtra is currently reviewing the matter to determine if the trust acted in compliance with regulatory standards. Meanwhile, Tata Sons is attempting to move forward with a board meeting to finalize IPO plans, which is currently the subject of the court's scrutiny.",
-      "timeline": [
-       {
-        "date": "2026-10-19",
-        "text": "Tata Trusts filed a legal response with the Charity Commissioner of Maharashtra refuting claims of mismanagement.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-trusts-files-response-to-venu-srinivasan-vijay-singhs-complaints-with-charity-commissioner-of-maharashtra/article71602913.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "Trustee Darius Khambata has resigned, citing concerns over recent board-level decisions involving leadership retention.",
-        "link": "https://www.livemint.com/companies/people/who-is-darius-khambata-harvard-alumnus-exits-tata-trusts-says-september-17-events-sullied-tata-sons-reputation-11793612555315.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "Khambata formally expressed that 'spin doctoring' cannot mask governance concerns following his resignation.",
-        "link": "https://www.thehindubusinessline.com/companies/darius-khambata-steps-down-from-tata-trusts-says-tata-sons-reputation-sullied-following-september-17-board-meet/article71656292.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "Noel Tata is continuing to push for access to internal records regarding a specific September board meeting.",
-        "link": "https://www.thehindubusinessline.com/companies/noel-tata-renews-demand-for-september-17-board-meeting-recording/article71725853.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The charitable arm of Tata is pushing for greater board influence and is actively blocking a stock market listing for the group's holding company.",
-        "link": "https://www.thehindubusinessline.com/companies/inside-tata-sons-the-rules-the-rift-and-what-happens-next/article71749777.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The Bombay High Court cleared the way for Tata Sons to hold a board meeting regarding IPO plans despite ongoing legal challenges from Tata Trusts.",
-        "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The court confirmed that Tata Sons can hold its meeting, with all decisions made therein remaining subject to the court’s final ruling.",
-        "link": "https://www.livemint.com/companies/tata-trusts-vs-tata-sons-bombay-high-court-11795785693009.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2de3259d067d",
-     "title": "HDFC Bank UPI SMS alerts changing from January 1",
-     "link": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-upi-sms-alert-changes-from-january-1-2027-bank-wont-send-alerts-for-these-upi-transactions/articleshow/136239659.cms",
-     "source": "Economic Times",
-     "published": "2026-11-28T05:47:28+00:00",
-     "summary": "HDFC Bank will discontinue SMS notifications for small-value UPI transactions starting January 1, 2027.",
-     "explain": "UPI is a mobile-based payment system developed by the National Payments Corporation of India (NPCI). By stopping SMS alerts for very small transactions, banks aim to manage their operational expenses, as sending millions of text messages daily incurs significant costs.",
-     "related": [
-      {
-       "date": "2026-11-27",
-       "title": "No HDFC bank SMS alerts for UPI payments up to ₹500 from 1st January 2027 - here's why; what customers should know",
-       "link": "https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html",
-       "source": "mint - companies"
-      }
-     ],
-     "story": {
-      "id": "business-hdfc-bank-upi-alert-policy-change",
-      "title": "HDFC Bank UPI Alert Policy Change",
-      "so_far": "UPI (Unified Payments Interface) is India's real-time payment system that enables instant bank-to-bank transfers. Banks manage billions of these transactions, and notification policies are often adjusted based on infrastructure costs and user demand.",
-      "timeline": [
-       {
-        "date": "2026-11-27",
-        "text": "The bank clarified that the SMS alert removal applies specifically to UPI transactions of ₹500 or less, with email alerts serving as the primary notification method for these users.",
-        "link": "https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Effective January 1, 2027, HDFC Bank will stop sending SMS alerts for UPI payments of ₹500 or less to reduce messaging costs, though email notifications will remain active for all transactions.",
-        "link": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-upi-sms-alert-changes-from-january-1-2027-bank-wont-send-alerts-for-these-upi-transactions/articleshow/136239659.cms",
+        "date": "2026-11-29",
+        "text": "Additional reporting confirms the growth targets for Archer Hospitality's revenue and hotel key expansion.",
+        "link": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms",
         "source": "Economic Times"
        }
       ]
      }
     },
     {
-     "id": "54784eeb347d",
-     "title": "No HDFC bank SMS alerts for UPI payments up to ₹500 from 1st January 2027 - here's why; what customers should know",
-     "link": "https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html",
-     "source": "mint - companies",
-     "published": "2026-11-27T14:46:20+00:00",
-     "summary": "HDFC Bank will discontinue SMS notifications for small-value UPI transactions starting January 1, 2027.",
-     "explain": "UPI is a mobile-based payment system developed by the National Payments Corporation of India (NPCI). By stopping SMS alerts for very small transactions, banks aim to manage their operational expenses, as sending millions of text messages daily incurs significant costs.",
+     "id": "ab995da90518",
+     "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
+     "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-11-29T06:05:31+00:00",
+     "summary": "India's imports of Russian oil have decreased as the country shifts back to traditional West Asian suppliers like Saudi Arabia and Iraq. This diversification follows improved stability in shipping flows through the Strait of Hormuz.",
+     "explain": "The Strait of Hormuz is a vital maritime chokepoint between the Persian Gulf and the Gulf of Oman, through which a significant portion of global oil passes. When tensions rise in this region, shipping costs and supply risks increase, which can force countries like India to temporarily alter their oil-buying strategies.",
      "related": [],
      "story": {
-      "id": "business-hdfc-bank-upi-alert-policy-change",
-      "title": "HDFC Bank UPI Alert Policy Change",
-      "so_far": "UPI (Unified Payments Interface) is India's real-time payment system that enables instant bank-to-bank transfers. Banks manage billions of these transactions, and notification policies are often adjusted based on infrastructure costs and user demand.",
+      "id": "business-strait-of-hormuz-geopolitical-tensions",
+      "title": "Strait of Hormuz Geopolitical Tensions",
+      "so_far": "The Strait of Hormuz is a critical maritime chokepoint for global oil. Tensions involving Iran, the US, and other regional powers often fluctuate based on sanctions and military posture. These tensions directly influence global energy prices and international diplomatic stability.",
       "timeline": [
        {
-        "date": "2026-11-27",
-        "text": "The bank clarified that the SMS alert removal applies specifically to UPI transactions of ₹500 or less, with email alerts serving as the primary notification method for these users.",
-        "link": "https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html",
-        "source": "mint - companies"
+        "date": "2026-10-21",
+        "text": "Regional actors have issued threats to close the Strait of Hormuz unless specific conditions are met by the US government.",
+        "link": "https://economictimes.indiatimes.com/news/international/world-news/hormuz-is-closed-until-america-accepts-our-conditions-araghchi-demands-us-to-honour-mou-commitments/articleshow/135079334.cms",
+        "source": "Economic Times"
        },
        {
-        "date": "2026-11-28",
-        "text": "Effective January 1, 2027, HDFC Bank will stop sending SMS alerts for UPI payments of ₹500 or less to reduce messaging costs, though email notifications will remain active for all transactions.",
-        "link": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-upi-sms-alert-changes-from-january-1-2027-bank-wont-send-alerts-for-these-upi-transactions/articleshow/136239659.cms",
+        "date": "2026-11-02",
+        "text": "Diplomatic efforts between Iran and Qatar are providing temporary relief to oil markets, causing prices to slide.",
+        "link": "https://www.thehindubusinessline.com/markets/commodities/oil-prices-fall-over-1-as-iran-qatar-talks-raise-hopes-of-diplomatic-progress/article71655114.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-03",
+        "text": "The cooling of crude oil prices and reduced fears of regional escalation in the Middle East are providing a boost to Indian market confidence.",
+        "link": "https://www.thehindubusinessline.com/markets/indian-markets-likely-to-open-higher-gift-nifty-signals-150-point-gap-up/article71659211.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-10",
+        "text": "Washington signals a renewed commitment to an economic pressure campaign against Iran.",
+        "link": "https://www.thehindubusinessline.com/news/world/irans-economic-pain-to-intensify-in-coming-months-says-marco-rubio/article71687530.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Improved shipping conditions through the Strait of Hormuz have allowed Indian refiners to diversify crude sourcing away from Russia and back toward West Asian suppliers.",
+        "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Refiners are actively diversifying crude sources as logistics through the Strait of Hormuz improve.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "OPEC+ maintains the status quo on output, indicating a preference for supply stability amid ongoing geopolitical regional tensions.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
         "source": "Economic Times"
        }
       ]
      }
     },
     {
-     "id": "2f24d0de6207",
-     "title": "Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return",
-     "link": "https://www.thehindubusinessline.com/portfolio/nvidia-oracle-and-the-neoclouds-bond-markets-remain-wary-while-stock-markets-soothe-on-jensen-huangs-return/article71754365.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-11-28T18:07:54+00:00",
-     "summary": "Credit markets are demanding 15 per cent from some AI borrowers, even as the Nasdaq claws back its worst week since Covid",
-     "explain": null,
+     "id": "e50e71d252e4",
+     "title": "Archer Hospitality targets Rs 300 cr revenue",
+     "link": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms",
+     "source": "Economic Times",
+     "published": "2026-11-29T05:53:31+00:00",
+     "summary": "Archer Hospitality announced plans to reach ₹300 crore in revenue and 750 hotel keys by 2031.",
+     "explain": "This reflects the company's objective to scale its operations significantly over the next five years. Internal accruals, mentioned in the report, are profits a company keeps rather than paying out as dividends, which it then reinvests back into its own business.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-archer-hospitality-expansion-strategy",
+      "title": "Archer Hospitality Expansion Strategy",
+      "so_far": "Archer Hospitality is an emerging player in the Indian hospitality sector. The company currently maintains a debt-free status as it begins its multi-year expansion project into the luxury and mid-market hotel segments.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Archer Hospitality has outlined a long-term growth plan to expand its portfolio to 750 keys by 2031 with a projected revenue of ₹300 crore.",
+        "link": "https://www.thehindubusinessline.com/companies/archer-hospitality-targets-300-cr-revenue-750-keys-by-2031-plans-200-cr-investment/article71757026.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Additional reporting confirms the growth targets for Archer Hospitality's revenue and hotel key expansion.",
+        "link": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "3f6d8225d4ac",
-     "title": "Who is Anand Kumar Polamada? CA professional who worked at Bangalore Airport now heads Delhi Airport's finance",
-     "link": "https://www.livemint.com/companies/people/who-is-anand-kumar-polamada-ca-professional-who-worked-at-bangalore-airport-now-heads-delhi-airports-finance-11795887398735.html",
+     "id": "86ff4da8a4d9",
+     "title": "India's Russian oil imports, refiners diversify",
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms",
+     "source": "Economic Times",
+     "published": "2026-11-29T04:55:31+00:00",
+     "summary": "India's crude oil imports from Russia are declining as refiners revert to sourcing from West Asian suppliers.",
+     "explain": "Refiners are the facilities that convert crude oil into usable fuels like gasoline or diesel. They monitor global supply chains to ensure they buy oil at the best price and with the lowest logistics risk.",
+     "related": [],
+     "story": {
+      "id": "business-strait-of-hormuz-geopolitical-tensions",
+      "title": "Strait of Hormuz Geopolitical Tensions",
+      "so_far": "The Strait of Hormuz is a critical maritime chokepoint for global oil. Tensions involving Iran, the US, and other regional powers often fluctuate based on sanctions and military posture. These tensions directly influence global energy prices and international diplomatic stability.",
+      "timeline": [
+       {
+        "date": "2026-10-21",
+        "text": "Regional actors have issued threats to close the Strait of Hormuz unless specific conditions are met by the US government.",
+        "link": "https://economictimes.indiatimes.com/news/international/world-news/hormuz-is-closed-until-america-accepts-our-conditions-araghchi-demands-us-to-honour-mou-commitments/articleshow/135079334.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-02",
+        "text": "Diplomatic efforts between Iran and Qatar are providing temporary relief to oil markets, causing prices to slide.",
+        "link": "https://www.thehindubusinessline.com/markets/commodities/oil-prices-fall-over-1-as-iran-qatar-talks-raise-hopes-of-diplomatic-progress/article71655114.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-03",
+        "text": "The cooling of crude oil prices and reduced fears of regional escalation in the Middle East are providing a boost to Indian market confidence.",
+        "link": "https://www.thehindubusinessline.com/markets/indian-markets-likely-to-open-higher-gift-nifty-signals-150-point-gap-up/article71659211.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-10",
+        "text": "Washington signals a renewed commitment to an economic pressure campaign against Iran.",
+        "link": "https://www.thehindubusinessline.com/news/world/irans-economic-pain-to-intensify-in-coming-months-says-marco-rubio/article71687530.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Improved shipping conditions through the Strait of Hormuz have allowed Indian refiners to diversify crude sourcing away from Russia and back toward West Asian suppliers.",
+        "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Refiners are actively diversifying crude sources as logistics through the Strait of Hormuz improve.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "OPEC+ maintains the status quo on output, indicating a preference for supply stability amid ongoing geopolitical regional tensions.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "23aa98e3bf7c",
+     "title": "Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period",
+     "link": "https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-11-29T08:58:40+00:00",
+     "summary": "Vedanta Resources reported a nearly fourfold increase in profit for the first half of the fiscal year, reaching $2,139 million. The company used this cash flow to reduce its net debt by $1.7 billion.",
+     "explain": "Net debt is the total amount of money a company owes minus the cash it currently has on hand. Reducing this debt makes a company more financially stable and lowers the amount of interest payments it has to make every year.",
+     "related": [],
+     "story": {
+      "id": "business-vedanta-resources-financial-performance",
+      "title": "Vedanta Resources Financial Performance",
+      "so_far": "Vedanta Resources is a global natural resources company with significant operations in mining, oil, and gas. The company has historically carried a high debt load and has recently prioritized cash generation to improve its financial standing.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Vedanta Resources has significantly improved its balance sheet by reporting a major profit jump and a $1.7 billion debt reduction.",
+        "link": "https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "eb9e689d2b1c",
+     "title": "Who is Andrej Karpathy? Meet AI researcher at Anthropic who made a civilisation-style US map, coined 'vibe coding'",
+     "link": "https://www.livemint.com/companies/people/who-is-andrej-karpathy-meet-ai-researcher-at-anthropic-who-made-a-civilisation-style-us-map-coined-vibe-coding-11795940843778.html",
      "source": "mint - companies",
-     "published": "2026-11-28T17:51:08+00:00",
-     "summary": "Polamada boasts nearly 24 years of professional experience, previously had stints at Bangalore International Airport (BIAL) and GMR Hyderabad International Airport (GHIAL).",
-     "explain": null,
+     "published": "2026-11-29T08:40:47+00:00",
+     "summary": "AI researcher Andrej Karpathy is being highlighted for his use of Anthropic's 'Claude Code' tool to create a complex data visualization project. The project involved mapping the US using 31 distinct data sources.",
+     "explain": "Generative AI tools like Claude Code are designed to act as 'pair programmers' that can write or debug computer code based on natural language prompts from humans. 'Vibe coding' refers to a trend where developers focus on the conceptual logic or 'vibe' of their code, letting the AI handle the specific syntax and implementation details.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-ai-sector-talent-trends",
+      "title": "AI Sector Talent Trends",
+      "so_far": "Anthropic is a leader in generative AI, focusing on safety and advanced language models. The tech industry is currently watching how human experts interact with new AI coding assistants to accelerate software development.",
+      "timeline": [
+       {
+        "date": "2026-10-22",
+        "text": "The AI startup Anthropic is signaling a new demand for experienced human editors to improve machine output and professional communication.",
+        "link": "https://www.livemint.com/companies/news/anthropic-opens-3-26-crore-job-for-human-writers-experts-say-its-a-premium-on-judgment-11792631120428.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Prominent AI researcher Andrej Karpathy demonstrated the utility of Anthropic's coding tools by completing a complex data project in seven hours.",
+        "link": "https://www.livemint.com/companies/people/who-is-andrej-karpathy-meet-ai-researcher-at-anthropic-who-made-a-civilisation-style-us-map-coined-vibe-coding-11795940843778.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
     },
     {
-     "id": "994d1c542052",
-     "title": "The world will end, Anthropic's here",
-     "link": "https://economictimes.indiatimes.com/opinion/et-commentary/anthropic-is-here-and-nothing-will-ever-be-the-same/articleshow/136250197.cms",
+     "id": "0dc80da12b2c",
+     "title": "OPEC+ set to keep oil output unchanged",
+     "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
      "source": "Economic Times",
-     "published": "2026-11-28T17:40:00+00:00",
-     "summary": "",
-     "explain": null,
+     "published": "2026-11-29T08:35:59+00:00",
+     "summary": "OPEC+ members have signaled their intent to keep existing oil production quotas unchanged despite fluctuating global market conditions.",
+     "explain": "OPEC+ is an alliance of oil-producing countries that coordinates production levels to influence global oil prices. By keeping output 'unchanged,' they avoid sudden shifts in supply that could cause oil prices to spike or crash.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-strait-of-hormuz-geopolitical-tensions",
+      "title": "Strait of Hormuz Geopolitical Tensions",
+      "so_far": "The Strait of Hormuz is a critical maritime chokepoint for global oil. Tensions involving Iran, the US, and other regional powers often fluctuate based on sanctions and military posture. These tensions directly influence global energy prices and international diplomatic stability.",
+      "timeline": [
+       {
+        "date": "2026-10-21",
+        "text": "Regional actors have issued threats to close the Strait of Hormuz unless specific conditions are met by the US government.",
+        "link": "https://economictimes.indiatimes.com/news/international/world-news/hormuz-is-closed-until-america-accepts-our-conditions-araghchi-demands-us-to-honour-mou-commitments/articleshow/135079334.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-02",
+        "text": "Diplomatic efforts between Iran and Qatar are providing temporary relief to oil markets, causing prices to slide.",
+        "link": "https://www.thehindubusinessline.com/markets/commodities/oil-prices-fall-over-1-as-iran-qatar-talks-raise-hopes-of-diplomatic-progress/article71655114.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-03",
+        "text": "The cooling of crude oil prices and reduced fears of regional escalation in the Middle East are providing a boost to Indian market confidence.",
+        "link": "https://www.thehindubusinessline.com/markets/indian-markets-likely-to-open-higher-gift-nifty-signals-150-point-gap-up/article71659211.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-10",
+        "text": "Washington signals a renewed commitment to an economic pressure campaign against Iran.",
+        "link": "https://www.thehindubusinessline.com/news/world/irans-economic-pain-to-intensify-in-coming-months-says-marco-rubio/article71687530.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Improved shipping conditions through the Strait of Hormuz have allowed Indian refiners to diversify crude sourcing away from Russia and back toward West Asian suppliers.",
+        "link": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Refiners are actively diversifying crude sources as logistics through the Strait of Hormuz improve.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/articleshow/136259788.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "OPEC+ maintains the status quo on output, indicating a preference for supply stability amid ongoing geopolitical regional tensions.",
+        "link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "ff074088fe53",
-     "title": "India's last homes wait for a power connection",
-     "link": "https://economictimes.indiatimes.com/industry/energy/power/centre-asks-states-to-ensure-power-connections-for-all-households-by-march-2027/articleshow/136252273.cms",
-     "source": "Economic Times",
-     "published": "2026-11-28T17:39:59+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "7aefac3a4b9b",
-     "title": "US targets ship for violating Iran port blockade",
-     "link": "https://economictimes.indiatimes.com/news/international/world-news/us-targets-ship-for-violating-iran-port-blockade/articleshow/136252649.cms",
-     "source": "Economic Times",
-     "published": "2026-11-28T17:33:42+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "556095b5b421",
-     "title": "What should investors do about Lumax Auto Technologies after the recent rally?",
-     "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-about-lumax-auto-technologies-after-the-recent-rally/article71749954.ece",
+     "id": "3b95816fe867",
+     "title": "AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills",
+     "link": "https://www.thehindubusinessline.com/news/national/ap-cm-naidu-asks-state-nda-mps-to-reach-delhi-ahead-of-key-bills/article71757219.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-11-28T16:43:19+00:00",
-     "summary": "At 44x earnings, a growing order-book and ambitions for FY31 seem to be priced in",
-     "explain": null,
+     "published": "2026-11-29T08:33:37+00:00",
+     "summary": "Andhra Pradesh Chief Minister N. Chandrababu Naidu has instructed state MPs from the NDA coalition to gather in Delhi ahead of the introduction of key legislative bills, including one aimed at increasing women's political representation.",
+     "explain": "The NDA is a large coalition of political parties. When a Chief Minister asks MPs to reach the capital, it is to ensure they are physically present to vote for specific government bills. The legislation mentioned refers to efforts to institutionalize women's representation in political bodies.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-indian-parliamentary-legislative-agenda",
+      "title": "Indian Parliamentary Legislative Agenda",
+      "so_far": "The National Democratic Alliance (NDA) is the ruling political coalition in India. Legislative sessions in Delhi often involve intense lobbying and whip-calls to ensure government bills pass through the Parliament.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "AP Chief Minister Naidu is mobilizing coalition support in Delhi for upcoming legislative reforms, specifically focusing on women's political participation.",
+        "link": "https://www.thehindubusinessline.com/news/national/ap-cm-naidu-asks-state-nda-mps-to-reach-delhi-ahead-of-key-bills/article71757219.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "2657be69074c",
+     "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal",
+     "link": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html",
+     "source": "mint - companies",
+     "published": "2026-11-29T08:33:10+00:00",
+     "summary": "British American Tobacco (BAT) intends to sell its remaining 6.3% stake in ITC Hotels for $246 million, continuing its strategy of exiting the hospitality chain.",
+     "explain": "A block deal is a large-scale sale of shares that happens off the open market, usually between institutional investors. Divestment is the process of selling off business units or financial stakes that are no longer part of a company's main strategy.",
+     "related": [],
+     "story": {
+      "id": "business-bat-divestment-from-itc-hotels",
+      "title": "BAT Divestment from ITC Hotels",
+      "so_far": "BAT has held a long-term investment stake in various Indian business ventures. Recently, the company has shifted its strategy to divest from non-core assets to streamline its focus.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "BAT is finalizing its withdrawal from ITC Hotels through a planned $246 million block deal.",
+        "link": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "0010101cc83a",
+     "title": "Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant",
+     "link": "https://www.thehindubusinessline.com/companies/jai-raj-ispat-to-invest-3378-crore-in-second-phase-of-kurnool-steel-plant/article71757209.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-11-29T08:32:47+00:00",
+     "summary": "Jai Raj Ispat announced an investment of ₹3,378 crore for the second phase expansion of its steel plant in the Kurnool district of Andhra Pradesh.",
+     "explain": "An industrial hub is a dedicated zone where the government provides infrastructure like power, transport, and land to encourage companies to build large factories. This investment in steel is significant because it supports local construction and manufacturing demand.",
+     "related": [],
+     "story": {
+      "id": "business-jai-raj-ispat-expansion-project",
+      "title": "Jai Raj Ispat Expansion Project",
+      "so_far": "Jai Raj Ispat is an industrial player in the steel manufacturing sector. The Orvakal Mega Industrial Hub is a government-backed initiative in Andhra Pradesh designed to attract large-scale manufacturing investments.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Jai Raj Ispat is launching a major expansion phase in Kurnool, expected to create 934 jobs at the Orvakal Industrial Hub.",
+        "link": "https://www.thehindubusinessline.com/companies/jai-raj-ispat-to-invest-3378-crore-in-second-phase-of-kurnool-steel-plant/article71757209.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
     }
    ]
   },
@@ -1841,280 +1884,452 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "043118f3247c",
-     "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-     "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-11-28T03:52:36+00:00",
-     "summary": "Gold prices have seen a slight recovery after hitting a 15-month low, though gains are capped by Federal Reserve interest rate concerns.",
-     "explain": "Gold is considered a 'safe-haven' asset, meaning investors buy it when they are worried about the global economy. When the Federal Reserve raises interest rates to combat inflation, it makes the dollar stronger and more attractive to investors, which often pushes the price of gold down. 'Bargain hunting' occurs when investors buy an asset after its price has fallen significantly, hoping it will recover.",
+     "id": "7fca977b8fc5",
+     "title": "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
+     "link": "https://www.livemint.com/market/stock-market-news/best-3-jewellery-stocks-to-buy-experts-pick-titan-blustone-kalyan-jewellers-as-gold-rate-jumps-ahead-of-us-fed-meet-11795938026727.html",
+     "source": "mint - markets",
+     "published": "2026-11-29T09:00:26+00:00",
+     "summary": "Market experts are recommending jewellery stocks like Titan and Kalyan Jewellers, noting the sector's strong performance driven by high gold prices.",
+     "explain": "Jewellery stocks represent companies that sell gold, diamond, and silver ornaments. When gold prices are high, these companies often benefit from increased investor interest, though high costs can sometimes dampen consumer demand. 'Formalization' refers to the transition of the industry from small, independent shops to large, tax-paying, and regulated national chains.",
      "related": [
       {
-       "date": "2026-11-27",
-       "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-       "link": "https://www.livemint.com/market/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks-11795807102935.html",
+       "date": "2026-11-28",
+       "title": "TBZ, PC Jewellers, Kalyan, Titan: Gold price down 30% from peak but these jewellery stocks soar up to 244% in 2026 YTD",
+       "link": "https://www.livemint.com/market/stock-market-news/tbz-pc-jewellers-kalyan-titan-gold-price-down-30-from-peak-but-these-jewellery-stocks-soar-up-to-244-in-2026-ytd-11795852433989.html",
        "source": "mint - markets"
       }
      ],
      "story": {
-      "id": "markets-gold-market-price-fluctuations",
-      "title": "Gold Market Price Fluctuations",
-      "so_far": "Gold is often used by investors as a hedge against inflation and economic uncertainty. Its price is inversely related to the US dollar and interest rates; when the Federal Reserve raises rates, gold—which pays no interest—typically becomes less attractive to investors.",
+      "id": "markets-indian-jewellery-sector-market-trends",
+      "title": "Indian Jewellery Sector Market Trends",
+      "so_far": "The Indian jewellery market has been undergoing a shift from unorganized local players to larger, organized retail chains. Investors track this sector closely as gold remains a culturally significant asset in India, with its price often dictating consumer spending habits during festive seasons.",
       "timeline": [
        {
-        "date": "2026-11-28",
-        "text": "Gold prices are showing a potential weekly gain of nearly 3% following recent 15-month lows, despite pressure from a strong US dollar.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Precious metals have staged a sharp rebound driven by bargain hunting and a cooling of market volatility, though US inflation remains a persistent threat.",
-        "link": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-stage-stunning-comeback-after-15-month-low-can-the-rally-sustain-key-levels-trading-strategy-11795851316845.html",
+        "date": "2026-11-29",
+        "text": "Analysts are highlighting three major jewellery stocks as top buys due to rising formalization and gold price appreciation.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-3-jewellery-stocks-to-buy-experts-pick-titan-blustone-kalyan-jewellers-as-gold-rate-jumps-ahead-of-us-fed-meet-11795938026727.html",
         "source": "mint - markets"
        }
       ]
      }
     },
     {
-     "id": "c567ee1c41ad",
-     "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-     "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-11-27T12:39:54+00:00",
-     "summary": "Brazil’s stock exchange, B3, has delayed the launch of its real-backed stablecoin project until early 2027. The initiative involves collaboration with six major financial institutions.",
-     "explain": "A 'real-backed stablecoin' is a cryptocurrency token that is designed to stay equal in value to one Brazilian Real, supported by reserves held by the exchange. This allows for faster, blockchain-based transfers without the extreme volatility typically seen in assets like Bitcoin.",
-     "related": [],
-     "story": {
-      "id": "markets-brazil-s-real-backed-stablecoin",
-      "title": "Brazil's Real-Backed Stablecoin",
-      "so_far": "Stablecoins are digital assets pegged to the value of a fiat currency like the Brazilian Real. By creating an official exchange-backed version, Brazil aims to modernize its digital finance sector and provide a secure, transparent vehicle for institutional blockchain transactions.",
-      "timeline": [
-       {
-        "date": "2026-11-27",
-        "text": "The B3 exchange postponed its stablecoin project launch, now targeting the first quarter of 2027.",
-        "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The B3 exchange is officially collaborating with six financial institutions to issue a digital token pegged to the national currency.",
-        "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "3069247c320a",
-     "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-     "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News",
-     "published": "2026-11-27T10:51:27+00:00",
-     "summary": "Brazil’s stock exchange, B3, is partnering with six major financial institutions to develop a stablecoin pegged to the Brazilian real.",
-     "explain": "By pegging a stablecoin to the national currency, Brazil's traditional banks are trying to combine the efficiency of blockchain technology with the stability of the local currency. This helps reduce the risks associated with global crypto markets while modernizing financial infrastructure.",
-     "related": [],
-     "story": {
-      "id": "markets-brazil-s-real-backed-stablecoin",
-      "title": "Brazil's Real-Backed Stablecoin",
-      "so_far": "Stablecoins are digital assets pegged to the value of a fiat currency like the Brazilian Real. By creating an official exchange-backed version, Brazil aims to modernize its digital finance sector and provide a secure, transparent vehicle for institutional blockchain transactions.",
-      "timeline": [
-       {
-        "date": "2026-11-27",
-        "text": "The B3 exchange postponed its stablecoin project launch, now targeting the first quarter of 2027.",
-        "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The B3 exchange is officially collaborating with six financial institutions to issue a digital token pegged to the national currency.",
-        "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "708d985f62f4",
-     "title": "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus",
-     "link": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+     "id": "c3dafd7d1600",
+     "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be",
+     "link": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
      "source": "mint - markets",
-     "published": "2026-11-28T17:15:02+00:00",
-     "summary": "The upcoming economic releases will be among the final major data points for 2026, at a time when households, businesses and policymakers continue to grapple with persistent inflation",
-     "explain": null,
+     "published": "2026-11-29T08:21:40+00:00",
+     "summary": "The Nifty 50 experienced profit-taking at the end of November, with market participants now watching for policy signals from the Reserve Bank of India.",
+     "explain": "The Nifty 50 is a benchmark index representing the 50 largest and most liquid stocks on India's National Stock Exchange. 'Profit-taking' happens when investors sell stocks that have gained value to 'lock in' their earnings, which often causes a temporary dip in prices. 'Resistance' is a price level that a stock or index struggles to rise above.",
      "related": [
       {
-       "date": "2026-10-31",
-       "title": "Wall Street week ahead: All eyes on US midterm elections, jobs data; earnings from Apple, AMD and Palantir also in focus",
-       "link": "https://www.livemint.com/market/stock-market-news/wall-street-week-ahead-all-eyes-on-us-midterm-elections-jobs-data-earnings-from-apple-amd-and-palantir-also-in-focus-11793462491155.html",
+       "date": "2026-11-11",
+       "title": "Eternal's IPO investors sitting on 375% gains as stock hits new record high; from ₹76 price to ₹361, what changed?",
+       "link": "https://www.livemint.com/market/stock-market-news/eternals-ipo-investors-sitting-on-375-gains-as-stock-hits-new-record-high-from-rs-76-price-to-rs-361-what-changed-11794391062630.html",
        "source": "mint - markets"
-      }
-     ],
-     "story": null
-    },
-    {
-     "id": "d3ab843c757e",
-     "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-     "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News",
-     "published": "2026-11-27T04:45:47+00:00",
-     "summary": "Binance has restored all customer withdrawals after a massive $6.3 billion hack occurred last month.",
-     "explain": "A crypto exchange is a digital marketplace where users buy and sell cryptocurrencies. When a hack occurs, the exchange must freeze activity to stop further theft and verify the integrity of the remaining balances. Restoring withdrawals indicates that the platform has secured its systems and confirmed user account data is safe.",
-     "related": [
-      {
-       "date": "2026-11-01",
-       "title": "Binance says phase one of withdrawals opens after $6.3B hack",
-       "link": "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-       "source": "Cointelegraph.com News"
       },
       {
-       "date": "2026-11-26",
-       "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-       "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-       "source": "Cointelegraph.com News"
+       "date": "2026-11-15",
+       "title": "Nifty 50 above 25,000, holds key moving averages: Is Buy-On-Dips right strategy? Here's what stock market experts say",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-50-above-25-000-holds-key-moving-averages-is-buy-on-dips-right-strategy-heres-what-stock-market-experts-say-11794726896459.html",
+       "source": "mint - markets"
       }
      ],
      "story": {
-      "id": "markets-binance-6-3-billion-security-breach",
-      "title": "Binance $6.3 Billion Security Breach",
-      "so_far": "In late October 2026, the global cryptocurrency exchange Binance suffered a major security breach resulting in the loss of $6.3 billion in assets. Following the incident, the platform paused withdrawals to investigate and secure user funds, gradually phasing in restores over the month of November.",
+      "id": "markets-indian-stock-market-volatility",
+      "title": "Indian Stock Market Volatility",
+      "so_far": "The Nifty and Sensex are the two primary benchmarks for the Indian stock market. They track the performance of the largest companies across various sectors. Investors monitor global indices like the Dow Jones Industrial Average (DJIA) and the GIFT Nifty—an offshore derivative index—to predict how the Indian market might behave when it opens locally.",
       "timeline": [
        {
-        "date": "2026-10-29",
-        "text": "The breach was officially confirmed as the largest crypto hack to date.",
-        "link": "https://www.coindesk.com/business/2026/10/29/potential-multi-billion-binance-hack-hitting-crypto-markets",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
+        "date": "2026-11-18",
+        "text": "The Indian market faces a potential weak opening as technical indicators show resistance for the Nifty near 25,500.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-18-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11794962131039.html",
+        "source": "mint - markets"
        },
        {
-        "date": "2026-10-30",
-        "text": "Binance is actively investigating the breach and has pledged to cover user losses while security firms link the activity to North Korean actors.",
-        "link": "https://cointelegraph.com/news/live-updates-binance-63b-hack-linked-to-north-koreas-tradertraitor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
+        "date": "2026-11-19",
+        "text": "Domestic Indian markets are expected to open lower due to negative signals from the GIFT Nifty index and recent losses in the Sensex and Nifty.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-jio-financial-nalco-bharat-forge-sky-gold-dalmia-bharat-and-7-others-in-focus-11795052380903.html",
+        "source": "mint - markets"
        },
        {
-        "date": "2026-10-30",
-        "text": "The breach continues to evolve as further vulnerabilities are identified within the exchange's infrastructure.",
-        "link": "https://www.coindesk.com/markets/2026/10/30/live-news-binance-hack-rattles-crypto-as-intel-plunges-and-ai-spending-fears-hit-tech",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "TRM Labs has identified potential links between the theft and North Korea-affiliated hackers.",
-        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/biggest-crypto-heist-in-history-how-binances-6-billion-hack-rattled-markets-and-what-it-means-for-investors/articleshow/135348042.cms",
+        "date": "2026-11-19",
+        "text": "The GIFT Nifty signals a negative start for Indian equities as they face mixed global market conditions.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-green-share-price-19-november-2026/liveblog/135975324.cms",
         "source": "Markets-Economic Times"
        },
        {
-        "date": "2026-10-30",
-        "text": "Technical analysis suggests the Ethereum upgrade EIP-7702 likely facilitated the bypass of withdrawal safeguards.",
-        "link": "https://cointelegraph.com/news/binance-hack-security-ethereum-eip-7702-role?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "The stolen funds total over 18,000 BTC and 500,000 ETH, surpassing the corporate reserves of major competitors like Coinbase.",
-        "link": "https://cointelegraph.com/news/binance-hacker-bitcoin-holdings-exceed-coinbase-btc-treasury?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-10-31",
-        "text": "Binance announced a plan to cover losses for customers after a $6.3 billion cyberattack targeted the exchange's digital assets.",
-        "link": "https://www.livemint.com/market/cryptocurrency/binance-replaces-90-of-stolen-crypto-after-record-6-3-billion-hack-pledges-to-cover-remaining-losses-11793469971870.html",
+        "date": "2026-11-19",
+        "text": "Indian equities are expected to fall following Wall Street losses and a stronger US dollar.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-19-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795048871272.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-01",
-        "text": "The exchange has begun the process of allowing users to withdraw their funds again, starting with Bitcoin, as part of its recovery efforts.",
-        "link": "https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-11-01",
-        "text": "Investigators have identified the North Korean group 'TraderTraitor' as the culprit behind the massive theft.",
-        "link": "https://www.livemint.com/market/stock-market-news/binance-hack-inside-24-hours-at-crypto-s-biggest-ever-6-3-bn-internet-bank-robbery-full-story-from-4-20-pm-thursday-11793520978709.html",
+        "date": "2026-11-20",
+        "text": "The Indian market is showing resilience, outperforming global trends for the moment, but faces potential pressure from international market slides.",
+        "link": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-extends-winning-run-as-global-markets-slide-11795181421343.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-01",
-        "text": "The FBI has officially blamed North Korea for the $6.3 billion theft, while Binance confirms the first phase of withdrawal services is live.",
-        "link": "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
+        "date": "2026-11-21",
+        "text": "Nifty and Sensex recorded a four-session winning streak while investors look ahead to a busy week of corporate earnings and shareholder rewards.",
+        "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-rights-issue-record-dates-next-week-nov-23-27-pashupati-cotspin-zee-ent-varvee-and-more-11795245232145.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-22",
+        "text": "The Nifty 50 has shown strong resilience, with experts identifying 26,000 as the next major resistance level for the upcoming week.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-nifty-posts-longest-weekly-winning-streak-in-5-months-will-rally-survive-next-week-nov-2327-11795350642959.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-25",
+        "text": "Indices pulled back significantly from daily highs as traders reacted to negative cues from Asian and US markets, ending the day with caution.",
+        "link": "https://www.livemint.com/market/stock-market-news/rollercoaster-ride-in-stock-market-today-nifty-pares-gains-by-270-points-sensex-crashes-over-900-from-days-high-11795593625240.html",
+        "source": "mint - markets"
        },
        {
         "date": "2026-11-26",
-        "text": "The platform has finalized the recovery process, returning full access to customers.",
-        "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
+        "text": "J.P. Morgan raised its outlook for the Nifty 50, suggesting Indian equities offer stability for investors moving away from volatile AI stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-j-p-morgan-calls-indian-stocks-a-safe-haven-from-ai-trades-sees-12-upside-key-reasons-11795710323279.html",
+        "source": "mint - markets"
        },
        {
-        "date": "2026-11-27",
-        "text": "The exchange has fully resumed normal operations and withdrawal capabilities four weeks after the incident.",
-        "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
+        "date": "2026-11-28",
+        "text": "The Nifty index snapped its four-week winning streak, falling 0.75% as analysts issue cautious buy recommendations.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Nifty 50 faces key resistance at 25,900–26,100 as traders weigh rising crude prices and upcoming policy decisions.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Investors are utilizing derivatives to hedge against potential losses, signaling skepticism despite the recent positive monthly performance.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+        "source": "Markets-Economic Times"
        }
       ]
      }
     },
     {
-     "id": "0bcd6f990876",
-     "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-     "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News",
-     "published": "2026-11-28T16:01:54+00:00",
-     "summary": "",
-     "explain": null,
+     "id": "c2673716ddff",
+     "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-11-29T08:00:39+00:00",
+     "summary": "Recent data highlights companies like BSE and Hindustan Zinc that have achieved significant revenue growth of up to 170% over the past year.",
+     "explain": "Revenue growth measures how much a company's total sales have increased over a specific period. High revenue growth is generally viewed as a positive sign that a company is gaining market share or successfully selling more of its products. BSE refers to the Bombay Stock Exchange, which is both an exchange and a listed company.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-high-growth-indian-equities",
+      "title": "High-Growth Indian Equities",
+      "so_far": "In a volatile market, investors often search for 'outlier' companies that demonstrate revenue growth far exceeding the broader economic average. This analysis compares current performance against figures from the previous year to identify firms scaling their operations effectively.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "New analysis identifies a group of stocks showing exceptional year-over-year revenue expansion, signaling strong business momentum.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "9886f96f881c",
-     "title": "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch",
-     "link": "https://www.livemint.com/market/commodities/gold-silver-and-platinum-prices-rise-as-demand-for-precious-metals-strengthens-key-levels-to-watch-11795876887313.html",
+     "id": "f38b9cb9ae66",
+     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+     "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph.com News",
+     "published": "2026-11-29T07:55:00+00:00",
+     "summary": "Elon Musk indicated that Google is looking to rent additional computing capacity from his aerospace company, SpaceX.",
+     "explain": "Computing capacity refers to the processing power available to run software programs, such as AI. Data centers are large facilities filled with servers that perform these complex calculations. SpaceX is primarily known for space travel, but like other Musk-led companies, it possesses significant technological infrastructure that can be leveraged for AI and cloud computing.",
+     "related": [],
+     "story": {
+      "id": "markets-ai-infrastructure-demand-growth",
+      "title": "AI Infrastructure Demand Growth",
+      "so_far": "As the global AI boom intensifies, the primary limiting factor for tech companies has shifted from software capability to the physical infrastructure—specifically chips and data centers—required to run complex AI models. Major tech firms are increasingly outsourcing or partnering with hardware-heavy entities to meet this need.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Google is reportedly seeking increased data center computing power from SpaceX as the AI sector continues its rapid expansion.",
+        "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "78dbd41cc77d",
+     "title": "Options show scepticism in world’s best stock market this month",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-11-29T07:54:38+00:00",
+     "summary": "Despite a record rally in November, Indian market participants are showing increased caution through higher demand for downside protection in options trading.",
+     "explain": "Options are financial derivatives that give investors the right to buy or sell an asset at a set price, often used to 'hedge' or protect a portfolio against a market downturn. 'Downside protection' means the investor is buying insurance against their stocks falling. A 'derivative' is a contract whose value is linked to the performance of an underlying asset like a stock or index.",
+     "related": [],
+     "story": {
+      "id": "markets-indian-stock-market-volatility",
+      "title": "Indian Stock Market Volatility",
+      "so_far": "The Nifty and Sensex are the two primary benchmarks for the Indian stock market. They track the performance of the largest companies across various sectors. Investors monitor global indices like the Dow Jones Industrial Average (DJIA) and the GIFT Nifty—an offshore derivative index—to predict how the Indian market might behave when it opens locally.",
+      "timeline": [
+       {
+        "date": "2026-11-18",
+        "text": "The Indian market faces a potential weak opening as technical indicators show resistance for the Nifty near 25,500.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-18-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11794962131039.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "Domestic Indian markets are expected to open lower due to negative signals from the GIFT Nifty index and recent losses in the Sensex and Nifty.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-coal-india-jio-financial-nalco-bharat-forge-sky-gold-dalmia-bharat-and-7-others-in-focus-11795052380903.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "The GIFT Nifty signals a negative start for Indian equities as they face mixed global market conditions.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-green-share-price-19-november-2026/liveblog/135975324.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "Indian equities are expected to fall following Wall Street losses and a stronger US dollar.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-19-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795048871272.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-20",
+        "text": "The Indian market is showing resilience, outperforming global trends for the moment, but faces potential pressure from international market slides.",
+        "link": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-extends-winning-run-as-global-markets-slide-11795181421343.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-21",
+        "text": "Nifty and Sensex recorded a four-session winning streak while investors look ahead to a busy week of corporate earnings and shareholder rewards.",
+        "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-rights-issue-record-dates-next-week-nov-23-27-pashupati-cotspin-zee-ent-varvee-and-more-11795245232145.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-22",
+        "text": "The Nifty 50 has shown strong resilience, with experts identifying 26,000 as the next major resistance level for the upcoming week.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-nifty-posts-longest-weekly-winning-streak-in-5-months-will-rally-survive-next-week-nov-2327-11795350642959.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-25",
+        "text": "Indices pulled back significantly from daily highs as traders reacted to negative cues from Asian and US markets, ending the day with caution.",
+        "link": "https://www.livemint.com/market/stock-market-news/rollercoaster-ride-in-stock-market-today-nifty-pares-gains-by-270-points-sensex-crashes-over-900-from-days-high-11795593625240.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "J.P. Morgan raised its outlook for the Nifty 50, suggesting Indian equities offer stability for investors moving away from volatile AI stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-j-p-morgan-calls-indian-stocks-a-safe-haven-from-ai-trades-sees-12-upside-key-reasons-11795710323279.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-28",
+        "text": "The Nifty index snapped its four-week winning streak, falling 0.75% as analysts issue cautious buy recommendations.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Nifty 50 faces key resistance at 25,900–26,100 as traders weigh rising crude prices and upcoming policy decisions.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Investors are utilizing derivatives to hedge against potential losses, signaling skepticism despite the recent positive monthly performance.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "05bb25b20db6",
+     "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
+     "link": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
      "source": "mint - markets",
-     "published": "2026-11-28T14:57:37+00:00",
-     "summary": "The broader outlook for precious metals will depend on changes in investor sentiment, movements in the US dollar and Treasury yields, and developments in global financial markets",
-     "explain": null,
-     "related": [
-      {
-       "date": "2026-11-27",
-       "title": "Gold vs silver: Precious metals prices crashed and rebounded - which of them could deliver better returns in 2027?",
-       "link": "https://www.livemint.com/market/commodities/gold-vs-silver-precious-metals-prices-crashed-and-rebounded-which-of-them-could-deliver-better-returns-in-2027-11795767982019.html",
-       "source": "mint - markets"
-      }
-     ],
-     "story": null
+     "published": "2026-11-29T07:31:19+00:00",
+     "summary": "Market experts suggest that the upcoming US Federal Reserve interest rate decision will be the primary driver for future gold price movements.",
+     "explain": "The US Federal Reserve (the Fed) is the central bank of the United States. Its decisions on interest rates influence the global economy and the value of the US dollar. Because gold is priced in dollars, a strong dollar often makes gold more expensive for international buyers, which can lead to price drops.",
+     "related": [],
+     "story": {
+      "id": "markets-global-gold-market-outlook",
+      "title": "Global Gold Market Outlook",
+      "so_far": "Gold is often viewed as a hedge against inflation and economic uncertainty. Its price is inversely related to interest rates: when rates rise, gold (which pays no interest) becomes less attractive, and when rates fall, it typically becomes more valuable.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Analysts are warning investors to prepare for volatility in gold prices based on potential shifts in Federal Reserve policy.",
+        "link": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
     },
     {
-     "id": "02fb82eb3da6",
-     "title": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
-     "link": "https://www.livemint.com/market/commodities/gold-price-forecast-can-precious-metal-fall-below-1-00-000-per-10-grams-in-the-near-term-experts-views-11795874325765.html",
+     "id": "acbc3c54e68d",
+     "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+     "link": "https://www.livemint.com/market/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin-11795936560252.html",
      "source": "mint - markets",
-     "published": "2026-11-28T14:48:12+00:00",
-     "summary": "Gold price forecast: Gold prices have faced pressure from expectations of a more hawkish US Federal Reserve, elevated bond yields and a stronger US dollar.",
-     "explain": null,
+     "published": "2026-11-29T07:15:59+00:00",
+     "summary": "South Korea is considering doubling its stock market rescue fund to approximately $15 billion as regulators discuss new interventions.",
+     "explain": "Market fragility refers to a state where an exchange is prone to sudden, sharp declines due to low confidence or external economic shocks. A rescue fund acts as a 'buyer of last resort,' helping to maintain order when private investors are fleeing the market.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-south-korea-market-stabilization",
+      "title": "South Korea Market Stabilization",
+      "so_far": "Stock rescue funds are government-backed pools of capital used to purchase shares during periods of extreme market panic, designed to prevent fire sales and stabilize the national index.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "Reports suggest a significant capital injection is being planned for the national stock rescue fund to address ongoing market fragility.",
+        "link": "https://www.livemint.com/market/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin-11795936560252.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
     },
     {
-     "id": "7d7a53118a38",
-     "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-     "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News",
-     "published": "2026-11-28T14:00:00+00:00",
-     "summary": "",
-     "explain": null,
+     "id": "fa429d981d22",
+     "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-11-29T07:06:37+00:00",
+     "summary": "Brokerage firm Jefferies has issued 'buy' recommendations for seven stocks across various sectors, including banking, hospitality, and energy, projecting up to 28% returns.",
+     "explain": "A brokerage firm is a company that buys and sells stocks for clients and often provides independent research. 'Earnings prospects' refers to the projected future profits of a company. Analysts look at these figures to determine if a stock is currently 'undervalued'—meaning it is priced lower than what it is actually worth.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-jefferies-market-recommendations",
+      "title": "Jefferies Market Recommendations",
+      "so_far": "Institutional brokerages regularly publish research reports that analyze the financial health of companies and provide 'buy,' 'sell,' or 'hold' ratings. These reports are influential as they reach a wide network of mutual fund managers and retail investors.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "New analyst picks include BPCL, Chalet Hotels, and IDFC First Bank, focusing on sectors with strong earnings growth potential.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "583d93d14add",
-     "title": "Mint Money Festival | Vijay Kedia outlines 10 investing rules for younger investors",
-     "link": "https://www.livemint.com/market/mint-money-festival-vijay-kedia-10-investing-rules-younger-investors-11795872055485.html",
+     "id": "ba845d931f65",
+     "title": "Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",
+     "link": "https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html",
      "source": "mint - markets",
-     "published": "2026-11-28T13:56:22+00:00",
-     "summary": "From doing your own research and avoiding borrowed money to staying invested for the long term, ace investor Vijay Kedia recast time-tested market wisdom in Gen Z language at the Mint Money Festival 2026.",
-     "explain": null,
+     "published": "2026-11-29T06:59:50+00:00",
+     "summary": "JM Financial has updated its three-year list of long-term investment bets, adding seven new companies and focusing on business performance metrics.",
+     "explain": "A 'long-term bet' refers to a stock an analyst believes will grow significantly over several years. By focusing on 'earnings growth' instead of just 'valuation expansion,' the analyst is prioritizing companies that are actually making more money through their operations rather than just seeing their stock price rise due to market hype.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-long-term-investment-picks",
+      "title": "Long-term Investment Picks",
+      "so_far": "Long-term investing is a strategy where investors hold assets for years, looking past short-term volatility to capture the growth of a company over time. Brokerages refresh these lists periodically to reflect changes in the economic environment and company-specific health.",
+      "timeline": [
+       {
+        "date": "2026-11-29",
+        "text": "The updated list features 15 companies, prioritizing sustainable earnings growth over simple price expansion.",
+        "link": "https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b3d827a61023",
+     "title": "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+     "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
+     "source": "mint - markets",
+     "published": "2026-11-29T06:50:56+00:00",
+     "summary": "Analyst Ganesh Dongre identifies PNB, Cipla, and Aditya Birla Real Estate as potential buys, emphasizing the need for the Nifty to maintain certain technical levels.",
+     "explain": "In technical analysis, a 'support level' is a price range where a stock or index historically finds enough buying interest to prevent it from falling further. If the index stays above this level, analysts believe the upward trend remains intact. A 'stop-loss' is a pre-set order to sell a stock if it drops to a certain price, used to limit potential losses.",
+     "related": [],
+     "story": {
+      "id": "markets-indian-market-technical-recommendations",
+      "title": "Indian Market Technical Recommendations",
+      "so_far": "Technical analysis is the study of price charts and volume data to forecast future moves, distinct from evaluating a company's business health. Foreign Institutional Investors (FIIs) are large global funds whose buying or selling can move the entire Indian market.",
+      "timeline": [
+       {
+        "date": "2026-11-02",
+        "text": "Mirae Asset Sharekhan identified 15 stocks for the new Hindu fiscal year, Samvat 2083, focusing on growth sectors like telecom and banking.",
+        "link": "https://www.livemint.com/market/stock-market-news/diwali-2026-samvat-2083-stock-picks-airtel-icici-bank-l-t-among-15-shares-by-mirae-asset-sharekhan-full-list-11793614146806.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-07",
+        "text": "HDFC Securities issued new buy recommendations for several stocks across the oil, gas, IT, and finance sectors with a one-year time horizon.",
+        "link": "https://www.livemint.com/market/stock-market-news/diwali-2026-muhurat-trading-stocks-hdfc-sec-lists-bpcl-hcl-tech-zensar-and-more-to-buy-for-nov-8-targets-stop-loss-11794042906368.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-09",
+        "text": "Technical indicators suggest a modest rise for the Nifty at the start of the trading week.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-9-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11794185270930.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-10",
+        "text": "New recommendations were issued based on expert market analysis for the upcoming trading session.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-11-november-from-marketsmith-india-11794226262086.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-12",
+        "text": "Technical analyst Raja Venkatraman has shared specific trade strategies for November 12.",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-12-november-11794445516571.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-14",
+        "text": "The index is testing overhead resistance after rebounding from the 200-week moving average.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-nifty-bulls-overcome-key-resistance-levels/articleshow/135829497.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-15",
+        "text": "Analysts identified a support level at 25,000 for the Nifty 50, suggesting a positive bias for the market above this mark.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-lloyds-engineering-niva-bupa-vedanta-power-by-sumeet-bagadia-targets-stoploss-11794674607528.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-16",
+        "text": "Technical analyst Raja Venkatraman has released new stock recommendations for the start of the trading week.",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-16-november-11794759546498.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-16",
+        "text": "MarketSmith India has issued fresh stock picks based on their performance screening criteria.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-16-november-from-marketsmith-india-11794745234974.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-17",
+        "text": "New investment insights and stock picks have been provided by MarketSmith India for today's trading session.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-17-november-from-marketsmith-india-11794834560676.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "New stock recommendations were issued for November 19, focusing on technical analysis strategies for traders.",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-19-november-11795049041614.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Market participants are being advised to watch the 25,800–26,000 zone as a critical support level for the current Nifty rally.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
     }
    ]
   }
