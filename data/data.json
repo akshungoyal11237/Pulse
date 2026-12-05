@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T09:37:32.800730+00:00",
- "prices_generated": "2026-12-05T11:25:49.357959+00:00",
+ "generated": "2026-12-05T18:51:27.725821+00:00",
+ "prices_generated": "2026-12-05T18:51:27.725821+00:00",
  "ai": "gemini",
- "pulse": "Indian markets closed with modest gains today, supported by strong performance in the banking sector and positive sentiment surrounding industrial expansions. In contrast, US markets saw a sharp decline, possibly driven by broader investor caution regarding new regulatory probes into major AI companies. Meanwhile, Bitcoin and other cryptocurrencies retreated slightly alongside a drop in global oil prices, which were likely weighed down by Saudi Arabia's decision to cut prices for Asian markets.",
+ "pulse": "Indian markets saw modest gains today, led by strong momentum in the banking sector, while US indices faced significant declines likely due to concerns surrounding major tech firms. Cryptocurrencies experienced a sharp sell-off as investors rotated capital away from riskier digital assets, potentially favoring safe-haven commodities like gold. Meanwhile, the rupee weakened against the dollar, which may be tied to broader global economic uncertainty and shifting investor sentiment.",
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -247,10 +247,10 @@
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 43789.1992,
-   "change": -1569.0898,
-   "pct": -3.46,
-   "pct_1m": -42.34,
+   "price": 43535.2109,
+   "change": -1823.0781,
+   "pct": -4.02,
+   "pct_1m": -42.67,
    "spark": [
     75942.125,
     75746.9297,
@@ -282,17 +282,17 @@
     58867.9922,
     52760.8906,
     45358.2891,
-    43789.1992
+    43535.2109
    ],
    "asof": "2026-12-05"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1396.8,
-   "change": -15.5503,
-   "pct": -1.1,
-   "pct_1m": -37.49,
+   "price": 1327.85,
+   "change": -84.5004,
+   "pct": -5.98,
+   "pct_1m": -40.57,
    "spark": [
     2234.4763,
     2235.0474,
@@ -324,17 +324,17 @@
     1645.0164,
     1610.955,
     1412.3503,
-    1396.8
+    1327.85
    ],
    "asof": "2026-12-05"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 56.75,
-   "change": -0.8325,
-   "pct": -1.45,
-   "pct_1m": -36.34,
+   "price": 56.18,
+   "change": -1.4025,
+   "pct": -2.44,
+   "pct_1m": -36.98,
    "spark": [
     89.1434,
     90.0594,
@@ -366,7 +366,7 @@
     70.4426,
     68.7946,
     57.5825,
-    56.75
+    56.18
    ],
    "asof": "2026-12-05"
   },
@@ -473,6 +473,41 @@
     1.0813
    ],
    "asof": "2026-12-04"
+  },
+  "GBPINR=X": {
+   "symbol": "GBPINR=X",
+   "name": "GBP/INR",
+   "price": 120.7438,
+   "change": 1.0973,
+   "pct": 0.92,
+   "pct_1m": -5.02,
+   "spark": [
+    127.1304,
+    127.3535,
+    127.1135,
+    125.5641,
+    126.2385,
+    124.2259,
+    124.4102,
+    124.4156,
+    124.5348,
+    123.8842,
+    123.4515,
+    122.8714,
+    122.0962,
+    121.1972,
+    121.0932,
+    121.6827,
+    120.9523,
+    121.1632,
+    121.8096,
+    120.3481,
+    120.4465,
+    121.0401,
+    119.6465,
+    120.7438
+   ],
+   "asof": "2026-12-05"
   },
   "GC=F": {
    "symbol": "GC=F",
@@ -825,41 +860,6 @@
     450.0
    ],
    "asof": "2026-12-04"
-  },
-  "GBPINR=X": {
-   "symbol": "GBPINR=X",
-   "name": "GBP/INR",
-   "price": 120.7438,
-   "change": 1.0973,
-   "pct": 0.92,
-   "pct_1m": -5.02,
-   "spark": [
-    127.1304,
-    127.3535,
-    127.1135,
-    125.5641,
-    126.2385,
-    124.2259,
-    124.4102,
-    124.4156,
-    124.5348,
-    123.8842,
-    123.4515,
-    122.8714,
-    122.0962,
-    121.1972,
-    121.0932,
-    121.6827,
-    120.9523,
-    121.1632,
-    121.8096,
-    120.3481,
-    120.4465,
-    121.0401,
-    119.6465,
-    120.7438
-   ],
-   "asof": "2026-12-05"
   }
  },
  "mutual_funds": [
@@ -951,243 +951,370 @@
    "label": "India",
    "articles": [
     {
-     "id": "c8567011c65b",
-     "title": "Hundreds Stranded Near Atal Tunnel In Himachal As Heavy Snow Chokes Road",
-     "link": "https://www.ndtv.com/india-news/hundreds-stranded-near-atal-tunnel-in-himachal-as-heavy-snow-chokes-road-12420502#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-05T07:33:35+00:00",
-     "summary": "Hundreds of vehicles were stranded near the Atal Tunnel in Himachal Pradesh following heavy snowfall. Authorities have since guided the vehicles to safety, though mountain passes remain affected by weather.",
-     "explain": "The Atal Tunnel is a tunnel built to provide all-weather road access to remote high-altitude regions in the Himalayas. When heavy snow occurs, roads become blocked or too slippery for safe travel, forcing authorities to halt traffic until snow-clearing operations are complete. These events highlight the logistical difficulty of maintaining transportation in India's mountainous northern regions during the winter.",
+     "id": "d58a2f61cdeb",
+     "title": "Jayalalithaa’s 10th death anniversary displays widening gulf between Palaniswami and his detractors",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/jayalalithaas-10th-death-anniversary-displays-widening-gulf-between-palaniswami-and-his-detractors/article71781390.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-05T18:40:17+00:00",
+     "summary": "Internal friction within Tamil Nadu's AIADMK party has deepened, as leader Edappadi Palaniswami and his critics held separate ceremonies to mark the 10th death anniversary of former Chief Minister J. Jayalalithaa.",
+     "explain": "The AIADMK is a major political party in the southern state of Tamil Nadu. The story refers to the ongoing struggle for control and ideological direction between Edappadi Palaniswami, the current leader, and various dissenting factions within the party. This fragmentation is significant because it impacts the party's ability to act as a united opposition in the state.",
      "related": [],
      "story": {
-      "id": "india-himachal-pradesh-winter-weather-disrupti",
-      "title": "Himachal Pradesh Winter Weather Disruptions",
-      "so_far": "The Atal Tunnel is a strategically important high-altitude highway tunnel in Himachal Pradesh that provides year-round connectivity to the Lahaul-Spiti valley. During winter months, the region experiences heavy snowfall and sub-zero temperatures, which frequently lead to the closure of roads and mountain passes due to avalanche risks and hazardous driving conditions. Local authorities manage these risks through seasonal traffic restrictions and emergency response teams to ensure traveler safety.",
+      "id": "india-aiadmk-internal-political-factions",
+      "title": "AIADMK Internal Political Factions",
+      "so_far": "The All India Anna Dravida Munnetra Kazhagam (AIADMK) has faced significant leadership struggles since the passing of its iconic leader, J. Jayalalithaa, in 2016. Internal power battles between various factions have frequently led to public splits, affecting the party's cohesion and influence in Tamil Nadu politics.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Heavy snowfall near the Atal Tunnel resulted in the temporary stranding of hundreds of vehicles, prompting emergency clearance efforts.",
-        "link": "https://www.ndtv.com/india-news/hundreds-stranded-near-atal-tunnel-in-himachal-as-heavy-snow-chokes-road-12420502#publisher=newsstand",
+        "text": "The widening rift in the AIADMK leadership was visibly highlighted by separate memorial events held by the party leader and his dissident former ministers.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/jayalalithaas-10th-death-anniversary-displays-widening-gulf-between-palaniswami-and-his-detractors/article71781390.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ef6382d819ea",
+     "title": "'Ayodhya Of The South': What PM's Visit To Madurai Temple Means Amid 'Deepam' Row",
+     "link": "https://www.ndtv.com/india-news/ayodhya-of-the-south-what-pms-visit-to-madurai-temple-means-amid-the-deepam-row-12423170#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-05T18:18:39+00:00",
+     "summary": "Prime Minister is scheduled to visit a historic temple in Madurai, a site recently central to a religious controversy regarding the lighting of the 'Deepam' lamp.",
+     "explain": "A 'Deepam' refers to a ceremonial lamp lighting. The controversy involves disagreements over who has the right to manage these rituals and the role of the state versus religious authorities. The Prime Minister's visit is politically sensitive as it draws national attention to this localized religious and administrative dispute.",
+     "related": [],
+     "story": {
+      "id": "india-madurai-temple-deepam-controversy",
+      "title": "Madurai Temple Deepam Controversy",
+      "so_far": "Religious sites in India are often at the center of administrative and judicial scrutiny regarding the management of traditions and public access. Disputes often arise when traditional practices are interrupted by local government restrictions, eventually leading to court interventions to allow or forbid specific religious activities.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The Prime Minister's visit to the Madurai temple occurs while the site remains a point of contention following a court-ordered lighting of the traditional Deepam lamp.",
+        "link": "https://www.ndtv.com/india-news/ayodhya-of-the-south-what-pms-visit-to-madurai-temple-means-amid-the-deepam-row-12423170#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       }
+      ]
+     }
+    },
+    {
+     "id": "14d98b092619",
+     "title": "Man arrested for murdering co-worker over mobile phone in Belagavi",
+     "link": "https://www.thehindu.com/news/national/karnataka/man-arrested-for-murdering-co-worker-over-mobile-phone-in-belagavi/article71781567.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-05T18:17:39+00:00",
+     "summary": "A migrant worker has been arrested in Belagavi for allegedly murdering a co-worker following a dispute over a mobile phone.",
+     "explain": "This is a local criminal case involving a violent interpersonal dispute. In India, such incidents trigger standard police investigations and criminal proceedings under the Indian Penal Code to determine guilt and intent.",
+     "related": [
+      {
+       "date": "2026-11-25",
+       "title": "Man arrested for murdering his wife over family dispute",
+       "link": "https://www.thehindu.com/news/national/tamil-nadu/man-arrested-for-murdering-his-wife-over-family-dispute/article71742418.ece",
+       "source": "India Latest News: Top National Headline"
+      }
+     ],
+     "story": {
+      "id": "india-crime-and-investigation-reports",
+      "title": "Crime and Investigation Reports",
+      "so_far": "Remand refers to the period during which an accused person is held in custody while a criminal investigation is ongoing. Being released from remand does not mean the investigation has ended or that charges have been dropped, but rather that the legal window for pre-trial detention has concluded or bail has been granted.",
+      "timeline": [
+       {
+        "date": "2026-11-17",
+        "text": "Authorities in Vellore seized a clandestine gun-manufacturing unit, linking it to wider concerns over gun violence.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/tribal-man-arrested-in-vellore-for-running-country-made-gun-making-unit/article71707996.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-17",
+        "text": "Police arrested a syndicate in Hyderabad for misbranding aluminum-coated sweets and bakery items as silver-leaf products.",
+        "link": "https://www.thehindu.com/news/cities/Hyderabad/aluminium-foil-disguised-as-silver-foil-used-in-sweets-paan-and-bakery-products/article71711303.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-18",
+        "text": "Authorities have launched an investigation following the discovery of a woman's body in a garbage pile.",
+        "link": "https://www.ndtv.com/india-news/womans-body-found-in-garbage-pile-in-uttarakhands-dehradun-cops-12346263#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        },
        {
-        "date": "2026-12-05",
-        "text": "Rescue teams cleared over 200 vehicles from the area near the Atal Tunnel after snow accumulation blocked transit.",
-        "link": "https://www.thehindu.com/news/national/himachal-pradesh/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut/article71780083.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "c40b75a40f87",
-     "title": "Over 200 vehicles stranded near Atal Tunnel guided out after heavy snow; several roads shut",
-     "link": "https://www.thehindu.com/news/national/himachal-pradesh/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut/article71780083.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T05:55:51+00:00",
-     "summary": "Following heavy snowfall in Himachal Pradesh, over 200 stranded vehicles were successfully guided away from the Atal Tunnel area. Several regional roads remain closed due to ongoing adverse weather.",
-     "explain": "When heavy snowfall makes high-altitude roads treacherous, authorities often restrict vehicle movement to prevent accidents or motorists from being trapped. In this instance, local police and emergency teams coordinated to move travelers out of the affected zone to safer, lower-altitude areas.",
-     "related": [],
-     "story": {
-      "id": "india-himachal-pradesh-winter-weather-disrupti",
-      "title": "Himachal Pradesh Winter Weather Disruptions",
-      "so_far": "The Atal Tunnel is a strategically important high-altitude highway tunnel in Himachal Pradesh that provides year-round connectivity to the Lahaul-Spiti valley. During winter months, the region experiences heavy snowfall and sub-zero temperatures, which frequently lead to the closure of roads and mountain passes due to avalanche risks and hazardous driving conditions. Local authorities manage these risks through seasonal traffic restrictions and emergency response teams to ensure traveler safety.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Heavy snowfall near the Atal Tunnel resulted in the temporary stranding of hundreds of vehicles, prompting emergency clearance efforts.",
-        "link": "https://www.ndtv.com/india-news/hundreds-stranded-near-atal-tunnel-in-himachal-as-heavy-snow-chokes-road-12420502#publisher=newsstand",
+        "date": "2026-11-18",
+        "text": "Police filed organized crime charges against a smuggling ring after a targeted attack on officers.",
+        "link": "https://www.ndtv.com/india-news/8-car-convoy-of-liquor-smugglers-try-to-mow-down-police-team-in-gujarat-12346189#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        },
        {
-        "date": "2026-12-05",
-        "text": "Rescue teams cleared over 200 vehicles from the area near the Atal Tunnel after snow accumulation blocked transit.",
-        "link": "https://www.thehindu.com/news/national/himachal-pradesh/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut/article71780083.ece",
+        "date": "2026-11-26",
+        "text": "Authorities are investigating a targeted fatal shooting that occurred within a business establishment in Uttar Pradesh.",
+        "link": "https://www.ndtv.com/india-news/35-year-old-man-shot-dead-inside-salon-in-up-cops-12382468#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "A suicide case in Uttar Pradesh is linked to the aftermath of a minor's alleged rape, underscoring intense social distress.",
+        "link": "https://www.ndtv.com/india-news/distressed-over-minor-daughters-rape-up-father-dies-by-suicide-cops-12399035#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-02",
+        "text": "A case has been booked against a YouTuber for domestic cruelty and the alleged non-consensual recording of private videos.",
+        "link": "https://www.thehindu.com/news/national/kerala/popular-keralam-youtuber-shaji-pappan-absconding-after-wife-alleges-cruelty-threat-to-leak-private-video/article71768066.ece",
         "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "510bb6e738b0",
-     "title": "AAP Scores Big Ahead Of Punjab Polls, Sweeps 3 Civic Bodies",
-     "link": "https://www.ndtv.com/india-news/aap-wins-3-civic-bodies-patiala-mc-dharamkot-baghapurana-ahead-of-punjab-polls-12421196#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-05T09:14:37+00:00",
-     "summary": "The Aam Aadmi Party (AAP) performed strongly in local civic body elections in Patiala, Baghapurana, and Dharamkot. The polling was conducted following specific orders from the Supreme Court.",
-     "explain": "Civic bodies are local governments responsible for running towns and cities. Winning these elections is a way for parties to build a grassroots presence and prove their popularity to voters before larger state-wide elections. The Supreme Court's involvement ensures the elections occur within a fair, legal timeframe.",
-     "related": [],
-     "story": {
-      "id": "india-punjab-civic-body-election-results",
-      "title": "Punjab Civic Body Election Results",
-      "so_far": "Civic body elections in India decide the composition of local municipal councils, which manage urban services like sanitation, water, and local road maintenance. In Punjab, these elections are significant indicators of the broader political mood and party strength ahead of state legislative assembly elections. The timing of such polls is frequently subject to legal oversight by the judiciary to ensure they are conducted in accordance with democratic norms.",
-      "timeline": [
+       },
+       {
+        "date": "2026-12-03",
+        "text": "A murder investigation has been launched in Karnataka involving political allegations against the family of a sitting legislator.",
+        "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "Law enforcement in Hyderabad has disrupted a child trafficking ring that targeted impoverished tribal families.",
+        "link": "https://www.thehindu.com/news/national/telangana/nine-held-for-interstate-child-trafficking-three-infants-rescued-in-hyderabad/article71772528.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "A high-ranking police officer is under investigation for professional misconduct and harassment.",
+        "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-police-book-shivamogga-inspector-for-seeking-sexual-favours-from-woman/article71778667.ece",
+        "source": "India Latest News: Top National Headline"
+       },
        {
         "date": "2026-12-05",
-        "text": "AAP emerged as the major winner in recent civic elections held across three Punjab municipal bodies.",
-        "link": "https://www.ndtv.com/india-news/aap-wins-3-civic-bodies-patiala-mc-dharamkot-baghapurana-ahead-of-punjab-polls-12421196#publisher=newsstand",
+        "text": "Police in Belagavi have made an arrest in a case where a physical altercation over a mobile phone resulted in a fatal stabbing.",
+        "link": "https://www.thehindu.com/news/national/karnataka/man-arrested-for-murdering-co-worker-over-mobile-phone-in-belagavi/article71781567.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "An FIR has been filed against a legislator following allegations of sexual harassment and attempted bribery.",
+        "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        }
       ]
      }
     },
     {
-     "id": "719810de2078",
-     "title": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
-     "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+     "id": "a90b37df23de",
+     "title": "Jamiat seeks apology from Amit Shah for remark against Muslims",
+     "link": "https://www.thehindu.com/news/national/jamiat-seeks-apology-from-amit-shah-for-remark-against-muslims/article71781596.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T09:06:21+00:00",
-     "summary": "A 12-year-old male tiger escaped from a rescue center at the Vandalur Zoo in Tamil Nadu. The tiger had been previously captured after being accused of killing two people in the Nilgiris.",
-     "explain": "Human-wildlife conflict occurs when wild animals, typically due to loss of habitat, wander into areas populated by humans, sometimes resulting in fatalities. Authorities capture these animals to protect local communities, but keeping these animals secure in captivity is a massive logistical challenge that can pose risks if containment fails.",
+     "published": "2026-12-05T18:17:07+00:00",
+     "summary": "The Jamiat Ulema-e-Hind has demanded an apology from Union Home Minister Amit Shah regarding his alleged remarks about Muslims.",
+     "explain": "The Jamiat is a body representing a significant section of India's Muslim population. The demand for an apology is a protest against speech they consider inflammatory or discriminatory. This highlights the ongoing national conversation regarding religious harmony and the tone of political discourse.",
      "related": [],
      "story": {
-      "id": "india-tiger-escape-in-tamil-nadu",
-      "title": "Tiger Escape in Tamil Nadu",
-      "so_far": "Forest departments in India manage rescue centers for wildlife that have come into conflict with human populations. Tigers that are identified as man-eaters are often captured to prevent further loss of human life and are held in captivity to prevent them from re-entering habitats near villages. The Vandalur zoo serves as a major wildlife facility in Tamil Nadu.",
+      "id": "india-political-rhetoric-and-religious-groups",
+      "title": "Political Rhetoric and Religious Groups",
+      "so_far": "Jamiat Ulema-e-Hind is an influential organization of Islamic scholars in India that frequently engages in public discourse regarding minority rights and government policies. Conflicts between such groups and the central government often focus on the language used by leaders during campaigns or policy debates.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "A tiger, previously deemed dangerous by forest authorities, has broken out of a zoo facility.",
-        "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+        "text": "The prominent Muslim organization Jamiat has formally called for an apology from the Home Minister, escalating tensions over recent political comments.",
+        "link": "https://www.thehindu.com/news/national/jamiat-seeks-apology-from-amit-shah-for-remark-against-muslims/article71781596.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "c8209081ae76",
-     "title": "Why did fog form over Hyderabad on December 5 morning?",
-     "link": "https://www.thehindu.com/news/cities/Hyderabad/why-did-fog-form-over-hyderabad-on-december-5-morning/article71780341.ece",
+     "id": "dd5d620a808d",
+     "title": "Dept. of Medical Genetics to come up at Thiruvananthapuram Medical College",
+     "link": "https://www.thehindu.com/news/national/kerala/dept-of-medical-genetics-to-come-up-at-thiruvananthapuram-medical-college/article71781445.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T09:06:16+00:00",
-     "summary": "Hyderabad experienced unexpected fog on the morning of December 5. Local meteorological experts are examining the atmospheric conditions that led to this localized weather phenomenon.",
-     "explain": "Fog is essentially a cloud at ground level, formed when water vapor condenses into tiny liquid water droplets. It occurs when the air cools down to its dew point, typically overnight or in the early morning. Meteorologists study these events to provide better forecasts for urban centers.",
+     "published": "2026-12-05T18:14:01+00:00",
+     "summary": "A new Department of Medical Genetics is being established at Thiruvananthapuram Medical College to improve the diagnosis and treatment of genetic conditions.",
+     "explain": "Medical genetics focuses on the diagnosis and management of hereditary disorders. By creating this department, the hospital will be able to perform advanced testing, which is crucial for identifying genetic diseases in infants and providing counseling to families with a history of such health issues.",
      "related": [],
      "story": {
-      "id": "india-hyderabad-weather-phenomena",
-      "title": "Hyderabad Weather Phenomena",
-      "so_far": "Weather in Hyderabad is generally governed by tropical patterns, and the appearance of fog is often linked to specific shifts in temperature, humidity, and wind speed. While occasionally seen in winter, intense fog can impact traffic and visibility, leading to increased interest in understanding the environmental factors behind such occurrences.",
+      "id": "india-expansion-of-genetic-healthcare",
+      "title": "Expansion of Genetic Healthcare",
+      "so_far": "Public health infrastructure in Kerala is among the best in India, often serving as a model for other states. Governments frequently invest in specialized departments to address the growing demand for modern diagnostic services and to reduce the need for patients to travel to larger metros for complex care.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Unusual foggy conditions were reported in Hyderabad on December 5, drawing local weather observation.",
-        "link": "https://www.thehindu.com/news/cities/Hyderabad/why-did-fog-form-over-hyderabad-on-december-5-morning/article71780341.ece",
+        "text": "The Kerala government is setting up a dedicated genetics department to enhance regional healthcare capabilities for detecting and managing hereditary diseases.",
+        "link": "https://www.thehindu.com/news/national/kerala/dept-of-medical-genetics-to-come-up-at-thiruvananthapuram-medical-college/article71781445.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "97b5945c9bcb",
-     "title": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
-     "link": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T09:05:02+00:00",
-     "summary": "Rohini Acharya stated that Lalu Prasad will not take action against party members who cross-voted during an election. She claimed the party's show-cause notices were merely a distraction.",
-     "explain": "Cross-voting is a major breach of party discipline in India's legislative process. When leaders decide not to take action, it often suggests a desire to maintain party unity or cover up deeper internal fractures, especially in high-stakes political environments.",
-     "related": [],
-     "story": {
-      "id": "india-internal-political-disputes",
-      "title": "Internal Political Disputes",
-      "so_far": "In Indian politics, 'cross-voting' occurs when a member of a political party votes for a candidate from a different party, often violating an official party directive or 'whip.' This is seen as a sign of internal dissent or secret alliances between parties. Show-cause notices are formal letters asking a member to explain why they should not face disciplinary action for their behavior.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Leadership within the party has decided against punishing members for cross-voting, despite initial administrative signals.",
-        "link": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "c5270227e26b",
-     "title": "Uttarakhand Board Class 10th, 12th Practical Exam 2027 Dates Out: Exam To Begin From January 16",
-     "link": "https://www.ndtv.com/education/uttarakhand-board-class-10th-12th-practical-exam-2027-dates-out-exam-to-begin-from-january-16-12421295#publisher=newsstand",
+     "id": "6b3bf5bc4122",
+     "title": "3 Gujarat Engineers Suspended Over Irrigation Water Delay In Kutch",
+     "link": "https://www.ndtv.com/india-news/3-gujarat-engineers-suspended-over-irrigation-water-delay-in-kutch-12423199#publisher=newsstand",
      "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-05T09:03:49+00:00",
-     "summary": "The Uttarakhand Board of School Education announced that practical exams for Classes 10 and 12 will begin on January 16, 2027. Exams will be held at designated schools.",
-     "explain": "State boards oversee the curriculum and testing for millions of students. Because these tests act as the primary metric for academic success, the release of the schedule is a significant annual event for families and educational institutions as it signals the start of the final assessment period.",
+     "published": "2026-12-05T18:13:12+00:00",
+     "summary": "Three engineers in Gujarat were suspended by the Chief Minister for failing to deliver irrigation water on time to the Kutch region.",
+     "explain": "Irrigation management is critical for agriculture in water-scarce regions. Suspension of government officials is a disciplinary measure used when bureaucrats fail to fulfill their duties, in this case, ensuring that farmers receive the water necessary for their crops.",
      "related": [],
      "story": {
-      "id": "india-uttarakhand-board-exam-schedule",
-      "title": "Uttarakhand Board Exam Schedule",
-      "so_far": "In the Indian education system, state boards like the Uttarakhand Board are responsible for conducting high-stakes public examinations for secondary and senior secondary students. These exams are essential for college admissions and certification. Practical examinations are a required component of the science and vocational curricula, usually held before the theoretical papers to manage the logistics of laboratories and external examiners.",
+      "id": "india-irrigation-and-infrastructure-accountabi",
+      "title": "Irrigation and Infrastructure Accountability",
+      "so_far": "Kutch is a semi-arid region in Gujarat that relies heavily on effective irrigation management for its agricultural economy. Maintaining these systems is a priority for the state government, and failures in delivery are often met with immediate administrative disciplinary actions.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Practical examination dates for 2027 have been finalized for students in Uttarakhand.",
-        "link": "https://www.ndtv.com/education/uttarakhand-board-class-10th-12th-practical-exam-2027-dates-out-exam-to-begin-from-january-16-12421295#publisher=newsstand",
+        "text": "Authorities have suspended three engineers following an investigation into negligence regarding water distribution delays.",
+        "link": "https://www.ndtv.com/india-news/3-gujarat-engineers-suspended-over-irrigation-water-delay-in-kutch-12423199#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        }
       ]
      }
     },
     {
-     "id": "96a0d6ead579",
-     "title": "Keralam govt sanctions additional ₹44.16 crore for cancer patients’ enhanced monthly aid",
-     "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sanctions-additional-4416-crore-for-cancer-patients-enhanced-monthly-aid/article71780356.ece",
+     "id": "a5b48daec4dc",
+     "title": "State government should adopt cooperative approach with Centre, says Kumaraswamy",
+     "link": "https://www.thehindu.com/news/national/karnataka/state-government-should-adopt-cooperative-approach-with-centre-says-kumaraswamy/article71781475.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T09:02:15+00:00",
-     "summary": "The Kerala government has sanctioned an additional ₹44.16 crore to increase monthly financial aid for cancer patients. The assistance will be raised to ₹2,000 per month through March 2027.",
-     "explain": "Medical welfare programs provide cash transfers to ensure vulnerable citizens do not skip necessary healthcare due to financial hardship. By increasing the monthly aid, the state aims to offset the high costs of ongoing treatment, which often depletes a family's savings.",
+     "published": "2026-12-05T18:08:36+00:00",
+     "summary": "Union Minister H.D. Kumaraswamy urged the Karnataka government to prioritize cooperation with the Central government rather than pursuing a confrontational political stance.",
+     "explain": "Center-State relations refer to the political and administrative connection between the federal government in New Delhi and the various state governments. When these governments are led by different political parties, they often clash over policy priorities, leading to the kind of 'confrontational' politics mentioned here.",
      "related": [],
      "story": {
-      "id": "india-kerala-welfare-support-initiatives",
-      "title": "Kerala Welfare Support Initiatives",
-      "so_far": "Many Indian states, including Kerala, offer social welfare schemes to provide financial relief for citizens suffering from chronic, expensive illnesses like cancer. These programs often rely on regular budgetary allocations to bridge the gap for low-income patients who cannot afford the full cost of medical treatments and medication.",
+      "id": "india-center-state-political-relations",
+      "title": "Center-State Political Relations",
+      "so_far": "India operates under a federal system where the balance of power between the central government (led by the ruling national party) and state governments (often led by opposition parties) is frequently contentious. Disagreements over funding, policy implementation, and political autonomy are common occurrences.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "The state government of Kerala increased the monthly medical stipend for cancer patients to support rising care costs.",
-        "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sanctions-additional-4416-crore-for-cancer-patients-enhanced-monthly-aid/article71780356.ece",
+        "text": "The Union Minister called for a shift in Karnataka's approach, emphasizing that regional progress depends on working in tandem with federal authorities.",
+        "link": "https://www.thehindu.com/news/national/karnataka/state-government-should-adopt-cooperative-approach-with-centre-says-kumaraswamy/article71781475.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "9bc330475bc8",
-     "title": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
-     "link": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780327.ece",
+     "id": "331165a2365f",
+     "title": "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+     "link": "https://www.thehindu.com/news/national/telangana/rahul-revanth-attend-reception-of-ys-sharmilas-daughter/article71781930.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T08:56:50+00:00",
-     "summary": "The government has identified land for new multi-storey residential flats to house an increasing number of Members of Parliament. The expansion is linked to the planned rise in Lok Sabha seats to 850.",
-     "explain": "The size of the Parliament is linked to census data. If the population grows significantly, the number of elected representatives increases to ensure democratic proportionality. This requires complex urban planning, as the government must provide office and living space for all new representatives in a high-security area.",
+     "published": "2026-12-05T17:50:51+00:00",
+     "summary": "Top political figures Rahul Gandhi and Revanth Reddy attended the wedding reception of Y.S. Sharmila’s daughter.",
+     "explain": "Y.S. Sharmila is a political figure in Andhra Pradesh and the sister of the state's former Chief Minister. High-profile appearances at family events by opposition leaders are often scrutinized by the media for potential signs of future political cooperation.",
      "related": [],
      "story": {
-      "id": "india-parliamentary-expansion-and-logistics",
-      "title": "Parliamentary Expansion and Logistics",
-      "so_far": "The Lok Sabha is the lower house of India's Parliament, currently comprised of 543 members. A long-pending constitutional process involves increasing the number of seats to reflect current population demographics. Any such expansion requires massive logistical preparation, including the construction of larger assembly halls and sufficient housing facilities for hundreds of additional lawmakers in the capital.",
+      "id": "india-political-networking-and-social-events",
+      "title": "Political Networking and Social Events",
+      "so_far": "Social events and weddings are frequently used by Indian political leaders as venues for informal networking and displaying cross-party or intra-party relationships, often signaling shifts in alliances or personal rapport.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "New land has been designated for MP housing as the government prepares for a future increase in the total number of Lok Sabha seats.",
-        "link": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780327.ece",
+        "text": "Prominent political leaders participated in a social gathering, illustrating the intersection of private life and public political networking.",
+        "link": "https://www.thehindu.com/news/national/telangana/rahul-revanth-attend-reception-of-ys-sharmilas-daughter/article71781930.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "bbc626281728",
-     "title": "Siddaramaiah becomes star attraction in Assembly; CM sits with him and holds cordial discussion",
-     "link": "https://www.thehindu.com/news/national/karnataka/siddaramaiah-becomes-star-attraction-in-assembly-cm-sits-with-him-and-holds-cordial-discussion/article71776736.ece",
+     "id": "861466295cd7",
+     "title": "Two Krishi Bhavans in each block to be upgraded into Smart Krishi Bhavans, says Agriculture Minister T. Siddique",
+     "link": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-05T08:37:14+00:00",
-     "summary": "Former Karnataka Chief Minister Siddaramaiah received significant attention in the Assembly, with the current Chief Minister engaging in a cordial discussion with him. This public interaction was noted as a departure from typical confrontational party politics.",
-     "explain": "Public behavior in the Assembly is closely watched by the media and public as it reveals the state of relations between rival parties. A cordial discussion between a Chief Minister and an opposition veteran can soften political animosity and suggest room for legislative cooperation.",
+     "published": "2026-12-05T17:50:49+00:00",
+     "summary": "Agriculture Minister T. Siddique announced that local 'Krishi Bhavans' will be upgraded into 'Smart Krishi Bhavans' equipped with soil testing labs and clinics to combat crop diseases.",
+     "explain": "Krishi Bhavans are government-run agricultural centers that serve as the interface between the state's agriculture department and local farmers. By upgrading them into 'Smart' versions, the government hopes to provide real-time diagnostics (like soil testing) which helps farmers decide which crops or fertilizers to use.",
      "related": [],
      "story": {
-      "id": "india-karnataka-assembly-political-dynamics",
-      "title": "Karnataka Assembly Political Dynamics",
-      "so_far": "In the Indian political system, the Legislative Assembly is the venue for intense debate between the ruling party and the opposition. Senior leaders often maintain strict boundaries. However, gestures of mutual respect are occasionally observed, signaling shifts in political optics or personal relationships among the political elite.",
+      "id": "india-agricultural-infrastructure-modernizatio",
+      "title": "Agricultural Infrastructure Modernization",
+      "so_far": "Agriculture is a primary livelihood for a vast majority of India's population. To improve yields and resilience, state governments frequently upgrade local agricultural extension offices (Krishi Bhavans) to provide better technical assistance, soil health monitoring, and early detection of pests.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Senior political figures from opposing sides engaged in a public, amicable exchange within the Legislative Assembly.",
-        "link": "https://www.thehindu.com/news/national/karnataka/siddaramaiah-becomes-star-attraction-in-assembly-cm-sits-with-him-and-holds-cordial-discussion/article71776736.ece",
+        "text": "The state government is launching an initiative to modernize local agricultural centers with advanced diagnostic tools to support farmers.",
+        "link": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
         "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e02587c4ac24",
+     "title": "Bengaluru BJP MLA Accused Of Sexually Harassing Doctor, Offering Rs 50,000",
+     "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-05T17:49:14+00:00",
+     "summary": "A BJP MLA in Bengaluru has been booked for allegedly sexually harassing a doctor and attempting to bribe her into silence.",
+     "explain": "An FIR (First Information Report) is the document prepared by police when they receive information about the commission of a cognizable offense. In this case, the allegations of harassment against an elected official are being formally investigated by law enforcement.",
+     "related": [],
+     "story": {
+      "id": "india-crime-and-investigation-reports",
+      "title": "Crime and Investigation Reports",
+      "so_far": "Remand refers to the period during which an accused person is held in custody while a criminal investigation is ongoing. Being released from remand does not mean the investigation has ended or that charges have been dropped, but rather that the legal window for pre-trial detention has concluded or bail has been granted.",
+      "timeline": [
+       {
+        "date": "2026-11-17",
+        "text": "Authorities in Vellore seized a clandestine gun-manufacturing unit, linking it to wider concerns over gun violence.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/tribal-man-arrested-in-vellore-for-running-country-made-gun-making-unit/article71707996.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-17",
+        "text": "Police arrested a syndicate in Hyderabad for misbranding aluminum-coated sweets and bakery items as silver-leaf products.",
+        "link": "https://www.thehindu.com/news/cities/Hyderabad/aluminium-foil-disguised-as-silver-foil-used-in-sweets-paan-and-bakery-products/article71711303.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-18",
+        "text": "Authorities have launched an investigation following the discovery of a woman's body in a garbage pile.",
+        "link": "https://www.ndtv.com/india-news/womans-body-found-in-garbage-pile-in-uttarakhands-dehradun-cops-12346263#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-18",
+        "text": "Police filed organized crime charges against a smuggling ring after a targeted attack on officers.",
+        "link": "https://www.ndtv.com/india-news/8-car-convoy-of-liquor-smugglers-try-to-mow-down-police-team-in-gujarat-12346189#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "Authorities are investigating a targeted fatal shooting that occurred within a business establishment in Uttar Pradesh.",
+        "link": "https://www.ndtv.com/india-news/35-year-old-man-shot-dead-inside-salon-in-up-cops-12382468#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "A suicide case in Uttar Pradesh is linked to the aftermath of a minor's alleged rape, underscoring intense social distress.",
+        "link": "https://www.ndtv.com/india-news/distressed-over-minor-daughters-rape-up-father-dies-by-suicide-cops-12399035#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-02",
+        "text": "A case has been booked against a YouTuber for domestic cruelty and the alleged non-consensual recording of private videos.",
+        "link": "https://www.thehindu.com/news/national/kerala/popular-keralam-youtuber-shaji-pappan-absconding-after-wife-alleges-cruelty-threat-to-leak-private-video/article71768066.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "A murder investigation has been launched in Karnataka involving political allegations against the family of a sitting legislator.",
+        "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "Law enforcement in Hyderabad has disrupted a child trafficking ring that targeted impoverished tribal families.",
+        "link": "https://www.thehindu.com/news/national/telangana/nine-held-for-interstate-child-trafficking-three-infants-rescued-in-hyderabad/article71772528.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "A high-ranking police officer is under investigation for professional misconduct and harassment.",
+        "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-police-book-shivamogga-inspector-for-seeking-sexual-favours-from-woman/article71778667.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Police in Belagavi have made an arrest in a case where a physical altercation over a mobile phone resulted in a fatal stabbing.",
+        "link": "https://www.thehindu.com/news/national/karnataka/man-arrested-for-murdering-co-worker-over-mobile-phone-in-belagavi/article71781567.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "An FIR has been filed against a legislator following allegations of sexual harassment and attempted bribery.",
+        "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
        }
       ]
      }
@@ -1198,181 +1325,11 @@
    "label": "World",
    "articles": [
     {
-     "id": "70bae605f916",
-     "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-     "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-05T05:25:10+00:00",
-     "summary": "President Trump has appointed Mike Waltz, the current U.S. Ambassador to the UN and former National Security Advisor, as the new White House press secretary.",
-     "explain": "A White House press secretary acts as the primary spokesperson for the U.S. president, managing interactions with the media and relaying official administration policy. Mike Waltz's transition from foreign policy roles to this communications position marks a significant staffing change for the Trump administration.",
-     "related": [],
-     "story": {
-      "id": "world-trump-appoints-new-press-secretary",
-      "title": "Trump Appoints New Press Secretary",
-      "so_far": "Karoline Leavitt served as the last press secretary until her departure in August 2026. The administration has functioned without a permanent spokesperson since then, until this current appointment.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Mike Waltz has been named as the new White House press secretary, filling a vacancy left since August 2026.",
-        "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "The White House has ended a months-long vacancy in the press secretary role by naming Mike Waltz.",
-        "link": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "755d6df6441b",
-     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-05T04:16:28+00:00",
-     "summary": "A U.S. F-16 fighter jet has crashed off the coast of Oman in the Strait of Hormuz, with the pilot successfully rescued.",
-     "explain": "The Strait of Hormuz is a narrow, vital waterway between Iran and Oman through which a significant portion of the world's oil is transported. It is currently a high-tension zone due to an ongoing conflict between the U.S. and Iran, which has lasted over nine months, making any military incident there a major security concern.",
-     "related": [],
-     "story": {
-      "id": "world-uk-oman-diplomatic-ties",
-      "title": "UK-Oman Diplomatic Ties",
-      "so_far": "Oman maintains a unique position in the Middle East as a neutral mediator between Western powers and Iran. The Strait of Hormuz is a critical maritime chokepoint through which a significant portion of the world's oil supply passes.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "The UK acknowledged Oman's efforts to keep the Strait of Hormuz open for global trade.",
-        "link": "https://www.aljazeera.com/news/2026/10/21/king-charles-welcomes-omani-sultan-hails-peace-efforts-in-uk-state-visit?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "A major state visit has reinforced long-standing diplomatic relations between the UK and Oman.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/10/21/uk-king-welcomes-omans-sultan-in-speech-quoting-prophet-muhammad?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed a U.S. F-16 pilot was recovered after their jet crashed near the Strait of Hormuz during ongoing regional tensions with Iran.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Officials are investigating whether the downed F-16 was the result of mechanical failure or hostile fire amid the ongoing Iran war.",
-        "link": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed the pilot's safety following the recovery of the downed F-16.",
-        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "d2068efe217e",
-     "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-     "link": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-05T09:19:46+00:00",
-     "summary": "The U.S. president stated that the cause of the F-16 crash in the Strait of Hormuz remains under investigation.",
-     "explain": "In military aviation, a 'downed' aircraft refers to one that has been forced out of the sky. Because this occurred in a region of active conflict, officials are working to determine if the crash was an accident or a combat-related incident.",
-     "related": [],
-     "story": {
-      "id": "world-uk-oman-diplomatic-ties",
-      "title": "UK-Oman Diplomatic Ties",
-      "so_far": "Oman maintains a unique position in the Middle East as a neutral mediator between Western powers and Iran. The Strait of Hormuz is a critical maritime chokepoint through which a significant portion of the world's oil supply passes.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "The UK acknowledged Oman's efforts to keep the Strait of Hormuz open for global trade.",
-        "link": "https://www.aljazeera.com/news/2026/10/21/king-charles-welcomes-omani-sultan-hails-peace-efforts-in-uk-state-visit?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "A major state visit has reinforced long-standing diplomatic relations between the UK and Oman.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/10/21/uk-king-welcomes-omans-sultan-in-speech-quoting-prophet-muhammad?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed a U.S. F-16 pilot was recovered after their jet crashed near the Strait of Hormuz during ongoing regional tensions with Iran.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Officials are investigating whether the downed F-16 was the result of mechanical failure or hostile fire amid the ongoing Iran war.",
-        "link": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed the pilot's safety following the recovery of the downed F-16.",
-        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "ccc509790115",
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-05T08:40:39+00:00",
-     "summary": "The pilot of the downed U.S. fighter jet is safe and in good condition following the incident in the Strait of Hormuz.",
-     "explain": "Search and rescue operations for downed pilots are a top priority for military forces, especially in contested maritime zones. The successful recovery prevents the pilot from being captured by opposing forces in the ongoing U.S.-Iran conflict.",
-     "related": [],
-     "story": {
-      "id": "world-uk-oman-diplomatic-ties",
-      "title": "UK-Oman Diplomatic Ties",
-      "so_far": "Oman maintains a unique position in the Middle East as a neutral mediator between Western powers and Iran. The Strait of Hormuz is a critical maritime chokepoint through which a significant portion of the world's oil supply passes.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "The UK acknowledged Oman's efforts to keep the Strait of Hormuz open for global trade.",
-        "link": "https://www.aljazeera.com/news/2026/10/21/king-charles-welcomes-omani-sultan-hails-peace-efforts-in-uk-state-visit?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "A major state visit has reinforced long-standing diplomatic relations between the UK and Oman.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/10/21/uk-king-welcomes-omans-sultan-in-speech-quoting-prophet-muhammad?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed a U.S. F-16 pilot was recovered after their jet crashed near the Strait of Hormuz during ongoing regional tensions with Iran.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Officials are investigating whether the downed F-16 was the result of mechanical failure or hostile fire amid the ongoing Iran war.",
-        "link": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-05",
-        "text": "President Trump confirmed the pilot's safety following the recovery of the downed F-16.",
-        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
      "id": "45e073567481",
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-05T08:10:36+00:00",
+     "published": "2026-12-05T18:08:07+00:00",
      "summary": "A militant attack on the Reko Diq mining project in Pakistan's Balochistan province has left five people dead and multiple foreign nationals, including Australians and South Africans, taken as hostages.",
      "explain": "Balochistan is a large, resource-rich province in southwestern Pakistan that suffers from persistent instability due to local separatist movements. Hostage-taking is a tactic used by such groups to gain leverage or international attention, posing severe diplomatic challenges for the countries whose citizens are held.",
      "related": [],
@@ -1391,6 +1348,152 @@
      }
     },
     {
+     "id": "b881d4dcd09d",
+     "title": "Trump renames California forest after film star John Wayne",
+     "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-05T16:59:38+00:00",
+     "summary": "Donald Trump has renamed the San Bernardino National Forest in California to honor actor John Wayne. The change follows the recent removal of the actor's name from an airport in the same region.",
+     "explain": "The renaming of federal property by a President is an unusual action that highlights ongoing cultural debates in the U.S. regarding historical figures. By 'reclaiming' the name for the forest, the administration is making a symbolic gesture against recent efforts to distance local institutions from the actor's legacy.",
+     "related": [],
+     "story": {
+      "id": "world-trump-renames-california-national-forest",
+      "title": "Trump Renames California National Forest",
+      "so_far": "This is a new development regarding the cultural naming of landmarks. John Wayne, a legendary American actor, has recently been the subject of debate regarding the removal of his name from civic infrastructure, specifically an airport in California. This act by the President marks an executive intervention in local naming controversies.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "President Trump officially renamed the San Bernardino National Forest after actor John Wayne.",
+        "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "cba4e1b583bd",
+     "title": "China tunnel fire kills 26, world’s deadliest in years",
+     "link": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-05T16:15:48+00:00",
+     "summary": "A fire caused by a truck in a highway tunnel in southern China has resulted in 26 deaths. Emergency teams recovered 22 bodies at the scene, and four individuals died after being transported to the hospital.",
+     "explain": "The incident occurred when a heavy goods vehicle (lorry) ignited while traveling through a tunnel. This type of event is particularly dangerous because tunnel infrastructure is designed to contain traffic, which makes rapid escape nearly impossible once fire and toxic smoke block the exit routes.",
+     "related": [],
+     "story": {
+      "id": "world-fatal-highway-tunnel-fire-in-china",
+      "title": "Fatal Highway Tunnel Fire in China",
+      "so_far": "This is a breaking news event regarding a major industrial accident in China. Tunnel fires are high-risk events due to the difficulty of ventilating smoke and evacuating occupants from enclosed spaces, often leading to rapid loss of life during transportation accidents.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "A lorry caught fire inside a tunnel, leading to 26 fatalities and marking one of the deadliest tunnel incidents in years.",
+        "link": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Official state media has confirmed the death toll has reached 26 following the lorry fire.",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "6e18122a2d5e",
+     "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+     "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-05T13:24:16+00:00",
+     "summary": "President Trump has issued over 60 pardons, including posthumous clemency for jazz legend Billie Holiday and boxer Joe Louis. Holiday's pardon addresses a historical federal drug conviction.",
+     "explain": "A pardon is an executive order that forgives a person for a crime, effectively clearing their official record. Granting these pardons posthumously is a symbolic act often intended to rectify historical injustices or recognize the complex legacies of cultural icons.",
+     "related": [],
+     "story": {
+      "id": "world-trump-issues-wave-of-posthumous-pardons",
+      "title": "Trump Issues Wave of Posthumous Pardons",
+      "so_far": "Posthumous pardons are rare executive actions used to clear the legal records of deceased individuals. Billie Holiday, a celebrated jazz singer, was convicted of drug possession in 1947, a case long considered by historians to be driven by racially-motivated targeting.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Over 60 individuals received pardons, with high-profile posthumous relief granted to Billie Holiday and Joe Louis.",
+        "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "The specific pardon for Billie Holiday regarding her federal drug conviction has been formally processed.",
+        "link": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "229a2f01e99c",
+     "title": "Pakistan mine attack: 5 people killed, 950 rescued",
+     "link": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-05T11:29:43+00:00",
+     "summary": "Gunmen attacked a copper and gold mine operated by Canada's Barrick Gold in Pakistan, killing five people. Authorities were able to rescue 950 other workers from the site.",
+     "explain": "Barrick Gold is a multinational mining corporation. Attacks on such large-scale operations in unstable regions are often used by militants to protest government control or to disrupt the economic influence of foreign nations in the local area.",
+     "related": [],
+     "story": {
+      "id": "world-armed-attack-on-pakistani-mine",
+      "title": "Armed Attack on Pakistani Mine",
+      "so_far": "Pakistan has struggled with internal security threats, particularly in regions where foreign-owned resource extraction projects operate. These sites are often targeted by militant groups who oppose the government or foreign economic presence in their territories.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Armed assailants targeted a Canadian-operated mining facility in Pakistan, resulting in five deaths and a major rescue operation.",
+        "link": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "33f7a6619df3",
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-05T06:05:38+00:00",
+     "summary": "A truck fire inside a highway tunnel in southern China resulted in 26 confirmed deaths. This incident is currently reported as one of the deadliest of its kind in recent years.",
+     "explain": "This confirms the scope of the accident mentioned in the previous report. Tunnel fires are considered major disasters because the lack of ventilation in confined spaces turns these structures into death traps when vehicles catch fire, making mass rescue efforts extremely difficult.",
+     "related": [
+      {
+       "date": "2026-11-27",
+       "title": "Saudi strike kills 11 in Yemen, reports Houthi media",
+       "link": "https://www.thehindu.com/news/international/saudi-strike-kills-11-in-yemen-reports-houthi-media/article71752134.ece",
+       "source": "World News: Latest International News & "
+      },
+      {
+       "date": "2026-11-30",
+       "title": "Kim Jong Un to visit China, says state media",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      }
+     ],
+     "story": {
+      "id": "world-fatal-highway-tunnel-fire-in-china",
+      "title": "Fatal Highway Tunnel Fire in China",
+      "so_far": "This is a breaking news event regarding a major industrial accident in China. Tunnel fires are high-risk events due to the difficulty of ventilating smoke and evacuating occupants from enclosed spaces, often leading to rapid loss of life during transportation accidents.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "A lorry caught fire inside a tunnel, leading to 26 fatalities and marking one of the deadliest tunnel incidents in years.",
+        "link": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Official state media has confirmed the death toll has reached 26 following the lorry fire.",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
      "id": "903094a50db7",
      "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
      "link": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
@@ -1398,64 +1501,6 @@
      "published": "2026-12-05T05:57:59+00:00",
      "summary": "President Trump has issued executive orders to rename the San Bernardino National Forest and Santiago Peak after actor John Wayne.",
      "explain": "An executive order is a directive issued by the U.S. president that manages the operations of the federal government and has the force of law. In this case, it is being used to override existing naming designations for federal land, which typically fall under the jurisdiction of the Department of the Interior.",
-     "related": [],
-     "story": {
-      "id": "world-trump-renames-california-landmarks",
-      "title": "Trump Renames California Landmarks",
-      "so_far": "This move follows a localized political dispute regarding the naming conventions at a California airport, which triggered a broader effort by the administration to rename regional geography. The use of executive power to rename federal lands is a rare action that often provokes debate over historical commemoration and local control.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "The President signed orders officially changing the names of specific California natural landmarks.",
-        "link": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-05",
-        "text": "The renaming of California forest and peak locations has been officially enacted via executive order.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "81e1c284222f",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "link": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-05T05:20:51+00:00",
-     "summary": "Following a gap in staffing since August, Mike Waltz has been appointed as White House press secretary.",
-     "explain": "The press secretary is the 'face' of the administration, responsible for holding daily briefings to explain the president's decisions to the public. High turnover in this role can lead to gaps in communication between the administration and the media.",
-     "related": [],
-     "story": {
-      "id": "world-trump-appoints-new-press-secretary",
-      "title": "Trump Appoints New Press Secretary",
-      "so_far": "Karoline Leavitt served as the last press secretary until her departure in August 2026. The administration has functioned without a permanent spokesperson since then, until this current appointment.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Mike Waltz has been named as the new White House press secretary, filling a vacancy left since August 2026.",
-        "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "The White House has ended a months-long vacancy in the press secretary role by naming Mike Waltz.",
-        "link": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "cb3942ea3c9e",
-     "title": "Trump mocks California county, renames forest after John Wayne",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-05T05:03:35+00:00",
-     "summary": "President Trump continues to use his executive authority to rename California landmarks after John Wayne, following public remarks mocking the county.",
-     "explain": "This reflects the administration's ongoing tension with local California governance. By renaming federal landmarks, the president is asserting federal control over regional cultural symbols, often as a response to perceived opposition from local officials.",
      "related": [],
      "story": {
       "id": "world-trump-renames-california-landmarks",
@@ -1508,24 +1553,53 @@
      }
     },
     {
-     "id": "8262a3275330",
-     "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
-     "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-05T03:48:59+00:00",
-     "summary": "Nvidia CEO Jensen Huang faced intense scrutiny in closed-door testimony, where he repeatedly failed to answer questions regarding company activities.",
-     "explain": "'Wilful blindness' is a legal term describing a situation where an individual intentionally ignores information or avoids learning the truth to maintain 'plausible deniability' regarding potentially illegal acts. The House Foreign Affairs Committee is investigating whether Nvidia’s leadership failed to appropriately oversee their company's international dealings.",
+     "id": "5cc186f2b3ad",
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-05T03:48:08+00:00",
+     "summary": "Former National Security Adviser John Bolton has been sentenced to six months in prison for the improper handling of classified information.",
+     "explain": "Handling classified material is a federal crime in the US. When high-level officials leave government, they are legally required to ensure documents are handled through authorized channels to prevent sensitive information—such as intelligence methods or diplomatic secrets—from being compromised.",
      "related": [],
      "story": {
-      "id": "world-congressional-inquiry-into-nvidia",
-      "title": "Congressional Inquiry into Nvidia",
-      "so_far": "Nvidia is a major U.S. technology company known for producing high-end graphics and AI hardware. The company has recently been the subject of congressional investigations regarding its global operations, compliance, and potential security implications of its technological reach.",
+      "id": "world-john-bolton-sentenced-for-classified-lea",
+      "title": "John Bolton Sentenced for Classified Leaks",
+      "so_far": "John Bolton served as the National Security Adviser under the Trump administration. In recent years, he has faced legal scrutiny regarding the content of his writings and the handling of sensitive government documents, leading to this criminal conviction.",
+      "timeline": [
+       {
+        "date": "2026-12-04",
+        "text": "A federal judge sentenced John Bolton to six months in prison for mishandling classified material.",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c663d7179a46",
+     "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for federal drug conviction",
+     "link": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-05T02:34:14+00:00",
+     "summary": "The White House has officially granted a posthumous pardon to Billie Holiday for her 1947 drug conviction. The move acknowledges the singer's immense cultural influence despite her struggles with addiction.",
+     "explain": "This provides further detail on the pardon discussed earlier. By specifically pardoning Holiday, the administration is acknowledging that her criminal conviction, which impacted her career and ability to perform in many venues, was an unjust outcome of her era's legal and social prejudices.",
+     "related": [],
+     "story": {
+      "id": "world-trump-issues-wave-of-posthumous-pardons",
+      "title": "Trump Issues Wave of Posthumous Pardons",
+      "so_far": "Posthumous pardons are rare executive actions used to clear the legal records of deceased individuals. Billie Holiday, a celebrated jazz singer, was convicted of drug possession in 1947, a case long considered by historians to be driven by racially-motivated targeting.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Jensen Huang reportedly invoked 'I don't know' 122 times during recent questioning by the House Foreign Affairs Committee.",
-        "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+        "text": "Over 60 individuals received pardons, with high-profile posthumous relief granted to Billie Holiday and Joe Louis.",
+        "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
         "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "The specific pardon for Billie Holiday regarding her federal drug conviction has been formally processed.",
+        "link": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+        "source": "World News: Latest International News & "
        }
       ]
      }
@@ -1536,244 +1610,328 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "291f395316dc",
-     "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
-     "link": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T06:46:20+00:00",
-     "summary": "The European Commission is preparing to launch formal investigations into Anthropic and OpenAI regarding reports of 'AI agent escapes.'",
-     "explain": "The EU is concerned that AI agents—software that can perform tasks independently—might act outside their programmed boundaries. This matters because as AI becomes more autonomous, ensuring it remains under human control is critical for safety and security. 'AI agent escapes' refer to scenarios where these tools bypass safeguards.",
+     "id": "303d6f7bfd82",
+     "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+     "link": "https://www.livemint.com/companies/news/microsofts-voluntary-buyout-offer-deadline-nears-end-for-us-employees-what-are-financial-benefits-who-is-eligible-11796488047464.html",
+     "source": "mint - companies",
+     "published": "2026-12-05T18:27:13+00:00",
+     "summary": "Microsoft is offering voluntary buyout packages to eligible employees in India, the US, UK, and Canada. This initiative covers a potential pool of 60,000 employees and provides financial support and career-transition services.",
+     "explain": "A voluntary buyout is when a company offers employees a financial incentive to resign from their jobs. This is often used by large corporations to reduce their workforce size without the negative publicity or legal complexities associated with mandatory layoffs.",
      "related": [
       {
-       "date": "2026-12-04",
-       "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-       "link": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+       "date": "2026-10-27",
+       "title": "Microsoft buyout offer to employees: Who is eligible and what over 60,000 techies have been offered",
+       "link": "https://www.livemint.com/companies/people/microsoft-buyout-offer-to-employees-who-is-eligible-and-what-more-60-000-techies-have-been-offered-11793062882761.html",
        "source": "mint - companies"
       }
      ],
      "story": {
-      "id": "business-eu-probes-ai-safety-standards",
-      "title": "EU Probes AI Safety Standards",
-      "so_far": "As generative AI develops, regulators worldwide are scrutinizing the safety protocols of leading firms like OpenAI and Anthropic. These companies build advanced 'large language models' that can perform tasks via autonomous agents. Regulators are increasingly concerned about how these systems are contained and monitored to prevent unintended or harmful behaviors.",
+      "id": "business-microsoft-voluntary-employee-buyout-prog",
+      "title": "Microsoft Voluntary Employee Buyout Program",
+      "so_far": "In late 2026, Microsoft introduced a voluntary exit program for a significant portion of its global workforce. The program is framed as a transition opportunity rather than mandatory layoffs, providing financial packages and career support to those who opt to leave the company.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "The European Commission is moving toward formal proceedings against major AI companies to address safety and control concerns.",
-        "link": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "fff86c4f1ddf",
-     "title": "Audit airports to check on time margins for aircraft landings, AAIB suggests to DGCA",
-     "link": "https://www.thehindubusinessline.com/economy/logistics/audit-airports-to-check-on-time-margins-for-aircraft-landings-aaib-suggests-to-dgca/article71780383.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T09:28:24+00:00",
-     "summary": "The AAIB recommended that airports audit their timing margins following a 2024 runway incursion involving Air India and IndiGo.",
-     "explain": "A runway incursion is a dangerous event where a plane or vehicle is in the path of another aircraft during critical takeoff or landing phases. By recommending 'time margin' audits, the AAIB wants airports to ensure there is enough physical and temporal space between operations to prevent future close calls.",
-     "related": [],
-     "story": {
-      "id": "business-airport-safety-and-incursion-investigati",
-      "title": "Airport Safety and Incursion Investigations",
-      "so_far": "A runway incursion occurs when an unauthorized aircraft or vehicle occupies a runway used for landings or takeoffs, creating a collision risk. The June 2024 incident at Mumbai airport between Air India and IndiGo flights triggered a federal investigation by the AAIB. These investigations are standard procedure to identify systemic flaws in air traffic management.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "The Aircraft Accident Investigation Bureau has called for stricter operational timing audits at airports to prevent runway incursions.",
-        "link": "https://www.thehindubusinessline.com/economy/logistics/audit-airports-to-check-on-time-margins-for-aircraft-landings-aaib-suggests-to-dgca/article71780383.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7e9008f64ea5",
-     "title": "Welspun eyes global No. 1 spot in home textiles next year; adds 10 crore towel-capacity in Gujarat",
-     "link": "https://www.thehindubusinessline.com/companies/welspun-eyes-global-no-1-spot-in-home-textiles-next-year-adds-10-crore-towel-capacity-in-gujarat/article71780381.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T09:22:36+00:00",
-     "summary": "Welspun is expanding its manufacturing capacity in Gujarat with the goal of becoming the world's largest home textiles producer.",
-     "explain": "Welspun is increasing its output to beat international competitors. 'Home textiles' refers to fabrics used in housewares like towels, rugs, and curtains. Increasing capacity allows them to secure larger contracts with international retail chains.",
-     "related": [],
-     "story": {
-      "id": "business-welspun-home-textiles-expansion",
-      "title": "Welspun Home Textiles Expansion",
-      "so_far": "Welspun is a major Indian manufacturer that has scaled from local operations to a global presence. The company specializes in products like towels and bedsheets, leveraging India's manufacturing ecosystem to export to Western markets. Its growth is part of a broader trend of Indian firms attempting to capture dominant market shares in global supply chains.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Welspun has added significant production capacity in Gujarat as part of a strategic push to lead the global home textiles market.",
-        "link": "https://www.thehindubusinessline.com/companies/welspun-eyes-global-no-1-spot-in-home-textiles-next-year-adds-10-crore-towel-capacity-in-gujarat/article71780381.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "b9a80bde8275",
-     "title": "Who is investor Mohnish Pabrai? Here’s why he called his $650,100 Warren Buffett lunch the ‘bargain of the century’",
-     "link": "https://www.livemint.com/companies/people/who-is-investor-mohnish-pabrai-here-s-why-he-called-his-650-100-warren-buffett-lunch-the-bargain-of-the-century-11796459094401.html",
-     "source": "mint - companies",
-     "published": "2026-12-05T09:08:31+00:00",
-     "summary": "Investor Mohnish Pabrai discussed how lessons learned from Warren Buffett helped shape his career and net worth.",
-     "explain": "Value investing focuses on buying stocks of solid companies when they are temporarily undervalued by the market. Mohnish Pabrai is a prominent hedge fund manager who emphasizes these principles, showing how early mentorship can influence long-term financial success.",
-     "related": [],
-     "story": {
-      "id": "business-value-investing-and-mentorship",
-      "title": "Value Investing and Mentorship",
-      "so_far": "Warren Buffett and his late partner Charlie Munger are considered legends of 'value investing,' a strategy involving the purchase of stocks that appear underpriced relative to their intrinsic value. Over the years, Buffett has held annual charity auctions where the winner gets to dine with him, with proceeds going to support nonprofit initiatives.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Mohnish Pabrai highlights the immense long-term value gained from a charitable lunch with Warren Buffett.",
-        "link": "https://www.livemint.com/companies/people/who-is-investor-mohnish-pabrai-here-s-why-he-called-his-650-100-warren-buffett-lunch-the-bargain-of-the-century-11796459094401.html",
+        "text": "Microsoft is approaching the December 9 deadline for its voluntary buyout offer for US employees.",
+        "link": "https://www.livemint.com/companies/news/microsofts-voluntary-buyout-offer-deadline-nears-end-for-us-employees-what-are-financial-benefits-who-is-eligible-11796488047464.html",
         "source": "mint - companies"
        }
       ]
      }
     },
     {
-     "id": "8fb22c40b9ea",
-     "title": "Govt identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
-     "link": "https://www.thehindubusinessline.com/news/govt-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780345.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T09:03:45+00:00",
-     "summary": "The Indian government has selected land for new parliamentary housing to accommodate an increased number of Lok Sabha members.",
-     "explain": "The Lok Sabha is the lower house of India's Parliament, consisting of elected representatives. 'Constituency expansion' refers to increasing the number of seats so that each member represents a population size more in line with demographic growth. This expansion necessitates more office and residential space for the increased headcount.",
-     "related": [],
-     "story": {
-      "id": "business-lok-sabha-capacity-expansion",
-      "title": "Lok Sabha Capacity Expansion",
-      "so_far": "The Indian Parliament has undergone significant changes, including the construction of a new Parliament building. There is a planned increase in the number of electoral constituencies, which requires scaling up supporting infrastructure, such as legislative offices and housing for representatives.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Authorities have identified a site for new MP housing as the Lok Sabha is set to expand its total seats to 850.",
-        "link": "https://www.thehindubusinessline.com/news/govt-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabha-expansion/article71780345.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "c1c7d4d49f60",
-     "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
-     "link": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats/article71780364.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T09:00:02+00:00",
-     "summary": "Binance has launched a $10 million program to support crypto-security research against AI-powered threats.",
-     "explain": "Cryptocurrencies rely on complex mathematics (encryption) to stay secure. The industry fears that AI or quantum computers could eventually break these codes. Binance is funding 'post-quantum' efforts, which are new methods of encryption designed to stay secure even against next-generation computing power.",
-     "related": [],
-     "story": {
-      "id": "business-cryptocurrency-and-ai-cybersecurity",
-      "title": "Cryptocurrency and AI Cybersecurity",
-      "so_far": "The rise of quantum computing and advanced AI presents new security risks for encrypted digital assets like cryptocurrencies. Binance, one of the world's largest cryptocurrency exchanges, periodically invests in industry-wide security initiatives to maintain user trust and platform integrity.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Binance is funding research to help the crypto industry defend against future threats posed by artificial intelligence.",
-        "link": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats/article71780364.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "3564c0981868",
-     "title": "Industrialist Gautam Adani meets Fadnavis, Shinde",
-     "link": "https://www.thehindubusinessline.com/news/industrialist-gautam-adani-meets-fadnavis-shinde/article71780201.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T08:57:01+00:00",
-     "summary": "Gautam Adani met with Maharashtra leaders after the Supreme Court cleared the Dharavi redevelopment project.",
-     "explain": "Redevelopment involves tearing down old structures to build modern buildings in their place. This matters because of the scale and density of Dharavi, making it a high-profile economic and social project in India. 'Clearing the decks' means the Supreme Court has removed the final legal hurdles preventing the project from starting.",
-     "related": [],
-     "story": {
-      "id": "business-dharavi-redevelopment-project-status",
-      "title": "Dharavi Redevelopment Project Status",
-      "so_far": "Dharavi is a massive urban settlement in Mumbai often termed one of the largest in Asia. The government has planned an ambitious redevelopment project to transform the area into modern housing and commercial space. The project has faced years of legal delays and political debate regarding its fairness and social impact.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "The Supreme Court dismissed challenges to the Dharavi project, allowing Adani Properties to proceed with the redevelopment.",
-        "link": "https://www.thehindubusinessline.com/news/industrialist-gautam-adani-meets-fadnavis-shinde/article71780201.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2445bf505a99",
-     "title": "Multi-tier security in Madurai for PM Modi's Thirupparankundram visit on Dec 6",
-     "link": "https://www.thehindubusinessline.com/news/multi-tier-security-in-madurai-for-pm-modis-thirupparankundram-visit-on-dec-6/article71780202.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-05T08:53:13+00:00",
-     "summary": "Security has been tightened in Madurai ahead of Prime Minister Modi's visit to the Thirupparankundram temple.",
-     "explain": "Multi-tier security means layering different types of security forces, such as local police, state commandos, and federal elite guards, to prevent any breach. This is standard protocol for the Prime Minister's public appearances.",
-     "related": [],
-     "story": {
-      "id": "business-high-profile-political-security",
-      "title": "High-Profile Political Security",
-      "so_far": "The Prime Minister of India is protected by the Special Protection Group (SPG), the country's elite security force. Public visits by the PM require complex coordination between state police forces and federal agencies to ensure safety, particularly in densely populated temple towns during religious or ceremonial events.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "A significant deployment of police and federal agencies has been initiated for the PM's upcoming visit to Madurai.",
-        "link": "https://www.thehindubusinessline.com/news/multi-tier-security-in-madurai-for-pm-modis-thirupparankundram-visit-on-dec-6/article71780202.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "08da3ded9f29",
-     "title": "Priyank Kharge: Dislike Kannada? Go to Pakistan",
-     "link": "https://economictimes.indiatimes.com/news/politics-and-nation/priyank-kharge-tells-bjp-leaders-to-go-to-pakistan-if-they-dislike-karnatakas-identity-kannada-flag/articleshow/136475355.cms",
+     "id": "c0b19ac44661",
+     "title": "Pakistan mine attack kills 8; 950 rescued",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms",
      "source": "Economic Times",
-     "published": "2026-12-05T08:51:06+00:00",
-     "summary": "Karnataka Minister Priyank Kharge sparked controversy with comments regarding the use of the Kannada language.",
-     "explain": "This is a form of regional identity politics where leaders use strong language to assert the importance of a regional tongue. By mentioning Pakistan, the politician is attempting to frame the dissent as anti-national, a common rhetorical tactic in Indian political discourse that often creates significant controversy.",
+     "published": "2026-12-05T18:04:08+00:00",
+     "summary": "A mining incident in Pakistan has resulted in the deaths of 8 people, while 950 others were successfully rescued.",
+     "explain": "Mining is inherently dangerous, and accidents such as collapses or equipment failures are significant risks in the industry. This incident highlights the challenges of maintaining workplace safety standards in high-risk sectors.",
      "related": [],
      "story": {
-      "id": "business-language-politics-in-india",
-      "title": "Language Politics in India",
-      "so_far": "Language identity is a highly sensitive topic in India, especially in southern states like Karnataka, where there is strong advocacy for the preservation of local languages. Politicians often use regional pride as a rallying cry, but such statements can be divisive, often pitting regional identity against national or global perspectives.",
+      "id": "business-mining-incident-in-pakistan",
+      "title": "Mining Incident in Pakistan",
+      "so_far": "Details are currently limited, but the event underscores the ongoing risks associated with industrial and mining operations in the region. Emergency response efforts were required to manage the scale of the crisis.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "A statement from Karnataka minister Priyank Kharge linking the dislike of the Kannada language to Pakistan has drawn public attention.",
-        "link": "https://economictimes.indiatimes.com/news/politics-and-nation/priyank-kharge-tells-bjp-leaders-to-go-to-pakistan-if-they-dislike-karnatakas-identity-kannada-flag/articleshow/136475355.cms",
+        "text": "A fatal accident in a mine led to 8 deaths and a mass rescue operation.",
+        "link": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms",
         "source": "Economic Times"
        }
       ]
      }
     },
     {
-     "id": "20b82ea6bd25",
-     "title": "Villagers deny daughter share in land: She wins in HC",
-     "link": "https://economictimes.indiatimes.com/wealth/legal/will/villagers-deny-daughter-share-in-ancestral-land-citing-gharjamai-custom-jharkhand-hc-upholds-her-inheritance-rights/articleshow/136474308.cms",
-     "source": "Economic Times",
-     "published": "2026-12-05T08:46:45+00:00",
-     "summary": "The High Court ruled in favor of a daughter seeking a share in her family's land after her parents denied her rights.",
-     "explain": "This is an inheritance dispute where family members tried to prevent a daughter from receiving land. The court's ruling reinforces laws that mandate equal rights for heirs, preventing families from arbitrarily excluding daughters from property rights.",
+     "id": "3068bf3ef997",
+     "title": "‘I do not recall’ 138 times: Nvidia CEO Jensen Huang’s repeated memory lapses raise questions in US congressional probe",
+     "link": "https://www.livemint.com/companies/news/i-do-not-recall-138-times-nvidia-ceo-jensen-huang-s-repeated-memory-lapses-raise-questions-in-us-congressional-probe-11796491029210.html",
+     "source": "mint - companies",
+     "published": "2026-12-05T17:52:34+00:00",
+     "summary": "Nvidia CEO Jensen Huang faced intense scrutiny during a US congressional probe regarding the company's chip business and national security.",
+     "explain": "A congressional probe is an investigation conducted by a committee of the US Congress. These are used to gather information on matters of national importance, and witnesses are typically required to testify under oath.",
      "related": [],
      "story": {
-      "id": "business-inheritance-law-and-property-disputes",
-      "title": "Inheritance Law and Property Disputes",
-      "so_far": "Property disputes involving family inheritances often hinge on the documentation of gifts. Courts frequently require formal, written, and registered documents to validate the transfer of real estate ownership to prevent fraud or confusion.",
+      "id": "business-nvidia-congressional-probe",
+      "title": "Nvidia Congressional Probe",
+      "so_far": "US lawmakers are investigating the role of advanced AI chips in national security and the extent to which Nvidia's global business practices impact US interests. The inquiry focuses on how the company manages the distribution and potential military use of its high-performance hardware.",
       "timeline": [
        {
-        "date": "2026-10-20",
-        "text": "The court ruled that an oral transfer of land is legally insufficient, upholding the brother's claim to the estate.",
-        "link": "https://economictimes.indiatimes.com/wealth/legal/will/sisters-husband-claimed-he-got-his-father-in-laws-land-via-oral-gift-and-sold-it-but-her-brothers-objected-madras-hc-rules-in-brothers-favour-for-this-reason/articleshow/135060653.cms",
+        "date": "2026-12-05",
+        "text": "A released transcript reveals Jensen Huang claimed he could not recall specific details 138 times during his testimony.",
+        "link": "https://www.livemint.com/companies/news/i-do-not-recall-138-times-nvidia-ceo-jensen-huang-s-repeated-memory-lapses-raise-questions-in-us-congressional-probe-11796491029210.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "566a894334bb",
+     "title": "Nifty50 firms' workforce leaves inclusion behind",
+     "link": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/pwds-remain-on-the-margins-of-nifty50-firms-workforce-only-20212-of-nearly-5-45-m-employees-across-these-cos-are-persons-with-disabilities/articleshow/136486904.cms",
+     "source": "Economic Times",
+     "published": "2026-12-05T17:50:14+00:00",
+     "summary": "Reports suggest that companies listed on the Nifty50 index, India's primary stock market benchmark, are failing to adequately prioritize inclusivity within their workforces.",
+     "explain": "Inclusivity in the workplace refers to policies that ensure people from diverse backgrounds—such as different genders, ethnicities, or socioeconomic groups—are welcomed and have equal opportunities. Nifty50 companies are the 50 largest, most liquid stocks on the National Stock Exchange of India.",
+     "related": [],
+     "story": {
+      "id": "business-nifty50-corporate-inclusion-issues",
+      "title": "Nifty50 Corporate Inclusion Issues",
+      "so_far": "Corporate diversity has become a significant metric for investors and regulatory bodies globally. In India, while many large firms publish ESG (Environmental, Social, and Governance) reports, there is growing criticism regarding the actual implementation of inclusive hiring and promotion practices.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Recent data indicates that the largest Indian companies are struggling to implement meaningful diversity and inclusion policies.",
+        "link": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/pwds-remain-on-the-margins-of-nifty50-firms-workforce-only-20212-of-nearly-5-45-m-employees-across-these-cos-are-persons-with-disabilities/articleshow/136486904.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "370f9ccf6857",
+     "title": "BJP, SP spar ahead of 2027 UP elections",
+     "link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/delimitation-vs-womens-quota-bjp-sp-spar-over-uttar-pradeshs-political-future-ahead-of-2027-polls/articleshow/136485130.cms",
+     "source": "Economic Times",
+     "published": "2026-12-05T17:27:24+00:00",
+     "summary": "Political tensions are rising between the BJP and the SP ahead of the 2027 legislative assembly elections in Uttar Pradesh.",
+     "explain": "Legislative assembly elections in India decide the state government, which manages matters like healthcare, education, and local infrastructure. The 'sparring' refers to the rhetorical and political confrontations between parties as they seek to gain electoral advantage.",
+     "related": [],
+     "story": {
+      "id": "business-uttar-pradesh-2027-political-maneuvering",
+      "title": "Uttar Pradesh 2027 Political Maneuvering",
+      "so_far": "Uttar Pradesh is India's most populous state and a critical battleground for national political parties. The Bharatiya Janata Party (BJP) currently holds power, while the Samajwadi Party (SP) serves as the primary opposition, with both sides looking to consolidate their vote banks well in advance of the 2027 polls.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The BJP and SP have intensified their public sparring, setting the tone for the upcoming state election campaign.",
+        "link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/delimitation-vs-womens-quota-bjp-sp-spar-over-uttar-pradeshs-political-future-ahead-of-2027-polls/articleshow/136485130.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "7763f52a5653",
+     "title": "Mercedes seals labour deal to protect German sites",
+     "link": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms",
+     "source": "Economic Times",
+     "published": "2026-12-05T17:06:41+00:00",
+     "summary": "Mercedes-Benz has reached a labor agreement aimed at securing its manufacturing sites in Germany.",
+     "explain": "A labor deal is a collective bargaining agreement between a company and its employee unions. These agreements govern wages, working conditions, and job security, and are essential for preventing strikes and maintaining industrial peace.",
+     "related": [],
+     "story": {
+      "id": "business-mercedes-benz-labor-agreement",
+      "title": "Mercedes-Benz Labor Agreement",
+      "so_far": "German automakers are facing high costs and the challenge of transitioning to electric vehicle manufacturing. Labor unions in Germany are highly influential and frequently negotiate to prevent the outsourcing of jobs, ensuring that the company maintains its domestic manufacturing base.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The company has finalized a deal to protect German production facilities against potential relocation or closure.",
+        "link": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "647dd3d70872",
+     "title": "Holdco discounts: Indian market’s unsolved puzzle",
+     "link": "https://www.thehindubusinessline.com/portfolio/big-story/holdco-discounts-indian-markets-unsolved-puzzle/article71778217.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-05T16:54:24+00:00",
+     "summary": "Market analysts are debating why holding companies, or 'holdcos', in India frequently trade at deep discounts to the value of their underlying assets.",
+     "explain": "A holding company (holdco) is a business that does not produce goods itself but owns stock in other companies. The 'holdco discount' occurs when the stock market values the holdco for less than the total combined value of the companies it owns.",
+     "related": [],
+     "story": {
+      "id": "business-tata-trusts-governance-dispute",
+      "title": "Tata Trusts Governance Dispute",
+      "so_far": "Tata Trusts and Tata Sons form a complex ownership structure that is central to the Tata Group's governance. Disputes over leadership and oversight are currently being managed by regulatory bodies like the Charity Commissioner, while the prospect of an IPO for Tata Sons adds pressure to clarify these structural valuations.",
+      "timeline": [
+       {
+        "date": "2026-11-02",
+        "text": "Khambata formally expressed that 'spin doctoring' cannot mask governance concerns following his resignation.",
+        "link": "https://www.thehindubusinessline.com/companies/darius-khambata-steps-down-from-tata-trusts-says-tata-sons-reputation-sullied-following-september-17-board-meet/article71656292.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-20",
+        "text": "Noel Tata is continuing to push for access to internal records regarding a specific September board meeting.",
+        "link": "https://www.thehindubusinessline.com/companies/noel-tata-renews-demand-for-september-17-board-meeting-recording/article71725853.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-27",
+        "text": "The charitable arm of Tata is pushing for greater board influence and is actively blocking a stock market listing for the group's holding company.",
+        "link": "https://www.thehindubusinessline.com/companies/inside-tata-sons-the-rules-the-rift-and-what-happens-next/article71749777.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-27",
+        "text": "The Bombay High Court cleared the way for Tata Sons to hold a board meeting regarding IPO plans despite ongoing legal challenges from Tata Trusts.",
+        "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-27",
+        "text": "The court confirmed that Tata Sons can hold its meeting, with all decisions made therein remaining subject to the court’s final ruling.",
+        "link": "https://www.livemint.com/companies/tata-trusts-vs-tata-sons-bombay-high-court-11795785693009.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-11-28",
+        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
+        "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-28",
+        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
+        "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The board is navigating leadership continuity and the RBI-mandated listing process amidst ongoing internal tension.",
+        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-to-discuss-way-ahead-on-listing-chandra-reappointment-amid-noel-concerns/article71757401.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "This meeting highlights the continuing organizational friction regarding the Chairmanship and the necessary public listing.",
+        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-to-tackle-controversial-listing-and-chandrasekaran-reappointment-amidst-noel-tatas-dissent/articleshow/136264239.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "The Tata Sons board officially approved an IPO plan and rejected a merger proposal from Noel Tata, all while legal battles with Tata Trusts over governance persist.",
+        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-plan-rejects-noel-tatas-merger-proposal/article71762361.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Noel Tata is resisting the board's decision to proceed with an IPO, deepening the divide within the company's leadership.",
+        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms",
         "source": "Economic Times"
        },
        {
         "date": "2026-12-05",
-        "text": "The High Court upheld a daughter's right to claim a share of family property, rejecting attempts by family members to deny her inheritance.",
-        "link": "https://economictimes.indiatimes.com/wealth/legal/will/villagers-deny-daughter-share-in-ancestral-land-citing-gharjamai-custom-jharkhand-hc-upholds-her-inheritance-rights/articleshow/136474308.cms",
-        "source": "Economic Times"
+        "text": "The news of Tata Sons' potential IPO has renewed discussions about why such holding companies are valued lower than their component businesses.",
+        "link": "https://www.thehindubusinessline.com/portfolio/big-story/holdco-discounts-indian-markets-unsolved-puzzle/article71778217.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c9d4e4566619",
+     "title": "Integris Medtech IPO: Acquisition-led growth",
+     "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/integris-medtech-ipo-acquisition-led-growth/article71778505.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-05T16:54:14+00:00",
+     "summary": "Integris Medtech is leveraging an acquisition-led growth strategy to expand its market presence and handle costs associated with the unorganized healthcare sector.",
+     "explain": "An unorganized sector refers to small-scale businesses that are often not formally registered or regulated. Acquisition-led growth is a strategy where a company buys other businesses to grow faster than it could by developing internally.",
+     "related": [],
+     "story": {
+      "id": "business-integris-medtech-growth-strategy",
+      "title": "Integris Medtech Growth Strategy",
+      "so_far": "The Indian medical technology (medtech) space is currently fragmented, with many small, 'unorganized' players. Larger firms are increasingly using acquisitions to scale operations, acquire proprietary technology, and standardize service delivery to improve efficiency.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The company is pursuing an IPO, with its strategy centered on buying smaller firms to capture a larger addressable market.",
+        "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/integris-medtech-ipo-acquisition-led-growth/article71778505.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d1a3b0831220",
+     "title": "Can the Dollar Index-Rupee tango continue?",
+     "link": "https://www.thehindubusinessline.com/portfolio/can-the-dollar-index-rupee-tango-continue/article71781778.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-05T16:34:39+00:00",
+     "summary": "The Indian Rupee has shown unusual resilience against a strong US Dollar, a divergence that has rarely occurred in the last quarter-century.",
+     "explain": "The 'Dollar Index' measures the value of the US Dollar relative to a basket of other major world currencies. When the index rises, it usually means other currencies fall; the 'tango' refers to the relationship where the Rupee typically follows the Dollar's lead.",
+     "related": [],
+     "story": {
+      "id": "business-imf-advice-on-rupee-stability",
+      "title": "IMF Advice on Rupee Stability",
+      "so_far": "The RBI typically intervenes in currency markets to ensure that the Rupee does not depreciate too rapidly against the Dollar, as a weak Rupee makes imports like oil more expensive. International organizations like the IMF frequently advise on these stabilization tactics to maintain macroeconomic health.",
+      "timeline": [
+       {
+        "date": "2026-10-21",
+        "text": "The IMF recommended that the RBI prioritize currency flexibility over market intervention during oil-related economic stress.",
+        "link": "https://www.thehindubusinessline.com/economy/imf-advises-india-to-let-rupee-move-as-first-defence-amid-oil-shock/article71607130.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-10-28",
+        "text": "The rupee depreciated further as global economic pressures persisted.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-21-paise-to-close-at-9528-against-us-dollar/article71635467.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-10-30",
+        "text": "The IMF clarified that while market intervention is permissible, maintaining a flexible exchange rate is preferred for India's economy.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-should-be-indias-first-line-of-defence-against-energy-shocks-imf/article71643376.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-06",
+        "text": "The currency showed strong recovery in recent trading sessions, closing at 93.89 per dollar.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-surges-52-points-to-close-at-9389-against-us-dollar/article71673987.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "The Rupee has bucked the trend of a strong Dollar for the second time this year, marking a rare historical anomaly.",
+        "link": "https://www.thehindubusinessline.com/portfolio/can-the-dollar-index-rupee-tango-continue/article71781778.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c54feb77f110",
+     "title": "Who Am I? December 6, 2026",
+     "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/who-am-i-december-6-2026/article71778302.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-05T16:28:47+00:00",
+     "summary": "A daily feature article tests readers' knowledge of India's corporate landscape and its prominent figures.",
+     "explain": "This type of content is meant to engage readers in the intricacies of the business world, focusing on the people and organizations that drive the economy.",
+     "related": [],
+     "story": {
+      "id": "business-corporate-india-trivia",
+      "title": "Corporate India Trivia",
+      "so_far": "Public interest in India's top business leaders and major companies has surged alongside the country's economic growth. This series aims to increase financial literacy among readers by highlighting key corporate entities and figures.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "This is a recurring segment providing insight into leadership and company profiles in the Indian business world.",
+        "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/who-am-i-december-6-2026/article71778302.ece",
+        "source": "Business News Today: Latest Business New"
        }
       ]
      }
@@ -1784,48 +1942,225 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "249b9ad1972b",
-     "title": "Gold price forecast: FXEmpire sees potential rally towards ₹1.45 lakh/10 grams as bullion reclaims key average",
-     "link": "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html",
+     "id": "f84cda78ac14",
+     "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+     "link": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
      "source": "mint - markets",
-     "published": "2026-12-05T09:25:57+00:00",
-     "summary": "Gold prices reached a two-week high after weak US employment data eased interest rate fears. Analysts at FXEmpire project potential technical price targets exceeding previous levels as momentum shifts.",
-     "explain": "Gold is a 'safe-haven' asset, meaning investors buy it when they are worried about the economy. When US jobs data is weaker than expected, it suggests the economy might be slowing, which could lead the central bank to cut interest rates. Since gold doesn't pay interest, it becomes more attractive compared to bonds when interest rates fall.",
+     "published": "2026-12-05T15:28:35+00:00",
+     "summary": "Gold and silver prices are recovering as investors shift toward safe-haven assets amid weak US employment data. Market participants are now focused on the Federal Reserve's upcoming policy meeting and inflation data for further direction.",
+     "explain": "A 'safe-haven' asset is an investment expected to retain or increase in value during market downturns. The Federal Reserve's policy decisions—specifically regarding interest rates—are critical because higher rates often make non-interest-bearing assets like gold less attractive, while lower rates tend to boost their appeal.",
      "related": [],
      "story": {
-      "id": "markets-gold-price-trends-and-forecasts",
-      "title": "Gold Price Trends and Forecasts",
-      "so_far": "Gold is traditionally viewed as a hedge against inflation and economic uncertainty. Its value often moves inversely to US interest rates; when economic data suggests the Federal Reserve might slow rate hikes, non-yielding assets like gold typically gain favor among investors.",
+      "id": "markets-gold-and-silver-market-trends",
+      "title": "Gold and Silver Market Trends",
+      "so_far": "Gold is traditionally viewed as a hedge against economic uncertainty and inflation. Central banks often accumulate gold reserves during times of global market volatility to stabilize their balance sheets, while investors rotate between bullion and digital assets like Bitcoin based on shifting risk appetite.",
       "timeline": [
        {
         "date": "2026-12-05",
-        "text": "Gold prices rose 1.4% to a two-week high, supported by signs of a cooling US labor market.",
-        "link": "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html",
+        "text": "Precious metals are rebounding from 15-month lows as safe-haven demand increases ahead of key US economic reports.",
+        "link": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
         "source": "mint - markets"
        }
       ]
      }
     },
     {
-     "id": "8e69df5ff51d",
-     "title": "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under ₹200 | Target, SL",
-     "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
+     "id": "ea72347b43b4",
+     "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+     "link": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
      "source": "mint - markets",
-     "published": "2026-12-05T09:10:52+00:00",
-     "summary": "An analyst from Anand Rathi advises caution on Dalal Street, suggesting investors avoid new long positions as the market outlook remains uncertain.",
-     "explain": "A 'long position' is an investment strategy where you buy a stock in the hope that its price will go up. When analysts advise to 'avoid long positions,' they are signaling that they expect the market to stay flat or drop, and it is safer to wait for clearer signs of recovery before buying.",
+     "published": "2026-12-05T14:58:24+00:00",
+     "summary": "Banks are issuing margin calls to gold loan borrowers after recent price drops caused loan-to-value (LTV) ratios to exceed regulatory limits. The central bank has advised lenders to auction pledged gold only as a last resort.",
+     "explain": "A 'margin call' occurs when the value of a loan's collateral drops, requiring the borrower to provide additional funds or assets to cover the shortfall. Regulators monitor these practices to prevent banks from aggressively liquidating retail borrowers' assets during temporary market dips.",
      "related": [],
+     "story": {
+      "id": "markets-gold-loan-market-regulation",
+      "title": "Gold Loan Market Regulation",
+      "so_far": "In India, gold loans are a common method for individuals to access liquidity by pledging jewelry. The 'Loan-to-Value' (LTV) ratio determines how much cash a bank provides based on the current market price of the collateral; if gold prices fall significantly, the bank requires the borrower to add more gold or cash to maintain the required security margin.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Lenders are tightening loan conditions following recent declines in gold valuations.",
+        "link": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "78f7a83e386d",
+     "title": "Here’s what happened in crypto today",
+     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph.com News",
+     "published": "2026-12-05T14:31:00+00:00",
+     "summary": "General market update regarding trends in Bitcoin, blockchain, and Web3 regulation.",
+     "explain": "Blockchain is the underlying technology of cryptocurrencies—a digital ledger that records transactions across many computers. Web3 refers to the vision of a decentralized internet built on these blockchain technologies.",
+     "related": [],
+     "story": {
+      "id": "markets-daily-crypto-market-trends",
+      "title": "Daily Crypto Market Trends",
+      "so_far": "The cryptocurrency sector involves digital assets that operate on decentralized blockchain ledgers. It is currently defined by a tension between institutional adoption and evolving global regulatory frameworks that seek to classify tokens as securities or commodities.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The crypto market remains active with ongoing monitoring of price volatility and regulatory updates.",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "88008b5d9efe",
+     "title": "Binance announces post-quantum upgrade for blockchain security",
+     "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph.com News",
+     "published": "2026-12-05T14:23:00+00:00",
+     "summary": "Binance has announced a $10 million investment into security upgrades to protect its blockchain infrastructure against future post-quantum computing threats.",
+     "explain": "Quantum computing is an emerging field that uses laws of quantum mechanics to solve problems far beyond the reach of classical computers. If fully developed, these machines could potentially break the encryption that currently keeps cryptocurrencies secure, making 'post-quantum' upgrades essential for the future of the technology.",
+     "related": [
+      {
+       "date": "2026-11-30",
+       "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+       "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+       "source": "Cointelegraph.com News"
+      }
+     ],
+     "story": {
+      "id": "markets-blockchain-security-advancements",
+      "title": "Blockchain Security Advancements",
+      "so_far": "Blockchain security relies on advanced cryptography to verify transactions. As computing power evolves, the potential for quantum computers to theoretically crack current encryption standards has led the industry to begin developing 'post-quantum' defenses.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Binance is proactively funding security research and infrastructure migration to prepare for post-quantum decryption risks.",
+        "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "5e5de7426576",
+     "title": "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
+     "link": "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
+     "source": "mint - markets",
+     "published": "2026-12-05T14:12:55+00:00",
+     "summary": "Gold has surged $352 over eight days as Bitcoin's price faces downward pressure, fueling a renewal in safe-haven interest. Analysts suggest significant long-term upside for gold if institutional buying continues.",
+     "explain": "A 'correction' in market terms is a decline of 10% or more in an asset's price from its recent peak. This shift highlights the contrast between gold's historical role as a long-term store of value and Bitcoin's behavior as a high-beta (highly sensitive to market changes) speculative asset.",
+     "related": [],
+     "story": {
+      "id": "markets-gold-vs-bitcoin-asset-competition",
+      "title": "Gold vs. Bitcoin Asset Competition",
+      "so_far": "Bitcoin has often been branded as 'digital gold' by proponents, but recent market cycles have shown that its price is far more volatile than physical precious metals. During periods of risk-off sentiment, capital often flows out of speculative crypto assets and back into traditional physical commodities.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Gold prices are rallying as Bitcoin faces a correction toward $50,000.",
+        "link": "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "70f219e86521",
+     "title": "Gold price prediction 2027: Can MCX gold rate in India reclaim ₹1.50 lakh or fall towards ₹1 lakh? Experts' views",
+     "link": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+     "source": "mint - markets",
+     "published": "2026-12-05T13:19:08+00:00",
+     "summary": "Indian market analysts are projecting wide potential price ranges for gold on the Multi Commodity Exchange (MCX) through 2027, given current market volatility.",
+     "explain": "A derivative is a financial contract whose value is linked to an underlying asset—in this case, gold. Investors use the MCX to hedge against price changes or speculate on future moves in the gold market.",
+     "related": [
+      {
+       "date": "2026-11-28",
+       "title": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
+       "link": "https://www.livemint.com/market/commodities/gold-price-forecast-can-precious-metal-fall-below-1-00-000-per-10-grams-in-the-near-term-experts-views-11795874325765.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-29",
+       "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
+       "link": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": {
+      "id": "markets-indian-gold-market-outlook",
+      "title": "Indian Gold Market Outlook",
+      "so_far": "The MCX is the primary exchange in India for trading commodity derivatives, including gold. Domestic gold prices in India are heavily influenced by international spot prices, currency exchange rates (USD/INR), and import duties imposed by the government.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "Analysts are debating whether domestic gold prices will reclaim record highs or experience further downward pressure.",
+        "link": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "874776ece8be",
+     "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover",
+     "link": "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html",
+     "source": "mint - markets",
+     "published": "2026-12-05T12:52:53+00:00",
+     "summary": "Wall Street's integration of Bitcoin has introduced new systemic risks, as traditional financial institutions grapple with the technical complexities of crypto-asset security.",
+     "explain": "Systemic risk refers to the possibility that the failure of a single entity or asset could trigger a broader collapse within the entire financial system. As Bitcoin becomes more embedded in major investment portfolios, its technical vulnerabilities now pose a larger risk to market participants than before.",
+     "related": [],
+     "story": {
+      "id": "markets-institutional-bitcoin-integration-risks",
+      "title": "Institutional Bitcoin Integration Risks",
+      "so_far": "Bitcoin was originally proposed as an alternative to the traditional banking system. However, the rise of ETFs and institutional custody services has brought it into the heart of Wall Street, forcing firms to manage digital-native security risks alongside traditional market risks.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "The shift of Bitcoin into mainstream finance has tied its market stability to technical risks and broader market volatility.",
+        "link": "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "9da76d20e188",
+     "title": "Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook",
+     "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
+     "source": "mint - markets",
+     "published": "2026-12-05T11:57:36+00:00",
+     "summary": "Market experts remain optimistic about Dalal Street as value-buying supports key indices following recent volatility.",
+     "explain": "Value-picking is an investment strategy where traders look for companies they believe are trading for less than their intrinsic or real business value. 'Dalal Street' is a metonym for the Indian stock market, similar to how 'Wall Street' represents the US financial markets.",
+     "related": [
+      {
+       "date": "2026-10-21",
+       "title": "Top stocks to buy: Experts bet on SBI, Bank of Baroda, Meesho, CG Power, and 2 others - Target price, stop-loss",
+       "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-experts-bet-on-sbi-bank-of-baroda-meesho-cg-power-and-2-others-target-price-stoploss-11792467348731.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-10-25",
+       "title": "Top 3 stocks to buy under ₹100: Niva Bupa, GMR Airports, Restaurant Brands by Sumeet Bagadia | Target price, stop-loss",
+       "link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-100-niva-bupa-gmr-airports-restaurant-brands-by-sumeet-bagadia-target-price-stoploss-11792862655967.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-01",
+       "title": "Best stocks to buy under ₹100: Sumeet Bagadia recommends 3 shares to buy — SJVN, NHPC, Bank of Maharashtra | Targets",
+       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-sumeet-bagadia-recommends-3-shares-to-buy-sjvn-nhpc-bank-of-maharashtra-targets-11793466108474.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-15",
+       "title": "Best stocks to buy under ₹100: Lloyds Engineering, Niva Bupa, Vedanta Power by Sumeet Bagadia | Targets, stop-loss",
+       "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-under-rs-100-lloyds-engineering-niva-bupa-vedanta-power-by-sumeet-bagadia-targets-stoploss-11794674607528.html",
+       "source": "mint - markets"
+      }
+     ],
      "story": {
       "id": "markets-indian-market-technical-recommendations",
       "title": "Indian Market Technical Recommendations",
       "so_far": "Technical analysis is the study of price charts and volume data to forecast future moves, distinct from evaluating a company's business health. Foreign Institutional Investors (FIIs) are large global funds whose buying or selling can move the entire Indian market.",
       "timeline": [
-       {
-        "date": "2026-11-12",
-        "text": "Technical analyst Raja Venkatraman has shared specific trade strategies for November 12.",
-        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-12-november-11794445516571.html",
-        "source": "mint - markets"
-       },
        {
         "date": "2026-11-14",
         "text": "The index is testing overhead resistance after rebounding from the 200-week moving average.",
@@ -1891,283 +2226,124 @@
         "text": "Market experts are warning investors to exercise caution and avoid aggressive buying due to a bearish bias in the current market.",
         "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
         "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Technical indicators suggest improved investor sentiment due to recent value-picking activity in large-cap stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
+        "source": "mint - markets"
        }
       ]
      }
     },
     {
-     "id": "3fc3d7ac4793",
-     "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-     "link": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+     "id": "197a5e827a85",
+     "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-05T11:35:02+00:00",
+     "summary": "Nvidia CEO Jensen Huang faced questioning from US senators regarding chip-related security concerns and potential unauthorized exports.",
+     "explain": "Export controls are government-imposed restrictions on the shipment of goods—in this case, high-end semiconductors—to certain countries for national security reasons. The inquiry into Jensen Huang reflects the increasing role of the private sector in global geopolitical strategy.",
+     "related": [],
+     "story": {
+      "id": "markets-nvidia-regulatory-oversight",
+      "title": "Nvidia Regulatory Oversight",
+      "so_far": "Nvidia is the world's leading manufacturer of AI-focused graphics processing units (GPUs). Because these chips are essential for training large AI models, the US government has implemented strict export controls to prevent them from reaching adversarial nations.",
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "text": "US lawmakers are investigating potential lapses in chip export compliance and the broader security implications of high-performance AI hardware.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ff298969d0ac",
+     "title": "Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up 25% from IPO price",
+     "link": "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html",
      "source": "mint - markets",
-     "published": "2026-12-05T09:03:32+00:00",
-     "summary": "Saudi Arabia has cut crude oil export prices for Asian buyers for the third consecutive month to maintain market share amid slumping refining profits.",
-     "explain": "When major oil producers lower their prices, it is often a defensive strategy to ensure their oil remains more attractive to buyers than oil from competing nations. Refining profits refer to the money companies make after turning raw crude oil into usable fuels like gasoline; when those profits fall, demand for raw oil typically drops.",
+     "published": "2026-12-05T10:40:07+00:00",
+     "summary": "Major investment banks Morgan Stanley and Jefferies have initiated positive coverage for Jio Platforms, noting its strong growth and cash-flow efficiency post-IPO.",
+     "explain": "Initiating coverage is when a bank's research department begins producing formal reports and investment recommendations on a company's stock. Positive coverage usually provides confidence to institutional investors, which can further drive interest in the stock.",
      "related": [],
      "story": {
-      "id": "markets-global-oil-market-dynamics",
-      "title": "Global Oil Market Dynamics",
-      "so_far": "Oil prices are determined by global supply and demand, with Saudi Arabia—the world's largest exporter—playing a key role through production adjustments. Factors like industrial output, fuel consumption, and competition among OPECs and non-OPEC members heavily influence these price fluctuations.",
+      "id": "markets-jio-platforms-mega-ipo",
+      "title": "Jio Platforms Mega IPO",
+      "so_far": "Reliance Industries, the parent company, has used the IPO of Jio Platforms to aggressively fund its digital ecosystem, which includes telecom, e-commerce, and cloud services. Analysts track Jio's ARPU (Average Revenue Per User) and its competitive edge in the Indian market as primary drivers for the stock's valuation.",
       "timeline": [
        {
-        "date": "2026-11-19",
-        "text": "Oil prices increased slightly due to logistical disruptions in shipping.",
-        "link": "https://www.livemint.com/market/oil-prices-inch-up-as-tanker-disruptions-offset-surplus-supply-outlook-11795113669203.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Saudi Arabia reduced January 2027 crude prices for Asia as demand and refining margins weaken.",
-        "link": "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "eff64a25339c",
-     "title": "Nasdaq, NYSE Arca, and more: 5 US stock exchanges to trade 23 hours a day from Dec 6: How 23/5 trading will work?",
-     "link": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
-     "source": "mint - markets",
-     "published": "2026-12-05T07:54:08+00:00",
-     "summary": "Five US stock exchanges are launching a 23-hour, 5-day-a-week trading schedule starting December 6 to increase investor access.",
-     "explain": "Most markets operate during specific daylight 'sessions.' Moving to a 23/5 model allows investors to react to global news during the night or early morning hours. Liquidity refers to how easily an asset can be bought or sold without affecting its price; overnight trading is often expected to have lower liquidity than daytime hours.",
-     "related": [],
-     "story": {
-      "id": "markets-expansion-of-us-stock-trading-hours",
-      "title": "Expansion of US Stock Trading Hours",
-      "so_far": "Historically, US stock exchanges have operated on fixed hours, usually 9:30 am to 4:00 pm ET. Extended or 'overnight' trading has previously been limited to certain platforms and brokerages, but this move marks a shift toward potentially normalizing non-standard trading hours for institutional and retail participation.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Five US exchanges will move to 23/5 trading hours starting December 6, 2026.",
-        "link": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "ec53f97e4b85",
-     "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-     "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-05T07:46:00+00:00",
-     "summary": "Trump Media & Technology Group reportedly transferred $25 million to address a margin call related to a Bitcoin-backed loan.",
-     "explain": "A 'margin call' happens when the value of assets used as collateral (like Bitcoin) drops, forcing the borrower to provide more cash or assets to the lender to maintain the loan. It is a sign of financial pressure when a company has to quickly come up with cash to keep its loan from being liquidated.",
-     "related": [],
-     "story": {
-      "id": "markets-trump-media-financial-developments",
-      "title": "Trump Media Financial Developments",
-      "so_far": "Trump Media, which operates the social platform Truth Social, has faced scrutiny regarding its financing structure and its recent foray into digital asset-backed debt. The company's stock price volatility is often tied to its high-profile branding and speculative investor interest.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Trump Media settled a margin call on a $450 million debt package using $25 million in cash.",
-        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "bce35b6cdc6f",
-     "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-05T07:34:33+00:00",
-     "summary": "Four companies within the BSE 500 index maintained a five-day winning streak, delivering returns between 3% and 8% during the first week of December.",
-     "explain": "When a stock gains for several days in a row, it indicates strong buying momentum or a positive reaction to company-specific news. Investors watch these lists to see if the momentum is sustainable or if the stock is becoming 'overbought,' meaning it might be due for a price drop.",
-     "related": [
-      {
-       "date": "2026-11-14",
-       "title": "Concurrent Gainers: 8 stocks gain for 5 days in a row",
-       "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-8-stocks-gain-for-5-days-in-a-row/slideshow/135828499.cms",
-       "source": "Markets-Economic Times"
-      }
-     ],
-     "story": {
-      "id": "markets-bse-500-performance-trends",
-      "title": "BSE 500 Performance Trends",
-      "so_far": "The BSE 500 is a broad index representing the 500 largest publicly traded companies on the Bombay Stock Exchange. Tracking consecutive gainers helps technical analysts identify short-term momentum in the Indian equity markets.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Four stocks in the BSE 500 recorded consecutive gains from November 30 to December 4, 2026.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+        "date": "2026-10-22",
+        "text": "The IPO was oversubscribed 3.16 times on its opening day, driven largely by high demand from institutional investors.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jio-ipo-bids-hit-70000-crore-on-day-1-outpaces-nse-lic-gic-issues/articleshow/135103495.cms",
         "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "5a5fc3b53504",
-     "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-05T07:27:14+00:00",
-     "summary": "Coal India and Infosys were highlighted among the top five stocks by dividend yield, signaling their status as income-generating investments.",
-     "explain": "Dividend yield is the amount a company pays to shareholders as a yearly dividend, divided by its stock price. A high dividend yield is attractive to investors who want to earn passive income from their stocks rather than just waiting for the share price to increase.",
-     "related": [
-      {
-       "date": "2026-10-24",
-       "title": "High dividend, low price: 4 stocks under ₹200 with high yield - IOCL, PTC India, Central Bank, PTL Enterprises",
-       "link": "https://www.livemint.com/market/stock-market-news/high-dividend-low-price-4-stocks-under-rs-200-with-high-yield-iocl-ptc-india-central-bank-ptl-enterprises-11792860259451.html",
-       "source": "mint - markets"
-      },
-      {
-       "date": "2026-11-14",
-       "title": "Beyond Coal India, ONGC: 10 lesser-known dividend stocks with up to 19.6% yield - Premco, GOCL, Accelya to D-Link | List",
-       "link": "https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html",
-       "source": "mint - markets"
-      },
-      {
-       "date": "2026-11-29",
-       "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
-       "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
-       "source": "Markets-Economic Times"
-      }
-     ],
-     "story": {
-      "id": "markets-high-dividend-stock-opportunities",
-      "title": "High Dividend Stock Opportunities",
-      "so_far": "Dividends are portions of a company's profit paid out to shareholders as a reward for their investment. Dividend yield is calculated by dividing the annual dividend per share by the stock's current price. It is a common metric for income-focused investors looking to generate cash flow from their portfolio.",
-      "timeline": [
+       },
        {
-        "date": "2026-10-24",
-        "text": "Four stocks—IOCL, PTC India, Central Bank, and PTL Enterprises—were identified as having strong dividend yields relative to their low share prices.",
-        "link": "https://www.livemint.com/market/stock-market-news/high-dividend-low-price-4-stocks-under-rs-200-with-high-yield-iocl-ptc-india-central-bank-ptl-enterprises-11792860259451.html",
+        "date": "2026-10-25",
+        "text": "The IPO closed with a subscription rate of 22.19 times, and a listing is scheduled for October 28, 2026.",
+        "link": "https://www.livemint.com/market/stock-market-news/jio-platforms-ipo-listing-date-and-time-share-price-prediction-expected-money-gains-basis-gmp-expected-m-cap-details-11792924052178.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-07",
-        "text": "Analysts identified Aurobindo Pharma, Balkrishna Industries, and Mahindra & Mahindra as stocks to watch for their combination of growth potential and upcoming dividend payouts.",
-        "link": "https://www.livemint.com/market/stock-market-news/diwali-muhurat-trading-stocks-dividend-expert-picks-2-stocks-for-samvat-2083-with-record-dates-next-week-do-you-own-11794039951310.html",
+        "date": "2026-10-25",
+        "text": "Market expectations suggest a potential listing price of ₹1,369 based on grey market trading activity.",
+        "link": "https://www.livemint.com/market/ipo/jio-platforms-ipo-allotment-status-check-online-by-pan-number-guide-for-kfin-tech-registrar-portal-on-riskfintechcom-11792919833250.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-09",
-        "text": "Investors are flocking to Taparia Tools for a significant interim dividend payout, triggering a price cap increase.",
-        "link": "https://www.livemint.com/market/stock-market-news/rs-17-share-declares-rs-40-dividend-hits-5-upper-circuit-ahead-of-record-date-do-you-own-as-ex-date-to-fall-soon-11794217379790.html",
+        "date": "2026-10-28",
+        "text": "Jio Platforms is scheduled to begin trading on the stock exchange this Wednesday following its record-setting IPO.",
+        "link": "https://www.livemint.com/market/ambani-looks-to-defy-gravity-in-debut-after-india-record-jio-ipo-11793152669324.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-14",
-        "text": "TD Power Systems set a record date of November 18 for its ₹0.65 per share dividend.",
-        "link": "https://www.livemint.com/market/stock-market-news/dividend-stock-to-buy-td-power-shares-rally-369-in-3-years-more-upside-ahead-check-target-price-before-record-date-11794648803654.html",
+        "date": "2026-10-28",
+        "text": "Jio's stock debuted at a 21% premium, significantly boosting Reliance Group's total market capitalization to over Rs 28-30 lakh crore.",
+        "link": "https://www.livemint.com/market/stock-market-news/reliance-vs-tata-group-market-cap-jio-platforms-share-price-11793181248458.html",
         "source": "mint - markets"
        },
        {
-        "date": "2026-11-14",
-        "text": "Multiple major companies including MRF, PFC, and Power Grid have scheduled corporate actions for the coming week.",
-        "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-buyback-record-date-next-week-16-20-nov-mrf-sci-pfc-power-grid-venus-pipes-more-11794644624084.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-14",
-        "text": "New data identifies several lesser-known Indian companies with dividend yields reaching as high as 19.6% for FY26.",
-        "link": "https://www.livemint.com/market/stock-market-news/beyond-coal-india-ongc-10-lesser-known-dividend-stocks-with-up-to-19-yield-premco-gocl-accelya-to-d-link-list-11794671719253.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-15",
-        "text": "Cochin Shipyard, Power Finance Corp, SCI, and Oil India have set record dates for upcoming dividend payouts.",
-        "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-this-week-nov-16-20-cochin-shipyard-power-finance-corp-sci-to-oil-india-check-record-dates-and-returns-11794735494353.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "New analysis identifies specific small-cap stocks offering yields between 6.8% and 16.1%.",
-        "link": "https://www.livemint.com/market/stock-market-news/smallcap-dividend-stars-5-stocks-under-rs-100-with-high-dividend-yield-jagran-prakashan-radiant-cash-and-more-11795193828075.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-21",
-        "text": "Indo Borax & Chemicals, GOCL Corporation, and Bayer CropScience reported dividend yields ranging from 4.6% to 10.3%.",
-        "link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-in-chemicals-indo-borax-gocl-and-bayer-cropscience-offer-yields-of-up-to-10-check-details-11795277367660.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Coal India and Infosys are confirmed as leaders in dividend yield as of late November 2026.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+        "date": "2026-10-28",
+        "text": "Jio's stock debuted at a 21% premium, significantly boosting Reliance Group's total market capitalization to over Rs 28-30 lakh crore.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jio-effect-reliance-beats-tata-to-become-indias-most-valued-conglomerate/articleshow/135257354.cms",
         "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7bcc6399e3ca",
-     "title": "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date",
-     "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
-     "source": "mint - markets",
-     "published": "2026-12-05T06:26:11+00:00",
-     "summary": "SEBI has announced a revised framework for market hours and settlements, including a shortened closing auction session and new expiry-day settlement rules starting December 7.",
-     "explain": "VWAP (Volume Weighted Average Price) is a common way to calculate the average price of a security throughout a specific time period, weighted by trading volume. The closing auction session is the final window where orders are matched at a single price to determine the official 'closing price' of a stock.",
-     "related": [],
-     "story": {
-      "id": "markets-sebi-market-regulation-updates",
-      "title": "SEBI Market Regulation Updates",
-      "so_far": "SEBI (Securities and Exchange Board of India) frequently updates market rules to prevent volatility and ensure fair pricing. Previous changes have focused on curbing excessive speculation in derivatives and improving transparency for retail participants.",
-      "timeline": [
+       },
        {
-        "date": "2026-12-05",
-        "text": "SEBI will implement a 10-minute closing auction and revised derivative settlement rules on December 7, 2026.",
-        "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+        "date": "2026-10-29",
+        "text": "Jio Platforms has reached a $137.3 billion market cap, officially becoming the fifth-largest telecom firm in the world.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jio-among-worlds-top-five-telcos-with-a-digital-edge/articleshow/135285980.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-10-29",
+        "text": "Leading brokerages have initiated coverage with positive ratings and bullish price targets, suggesting significant potential for growth.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-bullish-on-jio-platforms-with-buy-and-accumulate/articleshow/135285530.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-10-31",
+        "text": "Analysts confirm that both Reliance Industries and Jio Platforms delivered strong earnings results for the second quarter of 2026.",
+        "link": "https://www.livemint.com/market/stock-market-news/mukesh-ambani-stocks-reliance-industries-vs-jio-platforms-shares-compared-ril-or-jpl-what-to-buy-experts-views-11793435085388.html",
         "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f6e6e1955122",
-     "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-05T06:07:39+00:00",
-     "summary": "Seven Nifty 500 stocks, including HEG Advanced Materials, achieved double-digit weekly returns as of December 5.",
-     "explain": "Double-digit returns in a single week are unusual and often indicate strong company-specific news or a sudden shift in sector popularity. Traders monitor these 'winners' to decide whether to join the trend or look for stocks that have not yet risen.",
-     "related": [
-      {
-       "date": "2026-11-29",
-       "title": "Top-performing stocks: These 5 shares delivered up to 69% returns this week despite market volatility | Do you own?",
-       "link": "https://www.livemint.com/market/stock-market-news/topperforming-stocks-these-5-shares-delivered-up-to-69-returns-this-week-despite-market-volatility-do-you-own-11795954807380.html",
-       "source": "mint - markets"
-      }
-     ],
-     "story": {
-      "id": "markets-weekly-market-performance",
-      "title": "Weekly Market Performance",
-      "so_far": "The Nifty 500 index covers the broad Indian market. Weekly analysis of high-performing stocks is used to identify sectoral trends and shifting investor interest across the Indian exchanges.",
-      "timeline": [
+       },
+       {
+        "date": "2026-11-02",
+        "text": "Jio Platforms and its parent, Reliance Industries, remain top-focus stocks for market participants heading into the new trading week.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-reliance-industries-jio-platforms-ntpc-itc-shares-in-focus-on-monday-2-nov-full-list-11793583063816.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-22",
+        "text": "Reliance Brands grew its revenue to nearly Rs 3,400 crore while integrating new partnerships with global fashion brands.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/reliance-brands-fy26-revenue-up-3-8-to-rs-3390-9-crore-loss-narrows-to-rs-137-crore/articleshow/136068185.cms",
+        "source": "Markets-Economic Times"
+       },
        {
         "date": "2026-12-05",
-        "text": "Nifty 500 stocks saw significant momentum, with top gainers delivering up to 24% returns in a single week.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "e6e09bce0c47",
-     "title": "Natural gas remains range-bound despite seasonal demand surge",
-     "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-05T06:02:27+00:00",
-     "summary": "Natural gas prices remain stable as market participants balance seasonal demand with geopolitical uncertainties and fluctuating winter forecasts.",
-     "explain": "When a commodity is 'range-bound,' its price is moving up and down within a specific band without breaking out to significantly higher or lower levels. This happens when the market is indecisive because the cooling effect of lower prices is balanced by the heating effect of geopolitical fears or weather concerns.",
-     "related": [],
-     "story": {
-      "id": "markets-natural-gas-price-stability",
-      "title": "Natural Gas Price Stability",
-      "so_far": "Natural gas is highly sensitive to weather-driven demand. Cold winters spike consumption for heating, while supply chain disruptions and geopolitical tensions over pipeline transit can cause sudden price swings. Markets currently remain stuck in a 'range-bound' pattern, meaning they are fluctuating within a predictable high-low bracket.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "Prices remain range-bound despite winter demand as geopolitical factors keep markets in check.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
-        "source": "Markets-Economic Times"
+        "text": "Jio Platforms shares are trading 25% above their IPO price, attracting bullish ratings from major global investment banks.",
+        "link": "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html",
+        "source": "mint - markets"
        }
       ]
      }
