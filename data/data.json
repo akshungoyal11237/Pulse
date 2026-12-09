@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T22:00:00.067501+00:00",
- "prices_generated": "2026-12-09T00:29:41.717252+00:00",
+ "generated": "2026-12-09T13:22:19.356811+00:00",
+ "prices_generated": "2026-12-09T13:22:19.356811+00:00",
  "ai": "gemini",
- "pulse": "Indian markets saw gains today, likely fueled by renewed investor optimism surrounding upcoming IPOs and banking sector updates. US indices also traded higher, possibly buoyed by positive momentum in the tech sector despite ongoing concerns over interest rate decisions. Meanwhile, silver rose while gold stayed flat as traders await the Federal Reserve’s final policy meeting of the year, and crypto markets remained mostly stagnant as major players navigate regulatory scrutiny.",
+ "pulse": null,
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -55,10 +55,10 @@
   "^NSEI": {
    "symbol": "^NSEI",
    "name": "Nifty 50",
-   "price": 25921.1992,
-   "change": 222.2988,
-   "pct": 0.87,
-   "pct_1m": 3.5,
+   "price": 25963.3496,
+   "change": 28.0,
+   "pct": 0.11,
+   "pct_1m": 3.67,
    "spark": [
     25044.6504,
     25255.0508,
@@ -78,17 +78,19 @@
     25670.0,
     25648.5,
     25698.9004,
-    25921.1992
+    25921.1992,
+    25935.3496,
+    25963.3496
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
-   "price": 84478.1328,
-   "change": 681.1953,
-   "pct": 0.81,
-   "pct_1m": 4.16,
+   "price": 84492.7891,
+   "change": 85.8516,
+   "pct": 0.1,
+   "pct_1m": 4.17,
    "spark": [
     81106.6484,
     81879.3984,
@@ -108,17 +110,19 @@
     83630.6875,
     83367.3672,
     83796.9375,
-    84478.1328
+    84478.1328,
+    84406.9375,
+    84492.7891
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "^NSEBANK": {
    "symbol": "^NSEBANK",
    "name": "Bank Nifty",
-   "price": 64265.6016,
-   "change": 146.8516,
-   "pct": 0.23,
-   "pct_1m": 7.57,
+   "price": 64295.9492,
+   "change": 140.3008,
+   "pct": 0.22,
+   "pct_1m": 7.62,
    "spark": [
     59741.25,
     60792.3984,
@@ -138,9 +142,11 @@
     63785.5508,
     63275.6992,
     64118.75,
-    64265.6016
+    64265.6016,
+    64155.6484,
+    64295.9492
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "^GSPC": {
    "symbol": "^GSPC",
@@ -177,8 +183,8 @@
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 24026.1055,
-   "change": 200.0664,
+   "price": 24026.1094,
+   "change": 200.0703,
    "pct": 0.84,
    "pct_1m": -4.86,
    "spark": [
@@ -202,7 +208,7 @@
     24773.0195,
     24186.7793,
     23826.0391,
-    24026.1055
+    24026.1094
    ],
    "asof": "2026-12-08"
   },
@@ -241,10 +247,10 @@
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 47410.1602,
-   "change": 6.7266,
-   "pct": 0.01,
-   "pct_1m": -36.97,
+   "price": 49711.3086,
+   "change": 2413.7891,
+   "pct": 5.1,
+   "pct_1m": -33.91,
    "spark": [
     75223.1484,
     73720.1172,
@@ -275,17 +281,18 @@
     43018.3359,
     46408.9492,
     47403.4336,
-    47410.1602
+    47297.5195,
+    49711.3086
    ],
    "asof": "2026-12-09"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1430.92,
-   "change": -11.1801,
-   "pct": -0.78,
-   "pct_1m": -32.87,
+   "price": 1476.36,
+   "change": 47.5286,
+   "pct": 3.33,
+   "pct_1m": -30.74,
    "spark": [
     2131.4985,
     2050.1809,
@@ -316,17 +323,18 @@
     1327.8859,
     1431.2723,
     1442.1001,
-    1430.92
+    1428.8314,
+    1476.36
    ],
    "asof": "2026-12-09"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 59.85,
-   "change": 0.6019,
-   "pct": 1.02,
-   "pct_1m": -30.85,
+   "price": 62.3,
+   "change": 2.6497,
+   "pct": 4.44,
+   "pct_1m": -28.02,
    "spark": [
     86.5493,
     83.2603,
@@ -357,17 +365,18 @@
     56.5435,
     61.2493,
     59.2481,
-    59.85
+    59.6503,
+    62.3
    ],
    "asof": "2026-12-09"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
    "name": "USD/INR",
-   "price": 92.7273,
-   "change": -0.2457,
-   "pct": -0.26,
-   "pct_1m": -1.25,
+   "price": 92.427,
+   "change": -0.3003,
+   "pct": -0.32,
+   "pct_1m": -1.57,
    "spark": [
     93.903,
     93.9468,
@@ -390,17 +399,18 @@
     92.9859,
     92.25,
     92.973,
-    92.7273
+    92.7273,
+    92.427
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 100.729,
-   "change": 0.125,
-   "pct": 0.12,
-   "pct_1m": -3.64,
+   "price": 100.539,
+   "change": -0.19,
+   "pct": -0.19,
+   "pct_1m": -3.83,
    "spark": [
     104.538,
     105.331,
@@ -423,17 +433,18 @@
     100.676,
     100.396,
     100.604,
-    100.729
+    100.729,
+    100.539
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0862,
-   "change": -0.0009,
-   "pct": -0.08,
-   "pct_1m": -2.55,
+   "price": 1.0886,
+   "change": 0.0015,
+   "pct": 0.13,
+   "pct_1m": -2.34,
    "spark": [
     1.1147,
     1.1222,
@@ -457,17 +468,51 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0862
+    1.0886
+   ],
+   "asof": "2026-12-09"
+  },
+  "GBPINR=X": {
+   "symbol": "GBPINR=X",
+   "name": "GBP/INR",
+   "price": 120.5312,
+   "change": 0.0203,
+   "pct": 0.02,
+   "pct_1m": -4.01,
+   "spark": [
+    125.5641,
+    126.2385,
+    124.2259,
+    124.4102,
+    124.4156,
+    124.5348,
+    123.8842,
+    123.4515,
+    122.8714,
+    122.0962,
+    121.1972,
+    121.0932,
+    121.6827,
+    120.9523,
+    121.1632,
+    121.8096,
+    120.3481,
+    120.4465,
+    121.0401,
+    119.6465,
+    120.5929,
+    120.5109,
+    120.5312
    ],
    "asof": "2026-12-09"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3788.2,
-   "change": 3.3999,
-   "pct": 0.09,
-   "pct_1m": -7.93,
+   "price": 3804.8999,
+   "change": 7.7998,
+   "pct": 0.21,
+   "pct_1m": -7.52,
    "spark": [
     4114.5,
     4030.2,
@@ -489,17 +534,18 @@
     3770.8999,
     3783.3,
     3784.8,
-    3788.2
+    3797.1001,
+    3804.8999
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 45.175,
-   "change": 0.541,
-   "pct": 1.21,
-   "pct_1m": -14.06,
+   "price": 45.71,
+   "change": 0.786,
+   "pct": 1.75,
+   "pct_1m": -13.04,
    "spark": [
     52.564,
     51.101,
@@ -521,17 +567,18 @@
     45.926,
     45.683,
     44.634,
-    45.175
+    44.924,
+    45.71
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 82.14,
-   "change": 0.55,
-   "pct": 0.67,
-   "pct_1m": -5.42,
+   "price": 82.56,
+   "change": 0.27,
+   "pct": 0.33,
+   "pct_1m": -4.94,
    "spark": [
     86.85,
     86.04,
@@ -553,17 +600,18 @@
     84.36,
     83.15,
     81.59,
-    82.14
+    82.29,
+    82.56
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 90.65,
-   "change": 0.76,
-   "pct": 0.85,
-   "pct_1m": -2.07,
+   "price": 88.54,
+   "change": -2.21,
+   "pct": -2.44,
+   "pct_1m": -4.35,
    "spark": [
     92.57,
     91.49,
@@ -585,17 +633,18 @@
     92.94,
     91.63,
     89.89,
-    90.65
+    90.75,
+    88.54
    ],
-   "asof": "2026-12-08"
+   "asof": "2026-12-09"
   },
   "RELIANCE.NS": {
    "symbol": "RELIANCE.NS",
    "name": "Reliance",
-   "price": 1339.0,
-   "change": -2.6,
-   "pct": -0.19,
-   "pct_1m": 1.1,
+   "price": 1324.9,
+   "change": -2.2,
+   "pct": -0.17,
+   "pct_1m": 0.04,
    "spark": [
     1324.4,
     1335.4,
@@ -615,17 +664,19 @@
     1349.1,
     1335.7,
     1341.6,
-    1339.0
+    1339.0,
+    1327.1,
+    1324.9
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "TCS.NS": {
    "symbol": "TCS.NS",
    "name": "TCS",
-   "price": 2664.6001,
-   "change": 118.6001,
-   "pct": 4.66,
-   "pct_1m": 7.64,
+   "price": 2693.0,
+   "change": 25.8999,
+   "pct": 0.97,
+   "pct_1m": 8.79,
    "spark": [
     2475.3999,
     2472.1001,
@@ -645,17 +696,19 @@
     2522.3,
     2500.0,
     2546.0,
-    2664.6001
+    2664.6001,
+    2667.1001,
+    2693.0
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "HDFCBANK.NS": {
    "symbol": "HDFCBANK.NS",
    "name": "HDFC Bank",
-   "price": 869.0,
-   "change": 6.9,
-   "pct": 0.8,
-   "pct_1m": 8.88,
+   "price": 866.5,
+   "change": -4.4,
+   "pct": -0.51,
+   "pct_1m": 8.56,
    "spark": [
     798.15,
     806.6,
@@ -675,17 +728,19 @@
     858.15,
     862.0,
     862.1,
-    869.0
+    869.0,
+    870.9,
+    866.5
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "INFY.NS": {
    "symbol": "INFY.NS",
    "name": "Infosys",
-   "price": 1221.9,
-   "change": 50.6,
-   "pct": 4.32,
-   "pct_1m": 5.87,
+   "price": 1252.8,
+   "change": 23.9,
+   "pct": 1.94,
+   "pct_1m": 8.55,
    "spark": [
     1154.1,
     1155.0,
@@ -705,9 +760,11 @@
     1156.0,
     1151.8,
     1171.3,
-    1221.9
+    1221.9,
+    1228.9,
+    1252.8
    ],
-   "asof": "2026-12-07"
+   "asof": "2026-12-09"
   },
   "AAPL": {
    "symbol": "AAPL",
@@ -804,51 +861,17 @@
     476.88
    ],
    "asof": "2026-12-08"
-  },
-  "GBPINR=X": {
-   "symbol": "GBPINR=X",
-   "name": "GBP/INR",
-   "price": 120.5109,
-   "change": -0.082,
-   "pct": -0.07,
-   "pct_1m": -4.02,
-   "spark": [
-    125.5641,
-    126.2385,
-    124.2259,
-    124.4102,
-    124.4156,
-    124.5348,
-    123.8842,
-    123.4515,
-    122.8714,
-    122.0962,
-    121.1972,
-    121.0932,
-    121.6827,
-    120.9523,
-    121.1632,
-    121.8096,
-    120.3481,
-    120.4465,
-    121.0401,
-    119.6465,
-    120.5929,
-    120.5109
-   ],
-   "asof": "2026-12-08"
   }
  },
  "mutual_funds": [
   {
    "code": 120716,
    "name": "UTI Nifty 50 Index Fund (Direct, Growth)",
-   "nav": 182.6111,
-   "pct": 0.86,
-   "pct_1m": 14.29,
-   "date": "07-12-2026",
+   "nav": 182.7093,
+   "pct": 0.05,
+   "pct_1m": 14.78,
+   "date": "08-12-2026",
    "spark": [
-    159.7804,
     159.177,
     160.253,
     160.2276,
@@ -878,18 +901,18 @@
     180.8462,
     180.6938,
     181.0474,
-    182.6111
+    182.6111,
+    182.7093
    ]
   },
   {
    "code": 122639,
    "name": "Parag Parikh Flexi Cap (Direct, Growth)",
-   "nav": 96.8562,
-   "pct": 0.52,
-   "pct_1m": 8.33,
-   "date": "07-12-2026",
+   "nav": 97.0514,
+   "pct": 0.2,
+   "pct_1m": 9.08,
+   "date": "08-12-2026",
    "spark": [
-    89.4088,
     88.9695,
     89.3,
     89.2762,
@@ -919,7 +942,8 @@
     96.5098,
     96.1525,
     96.3596,
-    96.8562
+    96.8562,
+    97.0514
    ]
   }
  ],
@@ -928,460 +952,291 @@
    "label": "India",
    "articles": [
     {
-     "id": "54085a0253f4",
-     "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-     "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+     "id": "dd82711db860",
+     "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
+     "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T20:18:32+00:00",
-     "summary": "Opposition leader Rahul Gandhi met with Youth Congress workers who were detained for protesting against MPs supporting the Delimitation Bill. Gandhi reportedly told the protestors that those who changed their stance betrayed constitutional principles.",
-     "explain": "The Delimitation Bill refers to the process of redrawing boundaries of legislative assembly and Lok Sabha constituencies, which can significantly alter electoral demographics and power dynamics. The Youth Congress is the youth wing of the Indian National Congress party. Tensions have risen as various political groups react to these boundary changes, with protests reflecting deeper divides over how electoral representation is structured in India.",
+     "published": "2026-12-09T13:18:34+00:00",
+     "summary": "The Meghalaya Assembly has passed a resolution to ratify the 132nd Constitutional Amendment. This amendment aims to increase the number of seats in the Lok Sabha and state assemblies by 50% and reserve one-third of these seats for women.",
+     "explain": "The 132nd Constitutional Amendment is a significant reform intended to boost political representation and gender equality. By increasing the total number of legislative seats, the government hopes to better reflect the growing population, while reserving a third of these seats for women is meant to fix the historical gender imbalance in Indian lawmaking.",
+     "related": [],
+     "story": {
+      "id": "india-132nd-constitutional-amendment-progress",
+      "title": "132nd Constitutional Amendment Progress",
+      "so_far": "The 132nd Constitutional Amendment is a landmark legislative push to increase parliamentary and assembly representation by 50% and mandate 33% reservation for women in these bodies. States across India have been gradually ratifying the amendment to ensure it passes the required legislative thresholds.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "The Meghalaya Assembly has passed a resolution to ratify the 132nd Constitutional Amendment. This amendment aims to increase the number of seats in the Lok Sabha and state assemblies by 50% and reserve one-third of these seats for women.",
+        "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "A key political leader clarified that the delimitation process associated with the 132nd Amendment is a routine constitutional necessity rather than a political maneuver.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/congress-fears-over-delimitation-unfounded-mva-may-not-last-if-allies-views-disrespected-jayant-patil/article71795546.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "Arunachal Pradesh became another state to formally ratify the Delimitation-linked legislation after party leaders agreed on the process to avoid inter-tribal tensions.",
+        "link": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "6893b3a1ec39",
+     "title": "Congress fears over delimitation unfounded; MVA may not last if allies’ views disrespected: Jayant Patil",
+     "link": "https://www.thehindu.com/news/national/maharashtra/congress-fears-over-delimitation-unfounded-mva-may-not-last-if-allies-views-disrespected-jayant-patil/article71795546.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:14:53+00:00",
+     "summary": "Jayant Patil of the MVA alliance defended the women’s reservation legislation and the associated delimitation process. He argued that delimitation is a standard constitutional procedure conducted every 20 years to adjust constituency boundaries.",
+     "explain": "Delimitation is the process of redrawing constituency boundaries to account for demographic changes. It is controversial because it shifts political influence between regions; some leaders worry it might be used to disadvantage certain states or parties, while proponents argue it ensures fair representation for changing populations.",
+     "related": [],
+     "story": {
+      "id": "india-132nd-constitutional-amendment-progress",
+      "title": "132nd Constitutional Amendment Progress",
+      "so_far": "The 132nd Constitutional Amendment is a landmark legislative push to increase parliamentary and assembly representation by 50% and mandate 33% reservation for women in these bodies. States across India have been gradually ratifying the amendment to ensure it passes the required legislative thresholds.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "The Meghalaya Assembly has passed a resolution to ratify the 132nd Constitutional Amendment. This amendment aims to increase the number of seats in the Lok Sabha and state assemblies by 50% and reserve one-third of these seats for women.",
+        "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "A key political leader clarified that the delimitation process associated with the 132nd Amendment is a routine constitutional necessity rather than a political maneuver.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/congress-fears-over-delimitation-unfounded-mva-may-not-last-if-allies-views-disrespected-jayant-patil/article71795546.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "Arunachal Pradesh became another state to formally ratify the Delimitation-linked legislation after party leaders agreed on the process to avoid inter-tribal tensions.",
+        "link": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d88a0a3282f1",
+     "title": "Vandalur tiger GFD-22 escape: How are tigers named?",
+     "link": "https://www.thehindu.com/news/national/chennai-vandalur-tiger-gfd-22-tiger-naming-explained/article71794861.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:14:51+00:00",
+     "summary": "Authorities at the Vandalur centre are managing a tiger named GFD-22, which was captured in September 2026 for observation and medical treatment.",
+     "explain": "When tigers venture near human settlements, wildlife officials capture them to protect the public and the animal. The alphanumeric codes like 'GFD-22' help officials track the tiger's origin, capture date, and medical records in official conservation databases.",
+     "related": [],
+     "story": {
+      "id": "india-wildlife-management-and-conservation",
+      "title": "Wildlife Management and Conservation",
+      "so_far": "India frequently manages human-wildlife conflict as urban areas expand into forest territories. Captured animals like tigers are often relocated to rehabilitation centers for veterinary care before release or permanent captivity.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "Authorities at the Vandalur centre are managing a tiger named GFD-22, which was captured in September 2026 for observation and medical treatment.",
+        "link": "https://www.thehindu.com/news/national/chennai-vandalur-tiger-gfd-22-tiger-naming-explained/article71794861.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "f7f555f052db",
+     "title": "24 x 7 water project to be ready in eight zones in Kalaburagi by March next",
+     "link": "https://www.thehindu.com/news/national/karnataka/24-x-7-water-project-to-be-ready-in-eight-zones-in-kalaburagi-by-march-next/article71795724.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:11:28+00:00",
+     "summary": "The Kalaburagi City Corporation is preparing to launch a 24/7 water supply project in eight zones by March. A task force will be established to prevent other departments from digging up newly laid road infrastructure.",
+     "explain": "The '24/7 water project' is an initiative to move cities away from intermittent, rationed water supply to constant, reliable piped delivery. The city is creating a task force to prevent 'departmental siloing,' where different municipal offices perform work on the same site at different times, causing unnecessary waste and traffic disruption.",
+     "related": [],
+     "story": {
+      "id": "india-urban-infrastructure-management",
+      "title": "Urban Infrastructure Management",
+      "so_far": "Indian municipalities often struggle with disjointed infrastructure projects where utility providers (water, electricity, internet) repeatedly dig up newly constructed roads, leading to public frustration and high repair costs.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "The Kalaburagi City Corporation is preparing to launch a 24/7 water supply project in eight zones by March. A task force will be established to prevent other departments from digging up newly laid road infrastructure.",
+        "link": "https://www.thehindu.com/news/national/karnataka/24-x-7-water-project-to-be-ready-in-eight-zones-in-kalaburagi-by-march-next/article71795724.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "7552dc7694a3",
+     "title": "Karnataka’s plan to raise apprentice intake to 25% will weaken regular recruitment, impact job safety of existing workers: KITU",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-plan-to-raise-apprentice-intake-to-25-will-weaken-regular-recruitment-impact-job-safety-of-existing-workers-kitu/article71795196.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:10:06+00:00",
+     "summary": "The Karnataka Information Technology Workers Union (KITU) has criticized a state plan to increase apprentice intake to 25%, claiming it will reduce permanent job security and depress wages.",
+     "explain": "Apprenticeships are meant for training, not as a permanent labor source. Critics argue that when companies are pushed to hire high percentages of apprentices, they stop hiring permanent employees, which leads to 'precarious labor'—jobs without benefits, long-term stability, or competitive pay.",
+     "related": [],
+     "story": {
+      "id": "india-labor-law-and-employment-standards",
+      "title": "Labor Law and Employment Standards",
+      "so_far": "State governments often implement apprentice programs to help youth gain work experience. However, unions frequently challenge these policies, fearing employers will use apprentices as cheap, temporary labor to replace more expensive, permanent staff.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "The Karnataka Information Technology Workers Union (KITU) has criticized a state plan to increase apprentice intake to 25%, claiming it will reduce permanent job security and depress wages.",
+        "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-plan-to-raise-apprentice-intake-to-25-will-weaken-regular-recruitment-impact-job-safety-of-existing-workers-kitu/article71795196.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "8ba3b87e7806",
+     "title": "No Nipah cases in Chittoor as district remains on high alert",
+     "link": "https://www.thehindu.com/news/national/andhra-pradesh/no-nipah-cases-in-chittoor-as-district-remains-on-high-alert/article71795411.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:08:26+00:00",
+     "summary": "Chittoor district remains on high alert for Nipah virus, despite no confirmed cases. Health officials are monitoring routes connecting the district to neighboring Tamil Nadu and Karnataka.",
+     "explain": "The 'DMHO' (District Medical and Health Officer) monitors local outbreaks to prevent spread through transit routes. 'High alert' status implies increased testing, public awareness, and isolation preparedness to stop potential local outbreaks before they reach critical levels.",
+     "related": [],
+     "story": {
+      "id": "india-public-health-surveillance",
+      "title": "Public Health Surveillance",
+      "so_far": "Nipah is a zoonotic virus—spread from animals to humans—that causes severe respiratory illness and encephalitis. Health departments in India conduct strict surveillance in regions prone to outbreaks, especially near transit hubs.",
+      "timeline": [
+       {
+        "date": "2026-12-09",
+        "text": "Chittoor district remains on high alert for Nipah virus, despite no confirmed cases. Health officials are monitoring routes connecting the district to neighboring Tamil Nadu and Karnataka.",
+        "link": "https://www.thehindu.com/news/national/andhra-pradesh/no-nipah-cases-in-chittoor-as-district-remains-on-high-alert/article71795411.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "5cfeb0b70d04",
+     "title": "Arunachal Assembly ratifies Delimitation Bill",
+     "link": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-09T13:07:24+00:00",
+     "summary": "The Arunachal Pradesh Assembly has ratified the Delimitation Bill following inter-party consultations. The move aims to update constituencies while minimizing potential social friction between local tribal communities.",
+     "explain": "In ethnically diverse regions like Northeast India, changing electoral boundaries is sensitive. Leaders must ensure the process does not accidentally group together or split apart distinct tribal populations, which could lead to protests or political unrest.",
      "related": [
       {
-       "date": "2026-11-28",
-       "title": "Congress reaches out to DMK, other Opposition parties to stall passage of delimitation Bill",
-       "link": "https://www.thehindu.com/news/national/congress-reaches-out-to-dmk-other-opposition-parties-to-stall-passage-of-delimitation-bill/article71751727.ece",
+       "date": "2026-12-02",
+       "title": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece",
+       "source": "India Latest News: Top National Headline"
+      },
+      {
+       "date": "2026-12-04",
+       "title": "Delimitation Bill Parliament session: Key developments on Day 4",
+       "link": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
        "source": "India Latest News: Top National Headline"
       },
       {
        "date": "2026-12-07",
-       "title": "‘Many sold out’: Rahul Gandhi letter to MPs who voted against delimitation bill",
-       "link": "https://indianexpress.com/article/india/many-sold-out-rahul-gandhi-letter-to-mps-who-voted-against-delimitation-bill-10995949/",
-       "source": "India | The Indian Express"
-      }
-     ],
-     "story": {
-      "id": "india-political-tensions-and-youth-unrest",
-      "title": "Political Tensions and Youth Unrest",
-      "so_far": "The split in the Shiv Sena has led to a highly polarized political environment in Maharashtra. Competing factions often hold public rallies during major festivals like Dussehra to demonstrate popular support and define their political narratives for the public.",
-      "timeline": [
-       {
-        "date": "2026-10-20",
-        "text": "The Shiv Sena (UBT) and Shinde-led faction held separate rallies, each pivoting to key populist issues ahead of upcoming political cycles.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/rising-crimes-and-farmers-plight-dominate-conversations-at-60th-shiv-sena-ubt-dussera-rally/article71605414.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "Uddhav Thackeray has publicly aligned with youth groups protesting voter roll inaccuracies in Maharashtra.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/at-dussehra-rally-uddhav-bats-for-regime-change-promises-acche-din-after-ousting-bjp/article71605421.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "Political parties are trading accusations over the motivation behind calls for the release of protest leaders.",
-        "link": "https://www.thehindu.com/news/national/odisha/bjd-slams-bjp-for-personal-attack-on-naveen-over-his-demand-for-cjp-leaders-release/article71608506.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-22",
-        "text": "Artistic expressions related to Delhi youth protests were censored from a public exhibition space.",
-        "link": "https://www.thehindu.com/news/national/controversy-erupts-after-protest-photographs-by-priyanka-gandhis-son-allegedly-get-removed-from-bikaner-house-exhibition/article71608800.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-22",
-        "text": "Key figures involved in the October 14 Jantar Mantar protest have been released from custody.",
-        "link": "https://www.thehindu.com/news/cities/Delhi/dipke-hails-cjp-leaders-saurav-das-and-ashutosh-ranka-as-much-much-bigger-leaders/article71609856.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-23",
-        "text": "Protesters were detained by Delhi police during a march to the Election Commission headquarters, signaling continued unrest.",
-        "link": "https://www.thehindu.com/news/national/samyukt-kisan-morcha-anti-cec-protest-gyanesh-kumar-live-updates-jantar-mantar-ramila-ground-delhi-october-23/article71615036.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "The MVA coalition won all three Graduates' constituencies, signaling shifts in political support within the state.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/setbacks-for-bjp-in-maharashtra-mlc-maha-vikas-aghadi-congress-nagpur-ncp-shiv-sena/article71643394.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "Prominent political rivals displayed personal camaraderie through public jibes at a social event.",
-        "link": "https://www.ndtv.com/india-news/devendra-fadnavis-thackeray-cousins-trade-hilarious-jibes-at-book-launch-12256125#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "The Union Home Minister has launched a campaign rally in Hyderabad with a strong message regarding the state of democracy.",
-        "link": "https://www.thehindu.com/news/national/telangana/amit-shah-in-hyderabad-for-padayatra/article71656185.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "The state administration has promised an impartial investigation into claims of excessive police force against youth political activists.",
-        "link": "https://www.thehindu.com/news/national/kerala/cm-promises-action-over-alleged-attacks-on-youth-congress-workers-student-activists/article71725388.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Rahul Gandhi expressed support for Youth Congress protestors detained during demonstrations against the Delimitation Bill.",
-        "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Rahul Gandhi met with workers who were detained after protesting against Opposition MPs regarding the Delimitation Bill.",
-        "link": "https://indianexpress.com/article/india/rahul-gandhi-meets-detained-indian-youth-congress-workers-10-janpath-delimitation-bill-protests-10997124/",
-        "source": "India | The Indian Express"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7d4f143f1f1b",
-     "title": "5 Children Among 9 Killed As Boat Carrying Wedding Guests Overturns In Bihar",
-     "link": "https://www.ndtv.com/india-news/9-killed-as-boat-carrying-wedding-guests-overturns-in-river-in-bihars-rohtas-12435293#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-08T14:44:09+00:00",
-     "summary": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-     "explain": "A boat capsized in the Rohtas district of Bihar while transporting wedding guests. This is a tragic local event that highlights the ongoing risks associated with unregulated water transport in parts of the country where ferries serve as essential transit for public gatherings like weddings.",
-     "related": [],
-     "story": {
-      "id": "india-bihar-boat-capsize-tragedy",
-      "title": "Bihar Boat Capsize Tragedy",
-      "so_far": "In India, boat accidents are relatively frequent in rural areas due to overloaded vessels, lack of life jackets, and poor maintenance of water transport infrastructure, particularly during monsoon or high-water periods. These tragedies often prompt calls for stricter enforcement of safety norms for riverine transport.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-        "link": "https://www.ndtv.com/india-news/9-killed-as-boat-carrying-wedding-guests-overturns-in-river-in-bihars-rohtas-12435293#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-        "link": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
-        "source": "India | The Indian Express"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f921c6e2fec7",
-     "title": "5 children among nine killed as boat capsizes in Bihar’s Rohtas",
-     "link": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
-     "source": "India | The Indian Express",
-     "published": "2026-12-08T14:15:19+00:00",
-     "summary": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-     "explain": "A boat capsized in the Rohtas district of Bihar while transporting wedding guests. This is a tragic local event that highlights the ongoing risks associated with unregulated water transport in parts of the country where ferries serve as essential transit for public gatherings like weddings.",
-     "related": [],
-     "story": {
-      "id": "india-bihar-boat-capsize-tragedy",
-      "title": "Bihar Boat Capsize Tragedy",
-      "so_far": "In India, boat accidents are relatively frequent in rural areas due to overloaded vessels, lack of life jackets, and poor maintenance of water transport infrastructure, particularly during monsoon or high-water periods. These tragedies often prompt calls for stricter enforcement of safety norms for riverine transport.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-        "link": "https://www.ndtv.com/india-news/9-killed-as-boat-carrying-wedding-guests-overturns-in-river-in-bihars-rohtas-12435293#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "A boat carrying wedding guests capsized in Bihar's Rohtas district, resulting in the death of nine people, including five children. Rescue efforts are underway, with at least five individuals reportedly saved.",
-        "link": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
-        "source": "India | The Indian Express"
-       }
-      ]
-     }
-    },
-    {
-     "id": "cbe3d11f6f62",
-     "title": "Rahul Gandhi meets Youth Congress workers detained over delimitation protests",
-     "link": "https://indianexpress.com/article/india/rahul-gandhi-meets-detained-indian-youth-congress-workers-10-janpath-delimitation-bill-protests-10997124/",
-     "source": "India | The Indian Express",
-     "published": "2026-12-08T12:53:39+00:00",
-     "summary": "Rahul Gandhi held a meeting with Youth Congress workers who were detained following protests against the Delimitation Bill.",
-     "explain": "This meeting signals continued involvement of top-tier opposition leadership in the activities of youth wings protesting legislative changes. Delimitation is a sensitive process that defines electoral borders, often leading to intense political friction between parties and their constituent wings.",
-     "related": [],
-     "story": {
-      "id": "india-political-tensions-and-youth-unrest",
-      "title": "Political Tensions and Youth Unrest",
-      "so_far": "The split in the Shiv Sena has led to a highly polarized political environment in Maharashtra. Competing factions often hold public rallies during major festivals like Dussehra to demonstrate popular support and define their political narratives for the public.",
-      "timeline": [
-       {
-        "date": "2026-10-20",
-        "text": "The Shiv Sena (UBT) and Shinde-led faction held separate rallies, each pivoting to key populist issues ahead of upcoming political cycles.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/rising-crimes-and-farmers-plight-dominate-conversations-at-60th-shiv-sena-ubt-dussera-rally/article71605414.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "Uddhav Thackeray has publicly aligned with youth groups protesting voter roll inaccuracies in Maharashtra.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/at-dussehra-rally-uddhav-bats-for-regime-change-promises-acche-din-after-ousting-bjp/article71605421.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-21",
-        "text": "Political parties are trading accusations over the motivation behind calls for the release of protest leaders.",
-        "link": "https://www.thehindu.com/news/national/odisha/bjd-slams-bjp-for-personal-attack-on-naveen-over-his-demand-for-cjp-leaders-release/article71608506.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-22",
-        "text": "Artistic expressions related to Delhi youth protests were censored from a public exhibition space.",
-        "link": "https://www.thehindu.com/news/national/controversy-erupts-after-protest-photographs-by-priyanka-gandhis-son-allegedly-get-removed-from-bikaner-house-exhibition/article71608800.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-22",
-        "text": "Key figures involved in the October 14 Jantar Mantar protest have been released from custody.",
-        "link": "https://www.thehindu.com/news/cities/Delhi/dipke-hails-cjp-leaders-saurav-das-and-ashutosh-ranka-as-much-much-bigger-leaders/article71609856.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-23",
-        "text": "Protesters were detained by Delhi police during a march to the Election Commission headquarters, signaling continued unrest.",
-        "link": "https://www.thehindu.com/news/national/samyukt-kisan-morcha-anti-cec-protest-gyanesh-kumar-live-updates-jantar-mantar-ramila-ground-delhi-october-23/article71615036.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "The MVA coalition won all three Graduates' constituencies, signaling shifts in political support within the state.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/setbacks-for-bjp-in-maharashtra-mlc-maha-vikas-aghadi-congress-nagpur-ncp-shiv-sena/article71643394.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-10-30",
-        "text": "Prominent political rivals displayed personal camaraderie through public jibes at a social event.",
-        "link": "https://www.ndtv.com/india-news/devendra-fadnavis-thackeray-cousins-trade-hilarious-jibes-at-book-launch-12256125#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "The Union Home Minister has launched a campaign rally in Hyderabad with a strong message regarding the state of democracy.",
-        "link": "https://www.thehindu.com/news/national/telangana/amit-shah-in-hyderabad-for-padayatra/article71656185.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "The state administration has promised an impartial investigation into claims of excessive police force against youth political activists.",
-        "link": "https://www.thehindu.com/news/national/kerala/cm-promises-action-over-alleged-attacks-on-youth-congress-workers-student-activists/article71725388.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Rahul Gandhi expressed support for Youth Congress protestors detained during demonstrations against the Delimitation Bill.",
-        "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Rahul Gandhi met with workers who were detained after protesting against Opposition MPs regarding the Delimitation Bill.",
-        "link": "https://indianexpress.com/article/india/rahul-gandhi-meets-detained-indian-youth-congress-workers-10-janpath-delimitation-bill-protests-10997124/",
-        "source": "India | The Indian Express"
-       }
-      ]
-     }
-    },
-    {
-     "id": "3bb048649fc2",
-     "title": "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
-     "link": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T21:20:52+00:00",
-     "summary": "Trinamool Congress MP Kalyan Banerjee met with Rahul Gandhi to affirm his commitment to his party while praising Gandhi's opposition to the BJP.",
-     "explain": "This meeting highlights the fluid nature of opposition alliances in India. Politicians often meet across party lines to coordinate strategy, but maintaining individual party loyalty—in this case to Mamata Banerjee's Trinamool Congress—remains a critical point for MPs navigating these coalitions.",
-     "related": [],
-     "story": {
-      "id": "india-political-realignments-and-legal-battles",
-      "title": "Political Realignments and Legal Battles",
-      "so_far": "Legislative Council elections involve complex power dynamics where alliances are often tested. Internal dissent and accusations of failing to support party-aligned candidates reflect broader instability within party hierarchies.",
-      "timeline": [
-       {
-        "date": "2026-12-01",
-        "text": "Opposition leaders from different parties are coordinating their parliamentary strategies regarding the Delimitation Bill.",
-        "link": "https://www.thehindu.com/news/national/supriya-sule-kanimozhi-defend-their-parties-positions-during-delimitation-debate-in-parliament/article71765883.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-01",
-        "text": "Kamal Haasan has endorsed the Delimitation Bill, citing the need to look beyond population-based representation.",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "Internal disciplinary actions are escalating as political parties in Punjab punish members for perceived betrayal and cross-voting during key parliamentary votes.",
-        "link": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Internal friction within the MVA opposition alliance has surfaced following the exclusion of the NCP (SP) from a recent joint media event.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-not-invited-for-press-meet-but-count-me-in-opposition-rohit-pawar-to-mva-allies/article71783264.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "A senior BJP leader met with a top opposition figure, highlighting the complex personal and political relationships that persist despite ideological divides.",
-        "link": "https://www.ndtv.com/india-news/maharashtra-chief-minister-devendra-fadnavis-visits-sharad-pawar-at-hospital-enquires-about-his-health-12424278#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "The political tension surrounding the NCP (SP) is exacerbated by its decision to break ranks with the opposition to vote in favor of a government bill.",
-        "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "The MVA alliance has moved to reconcile with the NCP (SP) by extending an official invitation to the party after internal pushback.",
-        "link": "https://www.ndtv.com/india-news/after-rohit-pawars-jibe-sharad-pawars-ncp-invited-to-opposition-meet-12424290#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Internal dissent surfaced in the Samajwadi Party after two MPs voted with the ruling party on a key bill.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-suspects-2-sp-mps-holed-up-in-bjp-leaders-office-during-delimitation-vote/article71786444.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Tejashwi Yadav publicly addressed party instability following recent incidents of cross-voting.",
-        "link": "https://www.ndtv.com/india-news/tejashwi-yadavs-mahabharat-lesson-as-his-party-rjd-faces-questions-over-delimitation-cross-voting-12428825#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Rahul Gandhi accused MPs of 'selling out' for supporting the controversial delimitation legislation.",
-        "link": "https://indianexpress.com/article/india/many-sold-out-rahul-gandhi-letter-to-mps-who-voted-against-delimitation-bill-10995949/",
-        "source": "India | The Indian Express"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Internal family and party dynamics are strained following the RJD's inconsistent stance on the national delimitation legislation.",
-        "link": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Kalyan Banerjee clarified his allegiance to the Trinamool Congress while meeting with Rahul Gandhi to discuss opposition strategy.",
-        "link": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "64de53416e49",
-     "title": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
-     "link": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T21:03:08+00:00",
-     "summary": "A BJP leader has called for the deportation of actor Imran Khan, arguing that an apology for unspecified actions is insufficient. This follows a Bombay High Court decision to extend interim protection to the actor regarding a 'Leave India Notice'.",
-     "explain": "The 'Leave India Notice' is an administrative order requiring a foreign national to depart the country. The Bombay High Court's interim protection means the actor is temporarily shielded from immediate deportation while the legal validity of the order is reviewed. The BJP leader's demand for deportation is a political statement reflecting ongoing friction between government authorities and the actor's legal team.",
-     "related": [
+       "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
+       "link": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
+       "source": "India Latest News: Top National Headline"
+      },
       {
-       "date": "2026-10-27",
-       "title": "Bombay High Court stays “Leave India Notice” against actor Imran Khan till November 2",
-       "link": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-stays-leave-india-notice-against-actor-imran-khan-till-november-2/article71630922.ece",
+       "date": "2026-12-07",
+       "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+       "link": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece",
        "source": "India Latest News: Top National Headline"
       }
      ],
      "story": {
-      "id": "india-actor-imran-khan-legal-dispute",
-      "title": "Actor Imran Khan Legal Dispute",
-      "so_far": "Imran Khan, a well-known Indian actor, has been embroiled in a legal struggle regarding his residency status in India. The Foreigners Regional Registration Office (FRRO) issued a 'Leave India Notice' (LIN), prompting the actor to seek judicial intervention to prevent deportation.",
+      "id": "india-132nd-constitutional-amendment-progress",
+      "title": "132nd Constitutional Amendment Progress",
+      "so_far": "The 132nd Constitutional Amendment is a landmark legislative push to increase parliamentary and assembly representation by 50% and mandate 33% reservation for women in these bodies. States across India have been gradually ratifying the amendment to ensure it passes the required legislative thresholds.",
       "timeline": [
        {
-        "date": "2026-12-08",
-        "text": "A BJP leader has called for the deportation of actor Imran Khan, arguing that an apology for unspecified actions is insufficient. This follows a Bombay High Court decision to extend interim protection to the actor regarding a 'Leave India Notice'.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+        "date": "2026-12-09",
+        "text": "The Meghalaya Assembly has passed a resolution to ratify the 132nd Constitutional Amendment. This amendment aims to increase the number of seats in the Lok Sabha and state assemblies by 50% and reserve one-third of these seats for women.",
+        "link": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "A key political leader clarified that the delimitation process associated with the 132nd Amendment is a routine constitutional necessity rather than a political maneuver.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/congress-fears-over-delimitation-unfounded-mva-may-not-last-if-allies-views-disrespected-jayant-patil/article71795546.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-09",
+        "text": "Arunachal Pradesh became another state to formally ratify the Delimitation-linked legislation after party leaders agreed on the process to avoid inter-tribal tensions.",
+        "link": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "092849ffb632",
-     "title": "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing attacks from illegal sand smugglers",
-     "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
+     "id": "e0f67d1eb31a",
+     "title": "APSRTC warns employees against submitting fake medical certificates",
+     "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-warns-employees-against-submitting-fake-medical-certificates/article71795139.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T20:45:54+00:00",
-     "summary": "The Maharashtra government is developing a joint Standard Operating Procedure (SOP) to safeguard police and revenue personnel from attacks by illegal sand smugglers.",
-     "explain": "Illegal sand mining involves the unlicensed extraction of sand from riverbeds, which causes significant ecological damage. Enforcement officers frequently face physical threats from smugglers. An SOP is a set of standardized instructions to help government agencies coordinate more effectively to protect their staff and enforce the law.",
+     "published": "2026-12-09T13:07:21+00:00",
+     "summary": "The Andhra Pradesh State Road Transport Corporation (APSRTC) has warned employees that submitting fraudulent medical certificates for benefits or leave will lead to severe disciplinary action, including dismissal.",
+     "explain": "This is an administrative crackdown on leave fraud. APSRTC is a state-run bus operator; by threatening dismissal for using fake documents, management aims to ensure that staff shortages remain within controllable limits and that medical leave is used only for legitimate health needs.",
      "related": [],
      "story": {
-      "id": "india-maharashtra-illegal-mining-enforcement",
-      "title": "Maharashtra Illegal Mining Enforcement",
-      "so_far": "Illegal sand mining is a widespread environmental and economic crime in India, frequently resulting in violent confrontations between government officials attempting to enforce land and environmental laws and organized criminal syndicates exploiting riverbeds.",
+      "id": "india-employee-conduct-and-oversight",
+      "title": "Employee Conduct and Oversight",
+      "so_far": "Public sector transport corporations in India often deal with large-scale absenteeism and staff management issues. Policies requiring medical documentation for leave are intended to ensure operational efficiency.",
       "timeline": [
        {
-        "date": "2026-12-08",
-        "text": "The Maharashtra government is developing a joint Standard Operating Procedure (SOP) to safeguard police and revenue personnel from attacks by illegal sand smugglers.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
+        "date": "2026-12-09",
+        "text": "The Andhra Pradesh State Road Transport Corporation (APSRTC) has warned employees that submitting fraudulent medical certificates for benefits or leave will lead to severe disciplinary action, including dismissal.",
+        "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-warns-employees-against-submitting-fake-medical-certificates/article71795139.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "9fcb1093afcd",
-     "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-     "link": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+     "id": "662d8077dd7a",
+     "title": "Vilaththikulam DMK MLA Markandayan booked for issuing threat to Durai Vaiko",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/vilaththikulam-dmk-mla-markandayan-booked-for-issuing-threat-to-durai-vaiko/article71795521.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T20:33:58+00:00",
-     "summary": "The Karnataka Legislative Council passed the Karnataka Innovation Authority (Amendment) Bill, 2026, and the Karnataka Artificial Intelligence University Bill, 2026.",
-     "explain": "The passage of these bills allows Karnataka to establish a formal authority for innovation and a university dedicated to Artificial Intelligence. This is a policy move designed to solidify the state's position as a national leader in the tech sector by providing specialized legal and educational infrastructure.",
+     "published": "2026-12-09T13:06:56+00:00",
+     "summary": "A DMK MLA in Tamil Nadu has been booked for allegedly threatening an MP following public criticisms made against the party. The police are investigating the verbal abuse and intimidation claims.",
+     "explain": "The 'DMK' is the ruling party in Tamil Nadu. When an elected official (MLA) is accused of threatening a fellow politician, it becomes a police matter, showing how legal institutions are used to regulate political discourse and curb inflammatory rhetoric in the state.",
      "related": [],
      "story": {
-      "id": "india-karnataka-legislative-developments",
-      "title": "Karnataka Legislative Developments",
-      "so_far": "State legislative councils in India act as the upper house in bicameral state legislatures, playing a key role in reviewing and passing bills before they become law. These recent bills represent the state's efforts to modernize its technology and research regulatory frameworks.",
+      "id": "india-political-conduct-and-legal-disputes",
+      "title": "Political Conduct and Legal Disputes",
+      "so_far": "Political rivalry in Tamil Nadu often involves heated rhetoric between regional parties. Legal complaints and police investigations are frequently used as tools to address claims of intimidation between rival political factions.",
       "timeline": [
        {
-        "date": "2026-12-08",
-        "text": "The Karnataka Legislative Council passed the Karnataka Innovation Authority (Amendment) Bill, 2026, and the Karnataka Artificial Intelligence University Bill, 2026.",
-        "link": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+        "date": "2026-12-09",
+        "text": "A DMK MLA in Tamil Nadu has been booked for allegedly threatening an MP following public criticisms made against the party. The police are investigating the verbal abuse and intimidation claims.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/vilaththikulam-dmk-mla-markandayan-booked-for-issuing-threat-to-durai-vaiko/article71795521.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "580e2b3bd1e2",
-     "title": "Two CPOs suspended over bribery charges in Keralam’s Kochi",
-     "link": "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
+     "id": "414748786c88",
+     "title": "Health Ministry mandates registration of facilities that administered stem cell therapy for autism before January 30",
+     "link": "https://www.thehindu.com/sci-tech/health/health-ministry-mandates-registration-of-facilities-that-administered-stem-cell-therapy-for-autism-before-january-30/article71795312.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T20:14:07+00:00",
-     "summary": "Two Civil Police Officers (CPOs) in Kochi, Kerala, have been suspended following allegations of bribery.",
-     "explain": "Civil Police Officers are rank-and-file police members. Their suspension is a disciplinary measure taken while formal investigations into bribery allegations occur. Bribery in the police force undermines public trust and is a violation of legal and ethical standards for public servants.",
+     "published": "2026-12-09T13:06:33+00:00",
+     "summary": "The Health Ministry has mandated that any facility which offered stem cell therapy for autism prior to January 30 must register with the government. This is part of a broader push to regulate specialized medical treatments.",
+     "explain": "Stem cell therapy is often marketed as a 'miracle cure' for conditions like autism, though scientific evidence for these treatments is often lacking or insufficient. The government's registration mandate aims to bring these private facilities under oversight to ensure patient safety and verify if these treatments are scientifically valid.",
      "related": [],
      "story": {
-      "id": "india-kerala-police-corruption-investigation",
-      "title": "Kerala Police Corruption Investigation",
-      "so_far": "Corruption within law enforcement is a persistent issue in India, often addressed through internal disciplinary actions such as suspension or department-level investigations. Kochi has been a focus of recent administrative scrutiny regarding local government transparency.",
+      "id": "india-medical-regulation-and-ethics",
+      "title": "Medical Regulation and Ethics",
+      "so_far": "Stem cell research in India is strictly regulated to prevent the exploitation of patients with chronic or developmental conditions. The Health Ministry often audits private clinics to ensure they are not making unproven or dangerous medical claims.",
       "timeline": [
        {
-        "date": "2026-12-08",
-        "text": "Two Civil Police Officers (CPOs) in Kochi, Kerala, have been suspended following allegations of bribery.",
-        "link": "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "42bff92e3792",
-     "title": "When a black panther was shot dead by police in Chennai",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-08T20:06:32+00:00",
-     "summary": "An archival report describes a 1983 incident where police shot and killed a black panther that was terrorizing residents in the Chingleput district of Tamil Nadu.",
-     "explain": "This article is a historical recap of a wildlife management incident from 1983. It serves as a reminder of how wildlife conservation and human-wildlife conflict policies have evolved over the decades, moving from immediate lethal force to more nuanced trapping and relocation strategies.",
-     "related": [],
-     "story": {
-      "id": "india-historical-wildlife-encounters",
-      "title": "Historical Wildlife Encounters",
-      "so_far": "Historically, as India's urban areas expanded into forest corridors, encounters between humans and wild predators—such as leopards or panthers—were more frequent and often resulted in the killing of the animal by authorities when they entered human settlements.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "An archival report describes a 1983 incident where police shot and killed a black panther that was terrorizing residents in the Chingleput district of Tamil Nadu.",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+        "date": "2026-12-09",
+        "text": "The Health Ministry has mandated that any facility which offered stem cell therapy for autism prior to January 30 must register with the government. This is part of a broader push to regulate specialized medical treatments.",
+        "link": "https://www.thehindu.com/sci-tech/health/health-ministry-mandates-registration-of-facilities-that-administered-stem-cell-therapy-for-autism-before-january-30/article71795312.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
@@ -1392,6 +1247,29 @@
   "world": {
    "label": "World",
    "articles": [
+    {
+     "id": "b478e62cd8d6",
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T02:54:35+00:00",
+     "summary": "U.S. Representative Alexandria Ocasio-Cortez has announced her intention to run for the U.S. Senate in 2028.",
+     "explain": "A U.S. Senator represents their entire state in Washington, D.C., and serves six-year terms. Ocasio-Cortez's bid marks a significant potential shift in New York's political leadership as a prominent figure from the progressive wing of the Democratic Party seeks to replace a veteran institutional leader.",
+     "related": [],
+     "story": {
+      "id": "world-ocasio-cortez-announces-senate-bid",
+      "title": "Ocasio-Cortez Announces Senate Bid",
+      "so_far": "Alexandria Ocasio-Cortez is a high-profile progressive Democratic member of the House of Representatives representing New York. Chuck Schumer has served as a long-time U.S. Senator from New York and currently leads the Democratic caucus in the Senate.",
+      "timeline": [
+       {
+        "date": "2026-12-08",
+        "text": "Ocasio-Cortez is campaigning to succeed Senate Minority Leader Chuck Schumer following his announced retirement.",
+        "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
     {
      "id": "a763bef90109",
      "title": "Far right takes power in German state for first time since World War Two",
@@ -1422,165 +1300,6 @@
      }
     },
     {
-     "id": "092058792d73",
-     "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-08T21:27:41+00:00",
-     "summary": "Residents in Beijing are expressing concern over discrimination in the U.S. following the killing of a Chinese immigrant in a New York subway.",
-     "explain": "This story involves the fatal assault of an immigrant in New York City by a group of youths. The involvement of a very young suspect and the ethnic background of the victim have sparked broader debates about public safety, youth crime, and racial tensions in the United States.",
-     "related": [],
-     "story": {
-      "id": "world-new-york-subway-killing-of-chef",
-      "title": "New York Subway Killing of Chef",
-      "so_far": "Liang Jie Cai, a Chinese chef, was fatally beaten on a New York City subway platform. Three teenagers, including one who was 12 at the time of the incident, have been charged in connection with the attack. The violence has sparked protests in New York and drew formal condemnation from Beijing.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "The incident has drawn international attention, with residents in Beijing voicing fears regarding anti-Chinese discrimination in the United States.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Authorities have confirmed that three teenagers, one as young as 12, are facing charges for the incident.",
-        "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The victim has been identified as Liang Jie Cai, and the charges against the three involved teenagers have been confirmed.",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "b478e62cd8d6",
-     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-08T19:31:06+00:00",
-     "summary": "U.S. Representative Alexandria Ocasio-Cortez has announced her intention to run for the U.S. Senate in 2028.",
-     "explain": "A U.S. Senator represents their entire state in Washington, D.C., and serves six-year terms. Ocasio-Cortez's bid marks a significant potential shift in New York's political leadership as a prominent figure from the progressive wing of the Democratic Party seeks to replace a veteran institutional leader.",
-     "related": [],
-     "story": {
-      "id": "world-ocasio-cortez-announces-senate-bid",
-      "title": "Ocasio-Cortez Announces Senate Bid",
-      "so_far": "Alexandria Ocasio-Cortez is a high-profile progressive Democratic member of the House of Representatives representing New York. Chuck Schumer has served as a long-time U.S. Senator from New York and currently leads the Democratic caucus in the Senate.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Ocasio-Cortez is campaigning to succeed Senate Minority Leader Chuck Schumer following his announced retirement.",
-        "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2d6eb49d50b7",
-     "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-     "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-08T18:58:15+00:00",
-     "summary": "A corporate executive associated with the Singaporean firm Megaspeed has been charged with illegally diverting advanced Nvidia chips to China.",
-     "explain": "Export controls are government restrictions on selling specific technologies abroad for national security reasons. Nvidia's advanced chips are critical for artificial intelligence (AI), making them highly sought after and subject to intense scrutiny to ensure they are not used by adversarial foreign powers.",
-     "related": [
-      {
-       "date": "2026-11-16",
-       "title": "Suspected China spy linked to Nvidia's ex-boss left in 2025, Megaspeed says",
-       "link": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      }
-     ],
-     "story": {
-      "id": "world-nvidia-chip-export-scandal",
-      "title": "Nvidia Chip Export Scandal",
-      "so_far": "The U.S. government has implemented strict export controls on advanced semiconductors, particularly AI chips manufactured by Nvidia, to prevent them from reaching Chinese entities that could use them for military or advanced computing purposes. Investigators are tracking various illicit networks attempting to circumvent these regulations.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "A specific executive linked to Megaspeed now faces formal charges regarding the bypass of export controls for high-end AI processors.",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Federal prosecutors have formally charged several individuals for their roles in a conspiracy to bypass U.S. trade restrictions.",
-        "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "baa6e76e7357",
-     "title": "US government accuses executive of diverting Nvidia AI chips to China",
-     "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-08T18:20:45+00:00",
-     "summary": "The U.S. Department of Justice has charged multiple business individuals with orchestrating a scheme to export Nvidia chips to China in violation of federal law.",
-     "explain": "The Department of Justice is prosecuting individuals for breaking federal laws designed to protect U.S. technology. By bypassing export controls, these individuals allegedly sought to profit by supplying restricted goods to foreign entities in violation of U.S. foreign policy and security mandates.",
-     "related": [],
-     "story": {
-      "id": "world-nvidia-chip-export-scandal",
-      "title": "Nvidia Chip Export Scandal",
-      "so_far": "The U.S. government has implemented strict export controls on advanced semiconductors, particularly AI chips manufactured by Nvidia, to prevent them from reaching Chinese entities that could use them for military or advanced computing purposes. Investigators are tracking various illicit networks attempting to circumvent these regulations.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "A specific executive linked to Megaspeed now faces formal charges regarding the bypass of export controls for high-end AI processors.",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Federal prosecutors have formally charged several individuals for their roles in a conspiracy to bypass U.S. trade restrictions.",
-        "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "0cae8eb4a27a",
-     "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-08T17:41:26+00:00",
-     "summary": "A convicted murderer has escaped from a Belgian prison by posing as her visiting daughter.",
-     "explain": "Prison escapes involving identity deception are rare but highlight failures in security verification protocols. A manhunt is an intensive search by police forces to apprehend a person who has fled custody.",
-     "related": [
-      {
-       "date": "2026-12-07",
-       "title": "Murderer swaps places with daughter to escape Belgian prison",
-       "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      }
-     ],
-     "story": {
-      "id": "world-belgian-prison-escape",
-      "title": "Belgian Prison Escape",
-      "so_far": "Jessica Lancini was serving a 30-year sentence for the 2019 murder of her ex-husband. The escape occurred at a facility near Brussels, raising questions about prison security procedures regarding visitor management.",
-      "timeline": [
-       {
-        "date": "2026-12-07",
-        "text": "Details emerge that the prisoner, serving time for a 2019 murder, utilized a clothes-swap deception to walk out of the facility.",
-        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "A manhunt is currently underway to capture the fugitive who successfully swapped identities with a family member.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
      "id": "ee454cac8c3a",
      "title": "Far-right party will lead German State for first time since Nazi era",
      "link": "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
@@ -1604,122 +1323,81 @@
      }
     },
     {
-     "id": "a74d0d5b18f6",
-     "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
-     "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+     "id": "71f560df618a",
+     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T13:08:04+00:00",
+     "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "8681d67792f7",
+     "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
+     "link": "https://www.thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-08T01:36:51+00:00",
-     "summary": "Three youths have been charged for the fatal beating of a Chinese chef on a subway, sparking protests and public outrage.",
-     "explain": "This article provides more details on the suspects involved in the subway killing. By charging these individuals, the justice system is moving toward formal prosecution for what has become a high-profile case involving racial violence and youth criminality.",
+     "published": "2026-12-09T12:56:41+00:00",
+     "summary": "There has been a series of mysterious cyberattacks around the world in recent months, including incidents that hit supermarket fridges in several European countries",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-new-york-subway-killing-of-chef",
-      "title": "New York Subway Killing of Chef",
-      "so_far": "Liang Jie Cai, a Chinese chef, was fatally beaten on a New York City subway platform. Three teenagers, including one who was 12 at the time of the incident, have been charged in connection with the attack. The violence has sparked protests in New York and drew formal condemnation from Beijing.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "The incident has drawn international attention, with residents in Beijing voicing fears regarding anti-Chinese discrimination in the United States.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Authorities have confirmed that three teenagers, one as young as 12, are facing charges for the incident.",
-        "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The victim has been identified as Liang Jie Cai, and the charges against the three involved teenagers have been confirmed.",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "b19232a63bd8",
-     "title": "Belgian murderer swaps clothes with daughter to escape prison",
-     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-07T17:08:23+00:00",
-     "summary": "Convicted murderer Jessica Lancini escaped from a Belgian prison by trading places with her daughter during a visit.",
-     "explain": "This report clarifies the identity of the prisoner and the method of the escape. The case focuses on how a security lapse during a prison visit enabled an inmate to bypass guards.",
+     "id": "a267fadc373c",
+     "title": "Man City were denied late penalty against Arsenal: Premier League panel",
+     "link": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-09T12:56:02+00:00",
+     "summary": "Premier League panel rules by 5-0 vote that the referee made a clear and obvious error after Gyokeres handled the ball.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-belgian-prison-escape",
-      "title": "Belgian Prison Escape",
-      "so_far": "Jessica Lancini was serving a 30-year sentence for the 2019 murder of her ex-husband. The escape occurred at a facility near Brussels, raising questions about prison security procedures regarding visitor management.",
-      "timeline": [
-       {
-        "date": "2026-12-07",
-        "text": "Details emerge that the prisoner, serving time for a 2019 murder, utilized a clothes-swap deception to walk out of the facility.",
-        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "A manhunt is currently underway to capture the fugitive who successfully swapped identities with a family member.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "75ca2cd44b11",
-     "title": "What we know about New York subway killing of chef Liang Jie Cai",
-     "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "id": "e51c9833ff5f",
+     "title": "Iran in public shutdown over flu outbreak and gas shortages",
+     "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-08T21:42:10+00:00",
-     "summary": "Authorities have provided additional details regarding the teenagers charged with the fatal subway attack on chef Liang Jie Cai.",
-     "explain": "The identification of the victim and the suspects helps formalize the ongoing legal case. This update ensures the public is aware of the victims and the legal status of the perpetrators in this ongoing investigation.",
-     "related": [
-      {
-       "date": "2026-10-30",
-       "title": "What we know about Binance's $6.3bn hack",
-       "link": "https://www.bbc.co.uk/news/videos/cv2d62e34rw5o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      },
-      {
-       "date": "2026-10-30",
-       "title": "What to know about California’s midterm elections",
-       "link": "https://www.aljazeera.com/news/2026/10/30/what-to-know-about-the-midterm-elections-in-california?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-11-13",
-       "title": "What we know about the global Microsoft outage",
-       "link": "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      }
-     ],
-     "story": {
-      "id": "world-new-york-subway-killing-of-chef",
-      "title": "New York Subway Killing of Chef",
-      "so_far": "Liang Jie Cai, a Chinese chef, was fatally beaten on a New York City subway platform. Three teenagers, including one who was 12 at the time of the incident, have been charged in connection with the attack. The violence has sparked protests in New York and drew formal condemnation from Beijing.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "The incident has drawn international attention, with residents in Beijing voicing fears regarding anti-Chinese discrimination in the United States.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Authorities have confirmed that three teenagers, one as young as 12, are facing charges for the incident.",
-        "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The victim has been identified as Liang Jie Cai, and the charges against the three involved teenagers have been confirmed.",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
+     "published": "2026-12-09T12:49:43+00:00",
+     "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "152c869b783b",
+     "title": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
+     "link": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-09T12:43:49+00:00",
+     "summary": "Amal&#039;s leader Nabih Berri has a &#039;foot in two camps&#039; between the Lebanese government and Hezbollah alliance.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "0ae50105f847",
+     "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+     "link": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-09T12:29:22+00:00",
+     "summary": "A timeline of events leading up to present day protests across Lebanon.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "1935069060e2",
+     "title": "Cummins booed as Australia score 294-6 in first Test against New Zealand",
+     "link": "https://www.aljazeera.com/sports/2026/12/9/cummins-booed-as-australia-score-294-6-in-first-test-against-new-zealand?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-09T12:26:21+00:00",
+     "summary": "Pat Cummins was booed as Jack Clayton scored an unbeaten century in the first Test against New Zealand at Perth.",
+     "explain": null,
+     "related": [],
+     "story": null
     }
    ]
   },
@@ -1727,291 +1405,114 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "38b7415386e4",
-     "title": "Navi raises $100 million led by Elevation and Prosus as IPO plans gather pace",
-     "link": "https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html",
-     "source": "mint - companies",
-     "published": "2026-12-08T16:36:19+00:00",
-     "summary": "Fintech firm Navi has raised $100 million in a funding round led by Elevation Capital and Prosus, valuing the company at $1.5 billion. The capital infusion supports its expansion in lending and payments ahead of a planned IPO in the 2027 fiscal year.",
-     "explain": "A fintech company combines financial services with technology to make banking and loans easier for users. An IPO (Initial Public Offering) is the process where a private company sells shares to the public for the first time, allowing it to raise large amounts of money and giving early investors a way to cash out.",
-     "related": [],
-     "story": {
-      "id": "business-navi-fintech-ipo-preparations",
-      "title": "Navi Fintech IPO Preparations",
-      "so_far": "Navi is an Indian fintech company that provides financial services including personal loans, home loans, and mutual funds. The company has been working toward an initial public offering to raise capital for scaling its operations within the competitive Indian digital finance ecosystem.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Navi secured $100 million in funding to boost its valuation and prepare for a public market debut in FY27.",
-        "link": "https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f3dc7abcdca0",
-     "title": "South Indian Bank and Federal Bank raise deposit rates as RBI hikes repo",
-     "link": "https://www.thehindubusinessline.com/money-and-banking/south-indian-bank-and-federal-bank-raise-deposit-rates-as-rbi-hikes-repo/article71792217.ece",
+     "id": "2ff33bbbf196",
+     "title": "Carlsberg is said to value India unit at $2.7 billion for IPO",
+     "link": "https://www.thehindubusinessline.com/markets/carlsberg-is-said-to-value-india-unit-at-27-billion-for-ipo/article71794723.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-08T15:03:19+00:00",
-     "summary": "South Indian Bank and Federal Bank have increased their fixed deposit interest rates following an RBI repo rate hike.",
-     "explain": "When the central bank (RBI) hikes the repo rate, it becomes more expensive for banks to borrow money, so they typically raise interest rates on deposits to attract more cash from customers. This makes saving money more attractive but also generally increases the cost of loans for consumers.",
-     "related": [
-      {
-       "date": "2026-11-11",
-       "title": "Indian Overseas Bank hikes interest rates on 444-day term deposits by up to 15 bps",
-       "link": "https://www.thehindubusinessline.com/money-and-banking/indian-overseas-bank-hikes-interest-rates-on-444-day-term-deposits-by-up-to-15-bps/article71689302.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-south-indian-bank-market-outlook",
-      "title": "South Indian Bank Market Outlook",
-      "so_far": "South Indian Bank is a private sector bank in India that has been attracting attention from market analysts following recent stock performance trends. Investors often monitor these ratings to decide on asset allocation within the banking sector, weighing institutional performance and interest rate environments.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "Market analysts have issued a 'BUY' rating for South Indian Bank, projecting a target price of ₹62.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-october-2026/article71604730.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-20",
-        "text": "HDFC Bank outperformed during a general rally in the banking sector, showing improved participation from buyers.",
-        "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-surges-16-as-banking-stocks-rally-to-fresh-highs/article71723438.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The bank has increased its fixed deposit interest rates in response to the RBI's repo rate hike.",
-        "link": "https://www.thehindubusinessline.com/money-and-banking/south-indian-bank-and-federal-bank-raise-deposit-rates-as-rbi-hikes-repo/article71792217.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
+     "published": "2026-12-09T11:28:44+00:00",
+     "summary": "Carlsberg India Ltd., the country’s second-largest brewer, may launch a 37 billion-rupee offering as soon as next week, sources say",
+     "explain": null,
+     "related": [],
+     "story": null
     },
     {
-     "id": "1e0256086b59",
-     "title": "Federal Bank hikes FD interest rates",
-     "link": "https://economictimes.indiatimes.com/wealth/invest/federal-bank-hikes-fd-interest-rates-senior-citizens-can-earn-7-65-check-latest-rates/articleshow/136560661.cms",
+     "id": "0d48c4bd22fb",
+     "title": "Air India receives first Airbus A350-1000 aircraft, marks India debut",
+     "link": "https://www.thehindubusinessline.com/economy/logistics/air-india-receives-first-airbus-a350-1000-aircraft-marks-india-debut/article71794180.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T10:38:59+00:00",
+     "summary": "Air India has ordered 50 A350 aircraft as part of its fleet modernisation programme",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "15fb978277cf",
+     "title": "AI becomes India's first to add Airbus A350-1000",
+     "link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-becomes-first-indian-airline-to-receive-airbus-a350-1000-in-wide-body-expansion-push/articleshow/136579257.cms",
      "source": "Economic Times",
-     "published": "2026-12-08T12:36:04+00:00",
-     "summary": "Federal Bank has joined other lenders in raising its fixed deposit interest rates following recent regulatory adjustments to the repo rate.",
-     "explain": "Fixed deposits (FDs) are savings instruments where you lock your money for a set period in exchange for a fixed interest rate. When banks raise these rates, it is usually a reaction to the RBI's monetary policy, aimed at managing the money supply in the economy.",
-     "related": [
-      {
-       "date": "2026-11-11",
-       "title": "Indian Overseas Bank hikes interest rates on 444-day term deposits by up to 15 bps",
-       "link": "https://www.thehindubusinessline.com/money-and-banking/indian-overseas-bank-hikes-interest-rates-on-444-day-term-deposits-by-up-to-15-bps/article71689302.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-banks-increase-deposit-interest-rates",
-      "title": "Banks Increase Deposit Interest Rates",
-      "so_far": "In response to inflationary pressures and RBI monetary policy, major Indian banks have been adjusting their interest rate cards. This shift affects how consumers manage their savings and how banks maintain liquidity.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Federal Bank increased its FD rates to match the broader industry trend of rising deposit yields.",
-        "link": "https://economictimes.indiatimes.com/wealth/invest/federal-bank-hikes-fd-interest-rates-senior-citizens-can-earn-7-65-check-latest-rates/articleshow/136560661.cms",
-        "source": "Economic Times"
-       }
-      ]
-     }
+     "published": "2026-12-09T03:52:07+00:00",
+     "summary": "",
+     "explain": null,
+     "related": [],
+     "story": null
     },
     {
-     "id": "79dd8d382fee",
-     "title": "Lululemon says it will exit footwear category, reports declining sales",
-     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+     "id": "01cbc2a906e7",
+     "title": "Vaayum Batteries to set up 5-GWh BESS gigafactory",
+     "link": "https://www.thehindubusinessline.com/news/vaayum-batteries-to-set-up-5-gwh-bess-gigafactory/article71795729.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T13:15:18+00:00",
+     "summary": "The proposed facility will come up on eight acres allotted by the State government in the Telangana Mobility Valley",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "acb2a69cdbf9",
+     "title": "WonderLend Hubs plans $3 million Series A for global expansion",
+     "link": "https://www.thehindubusinessline.com/companies/wonderlend-hubs-plans-3-million-series-a-for-global-expansion/article71795638.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T13:14:53+00:00",
+     "summary": "The company’s flagship platform, IncentiHub, has processed more than 50 million transactions worth over ₹175,000 crore.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "013dc380797a",
+     "title": "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report",
+     "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
+     "source": "mint - companies",
+     "published": "2026-12-09T13:05:47+00:00",
+     "summary": "Tata Sons is preparing to tell the RBI how it plans to meet mandatory listing rules. Here's why the Tata Group holding company faces a listing deadline.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "bff5b9104995",
+     "title": "Jockey takes its India game up a notch, sets sights on women’s wardrobe",
+     "link": "https://www.thehindubusinessline.com/companies/jockey-takes-its-india-game-up-a-notch-sets-sights-on-womens-wardrobe/article71794960.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T13:02:27+00:00",
+     "summary": "The company expects its women’s innerwear business to move closer to the scale of the men’s innerwear segment over the next seven to eight years",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "e700d9aa7643",
+     "title": "Karnataka launches new textile policy, sharpens focus on growth beyond Bengaluru",
+     "link": "https://www.thehindubusinessline.com/news/national/karnataka-launches-new-textile-policy-sharpens-focus-on-growth-beyond-bengaluru/article71795454.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T13:00:36+00:00",
+     "summary": "The policy comes as Karnataka accounts for roughly 20% of India’s national garment production, with exports reaching over ₹20,000 crore in FY24-25, becoming the 6th among Indian states",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "26f1f6561f08",
+     "title": "HPE to deepen Make-in-India portfolio",
+     "link": "https://www.thehindubusinessline.com/companies/hpe-to-deepen-make-in-india-portfolio/article71794176.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-09T13:00:30+00:00",
+     "summary": "The company is doubling its locally manufactured compute portfolio and evaluating Make in India opportunities for networking portfolio",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "f42ef4c8c8c9",
+     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+     "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
      "source": "Business News",
-     "published": "2026-12-08T21:36:51+00:00",
-     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-     "explain": "Exiting a product category means a company stops making and selling those specific items. This is often done when a business decides to refocus its resources on its most profitable core products—in this case, Lululemon's established apparel line—rather than continuing to invest in a segment that isn't performing well.",
+     "published": "2026-12-09T13:00:01+00:00",
+     "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-lululemon-exits-footwear-business",
-      "title": "Lululemon Exits Footwear Business",
-      "so_far": "Lululemon is a prominent athletic apparel company known for its high-end yoga and exercise clothing. It had previously attempted to expand its footprint by entering the competitive performance footwear market to broaden its revenue streams beyond apparel.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Lululemon is exiting the footwear category and cutting associated staff as part of a strategic shift.",
-        "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-        "source": "Business News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The decision to exit footwear marks the first major strategic pivot under the new CEO, Heidi O'Neill.",
-        "link": "https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "76046d092885",
-     "title": "Richemont is reviewing its involvement in De Beers acquisition, source says",
-     "link": "https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html",
-     "source": "mint - companies",
-     "published": "2026-12-08T21:00:38+00:00",
-     "summary": "Luxury group Richemont is reportedly reviewing its plans regarding the acquisition of diamond giant De Beers.",
-     "explain": "An acquisition happens when one company purchases most or all of another company's shares to gain control of it. Richemont's 'review' indicates they are reassessing the financial or strategic risks of such a massive deal before committing further.",
-     "related": [],
-     "story": {
-      "id": "business-richemont-de-beers-acquisition-review",
-      "title": "Richemont-De Beers Acquisition Review",
-      "so_far": "Richemont is a Swiss luxury goods holding company that owns brands like Cartier. De Beers is a leader in the diamond exploration and retail industry. A potential tie-up between these entities represents a significant consolidation in the luxury retail space.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Richemont is reconsidering its involvement in the potential acquisition of De Beers.",
-        "link": "https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "667aa2c3d7da",
-     "title": "Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest?",
-     "link": "https://www.thehindubusinessline.com/portfolio/personal-finance/adani-enterprises-ncd-issue-december-2026-925-percent-interest-yield-review-should-you-invest/article71793107.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-08T20:14:36+00:00",
-     "summary": "Adani Enterprises has opened a Non-Convertible Debenture (NCD) issue offering up to 9.25% interest to investors.",
-     "explain": "NCDs are debt instruments used by companies to raise long-term capital. Unlike stocks, they function like a loan: the investor gives the company money, and in return, the company promises to pay fixed interest over a set period. They are often considered safer than stocks but carry risk based on the company's financial stability.",
-     "related": [],
-     "story": {
-      "id": "business-adani-green-financial-performance",
-      "title": "Adani Green Financial Performance",
-      "so_far": "Adani Green Energy is one of India's largest renewable energy developers. The company has faced ongoing scrutiny regarding project transparency and compliance, as is common for large-scale infrastructure projects in India that must balance green energy targets with land use and environmental protections.",
-      "timeline": [
-       {
-        "date": "2026-10-22",
-        "text": "Operational setbacks in transmission have negatively impacted Adani Green's earnings for the first half of the fiscal year.",
-        "link": "https://www.thehindubusinessline.com/companies/transmission-delays-cost-adani-green-potential-724-cr-in-h1-fy27-ebitda-khavda-curtailment-bites/article71611064.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-14",
-        "text": "The company clarified that the project site is on non-forest private land and is not subject to the environmental regulations mentioned in allegations.",
-        "link": "https://www.thehindubusinessline.com/companies/adani-green-rejects-allegations-of-lowering-tarali-project-cost-to-avoid-statutory-obligations/article71700698.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Adani Enterprises is raising capital through a high-interest NCD offering to fund corporate activities.",
-        "link": "https://www.thehindubusinessline.com/portfolio/personal-finance/adani-enterprises-ncd-issue-december-2026-925-percent-interest-yield-review-should-you-invest/article71793107.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7edb1f563841",
-     "title": "NY zoo debuts crepuscular cat from 6M-yr-old lineage",
-     "link": "https://economictimes.indiatimes.com/news/new-updates/bronx-zoo-introduces-10-year-old-crepuscular-cat-from-an-ancient-six-million-year-old-branch-meet-riley-a-clouded-leopard-with-giant-canines-and-tail-as-long-as-body-loves-to-eat-rabbits/articleshow/136572502.cms",
-     "source": "Economic Times",
-     "published": "2026-12-08T19:19:50+00:00",
-     "summary": "A New York zoo has introduced a cat species belonging to a 6-million-year-old lineage.",
-     "explain": "A crepuscular animal is one that is most active during the twilight hours, which is different from being strictly nocturnal (active at night) or diurnal (active during the day). This behavior is an evolutionary trait often used to avoid predators or hunt more effectively.",
-     "related": [],
-     "story": {
-      "id": "business-new-zoo-species-arrival",
-      "title": "New Zoo Species Arrival",
-      "so_far": "Zoos frequently acquire rare or scientifically significant animals to bolster conservation efforts and provide educational opportunities. 'Crepuscular' refers to animals primarily active at dawn and dusk.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "A unique, ancient-lineage cat species has been added to a New York zoo collection.",
-        "link": "https://economictimes.indiatimes.com/news/new-updates/bronx-zoo-introduces-10-year-old-crepuscular-cat-from-an-ancient-six-million-year-old-branch-meet-riley-a-clouded-leopard-with-giant-canines-and-tail-as-long-as-body-loves-to-eat-rabbits/articleshow/136572502.cms",
-        "source": "Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "9076d2353427",
-     "title": "Govt seeks another ₹5,000 cr for Sahara depositors",
-     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/govt-seeks-sc-nod-to-withdraw-another-rs-5000-crore-to-pay-sahara-depositors/articleshow/136572579.cms",
-     "source": "Economic Times",
-     "published": "2026-12-08T19:00:59+00:00",
-     "summary": "The Indian government is requesting an additional ₹5,000 crore to facilitate payouts to depositors of the Sahara Group.",
-     "explain": "When a large financial entity fails or faces legal action for mismanaging public funds, the government often steps in to facilitate the return of money to retail investors. These 'depositors' are individuals who had invested their savings into Sahara's financial schemes.",
-     "related": [],
-     "story": {
-      "id": "business-sahara-group-depositor-payouts",
-      "title": "Sahara Group Depositor Payouts",
-      "so_far": "The Sahara Group has been embroiled in long-standing legal battles regarding the illegal collection of funds from millions of investors. A multi-agency regulatory and judicial process has been overseeing the return of these funds to affected depositors.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "The government is seeking fresh funds to continue the reimbursement process for Sahara depositors.",
-        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/govt-seeks-sc-nod-to-withdraw-another-rs-5000-crore-to-pay-sahara-depositors/articleshow/136572579.cms",
-        "source": "Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "88396ceba4e4",
-     "title": "Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report",
-     "link": "https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html",
-     "source": "mint - companies",
-     "published": "2026-12-08T18:50:11+00:00",
-     "summary": "Nvidia CEO Jensen Huang has transferred $26 billion worth of company shares into trusts, a move reportedly aimed at managing estate tax liabilities.",
-     "explain": "An estate tax is a tax levied on the value of a person's assets after they pass away. By moving shares into trusts, ultra-wealthy individuals can effectively lower the taxable value of their estate, ensuring more of their wealth is passed on to beneficiaries while complying with tax regulations.",
-     "related": [
-      {
-       "date": "2026-11-23",
-       "title": "Nvidia reinstates Jensen Huang as CEO, shares surge 31%",
-       "link": "https://www.livemint.com/companies/people/nvidia-reinstates-jensen-huang-as-ceo-11795442533071.html",
-       "source": "mint - companies"
-      }
-     ],
-     "story": {
-      "id": "business-nvidia-ceo-wealth-planning",
-      "title": "Nvidia CEO Wealth Planning",
-      "so_far": "Jensen Huang's personal wealth has ballooned significantly due to the surge in Nvidia's stock price, fueled by the global demand for AI-related hardware. Such massive holdings necessitate complex financial and legal structures to manage inheritance and taxation.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Jensen Huang moved $26 billion in Nvidia stock into trusts for estate planning purposes.",
-        "link": "https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
-    },
-    {
-     "id": "d96551e8b744",
-     "title": "Lululemon to Phase Out Footwear in New CEO’s First Major Shift",
-     "link": "https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html",
-     "source": "mint - companies",
-     "published": "2026-12-08T18:36:15+00:00",
-     "summary": "Lululemon's new CEO, Heidi O'Neill, has initiated a major strategy shift by deciding to discontinue the company's footwear line.",
-     "explain": "A strategic shift often occurs when a new leader takes over a company and decides to change the direction of the business to improve performance. In this case, the shift involves cutting a non-core product line (footwear) to refocus on the apparel brand's main strength.",
-     "related": [],
-     "story": {
-      "id": "business-lululemon-exits-footwear-business",
-      "title": "Lululemon Exits Footwear Business",
-      "so_far": "Lululemon is a prominent athletic apparel company known for its high-end yoga and exercise clothing. It had previously attempted to expand its footprint by entering the competitive performance footwear market to broaden its revenue streams beyond apparel.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Lululemon is exiting the footwear category and cutting associated staff as part of a strategic shift.",
-        "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-        "source": "Business News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The decision to exit footwear marks the first major strategic pivot under the new CEO, Heidi O'Neill.",
-        "link": "https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "story": null
     }
    ]
   },
@@ -2019,450 +1520,147 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "44c941558fa9",
-     "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-     "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "id": "1af9cbf0e0c3",
+     "title": "SAT directs Sebi to give Jane Street counterparty trade data in partial relief to firm",
+     "link": "https://www.livemint.com/market/jane-street-sebi-case-jane-street-sat-appeal-11796820211441.html",
+     "source": "mint - markets",
+     "published": "2026-12-09T13:00:39+00:00",
+     "summary": "The tribunal allowed Jane Street’s appeal in part, ordering Sebi to share missing trade and order-log data and anonymised counterparty details, but denied its broader demand for access to documents from the ongoing inves",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "a2b8167864d6",
+     "title": "AI anxiety and housing costs push young US adults toward speculation",
+     "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph.com News",
-     "published": "2026-12-08T21:19:13+00:00",
-     "summary": "Crypto lender Nexo is seeking to acquire smaller exchanges with established user bases to navigate the ongoing downturn in the digital asset market.",
-     "explain": "Nexo acts as a bank for crypto, taking deposits and lending them out. By acquiring other exchanges, they aim to grow their user base without spending heavily on marketing during a time when investor interest is low due to falling prices.",
+     "published": "2026-12-09T12:59:48+00:00",
+     "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-nexo-crypto-exchange-expansion",
-      "title": "Nexo Crypto Exchange Expansion",
-      "so_far": "Nexo is a crypto lending platform that allows users to deposit digital assets to earn interest. During periods of market volatility and industry-wide 'crypto winters,' companies with stronger balance sheets often consolidate the market by acquiring smaller, struggling firms to gain market share.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Nexo is actively pursuing acquisitions of platforms with existing infrastructure as industry funding constraints tighten.",
-        "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "897c9224ea20",
-     "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
-     "link": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html",
+     "id": "25412194e96e",
+     "title": "Gold price prediction: Why would MCX gold rate in India rally despite US Fed rate hike? Explained",
+     "link": "https://www.livemint.com/market/commodities/gold-price-prediction-why-would-mcx-gold-rate-in-india-rally-despite-us-fed-rate-hike-explained-11796815469155.html",
      "source": "mint - markets",
-     "published": "2026-12-08T20:52:25+00:00",
-     "summary": "Private credit investment in Australia has dropped by 65% this year as investors become wary of the sector.",
-     "explain": "Private credit involves non-bank firms lending money directly to companies. It has been popular because it often offers higher interest rates than traditional bank savings. However, when these loans go bad or funds struggle to repay investors, confidence in the entire sector can drop quickly.",
-     "related": [],
-     "story": {
-      "id": "markets-ascertis-credit-fund-expansion",
-      "title": "Ascertis Credit Fund Expansion",
-      "so_far": "Private credit funds provide loans to companies, acting as an alternative to banks. A 'redemption request' is when an investor asks to take their money out of the fund. High redemption requests can force funds to sell their assets quickly, which is why a decline in these requests is seen as a sign of financial health.",
-      "timeline": [
-       {
-        "date": "2026-10-22",
-        "text": "Ascertis Credit Group secured $700 million in commitments toward a $1 billion goal for its latest private credit fund.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/singapore-based-ascertis-credit-secures-700-million-for-fund-iv/articleshow/135103947.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "Large private credit funds are seeing lower pressure from investors looking to pull their capital, indicating more stability in the private lending market.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Private credit inflows in Australia have plummeted by 65% this year, signaling waning investor confidence after several project failures.",
-        "link": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "published": "2026-12-09T12:53:25+00:00",
+     "summary": "Gold price prediction: According to experts, the market reaction depends on whether the Fed's decision and guidance are more hawkish or dovish than investors have anticipated.&amp;nbsp;",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-12-05",
+       "title": "Gold price prediction 2027: Can MCX gold rate in India reclaim ₹1.50 lakh or fall towards ₹1 lakh? Experts' views",
+       "link": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-06",
+       "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+       "link": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": null
     },
     {
-     "id": "41f38a057350",
-     "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
-     "link": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
+     "id": "3671b036fc40",
+     "title": "Eyeing overseas invtestment? These international mutual funds topped the 1-year performance charts",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/eyeing-overseas-invtestment-these-international-mutual-funds-topped-the-1-year-performance-charts/slideshow/136594180.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-09T12:46:10+00:00",
+     "summary": "Six international mutual funds delivered one-year returns of 26% to nearly 38%, driven by exposure to US technology stocks, Taiwanese equities and global metal and energy companies.​",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "4c8025cbbdb2",
+     "title": "Gold, silver prices in focus as Fed announces policy today; two possible outcomes and their impact decoded",
+     "link": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-in-focus-as-fed-announces-policy-today-two-possible-outcomes-and-their-impact-decoded-11796817540478.html",
      "source": "mint - markets",
-     "published": "2026-12-08T19:42:17+00:00",
-     "summary": "Bitcoin price movements have stabilized following Anthropic's policy update to restrict AI-assisted code breaking, while traders prepare for potential volatility.",
-     "explain": "Cryptography is the science of protecting information through complex math, which is the foundation of Bitcoin's security. If AI were used to 'crack' these codes, it could theoretically threaten the currency's integrity. Anthropic's move reassures investors that major AI firms are actively preventing such risks.",
+     "published": "2026-12-09T12:16:23+00:00",
+     "summary": "Gold and silver were little changed as investors awaited the Federal Reserve’s final rate decision of the year. Persistent inflation has strengthened expectations for further hikes, which could pressure bullion by boosti",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-bitcoin-long-term-market-outlook",
-      "title": "Bitcoin Long-term Market Outlook",
-      "so_far": "Bitcoin is a decentralized digital currency often referred to as 'digital gold' due to its fixed supply. Investors debate its role in portfolios, with proponents citing its potential for high growth and detractors pointing to its extreme price volatility and lack of intrinsic industrial value.",
-      "timeline": [
-       {
-        "date": "2026-12-04",
-        "text": "Market participants are reacting to security concerns regarding 'post-quantum' cryptography and its long-term implications for blockchain safety.",
-        "link": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "The decline in Bitcoin's price has been exacerbated by concerns over how future computing power might impact the security of digital assets.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "Bitcoin is showing signs of resilience against stock market movements, despite broader tech sector weakness.",
-        "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "New testing is surfacing that suggests the Bitcoin network could handle security upgrades without significant performance degradation.",
-        "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Bitcoin hit its lowest level since January 2024 following a 22% plunge linked to emerging AI-related concerns.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin ETFs faced significant outflows as investor sentiment soured over potential cybersecurity vulnerabilities.",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Corporate Bitcoin treasury strategies are diverging, with some firms buying more while others sell to manage debt.",
-        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin prices are fluctuating as the market balances institutional ETF demand against macro-economic uncertainty and security fears.",
-        "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Major financial institutions are backing development efforts to update Bitcoin's security for a post-quantum world.",
-        "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Industry figures are calling for urgent, coordinated action to harden Bitcoin security against emerging technological threats.",
-        "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Bitcoin prices saw a slight recovery after AI developer Anthropic moved to prevent its models from being used to compromise cryptography.",
-        "link": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "New US Labor Department rules clarify how 401(k) fiduciaries must evaluate digital assets for inclusion in retirement portfolios.",
-        "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "9a9d3dc90dda",
-     "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-     "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-08T19:36:24+00:00",
-     "summary": "Tether, the issuer of the world's largest stablecoin, is investing in Ethena Labs to incorporate USDT into its DeFi financial products.",
-     "explain": "Tether (USDT) is a 'stablecoin' designed to always be worth $1.00. Ethena Labs uses complex strategies to provide financial services on the blockchain without traditional banks, known as 'DeFi' or Decentralized Finance. By partnering, they hope to attract more users to their crypto-based savings products.",
-     "related": [],
-     "story": {
-      "id": "markets-hsbc-stablecoin-integration",
-      "title": "HSBC Stablecoin Integration",
-      "so_far": "Stablecoins are digital tokens designed to stay at a steady price, usually $1, by being backed by stable assets like cash or bonds. Integrating these into the traditional banking system is a major step toward making crypto a legitimate part of the global financial system.",
-      "timeline": [
-       {
-        "date": "2026-10-23",
-        "text": "HSBC launched its first stablecoin for general retail customers via its banking application.",
-        "link": "https://www.coindesk.com/business/2026/10/23/hsbc-rolls-out-its-first-stablecoin-to-over-3-million-everyday-app-users",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-11-02",
-        "text": "The Hong Kong Monetary Authority (HKMA) will integrate regulated stablecoins into its tokenized government debt trials, alongside HSBC's expanding RedCoin stablecoin.",
-        "link": "https://cointelegraph.com/news/hong-kong-24-7-tokenized-settlements-stablecoin-trials?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-14",
-        "text": "New central bank trials involving the UK, Singapore, and Thailand are investigating stablecoins to modernize cross-border payments.",
-        "link": "https://www.coindesk.com/policy/2026/11/14/uk-singapore-and-thailand-central-banks-test-cross-border-fx-settlement-as-stablecoins-gain-ground",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-11-24",
-        "text": "South Korean authorities officially endorsed bank-controlled stablecoins, ending a long regulatory standoff.",
-        "link": "https://www.coindesk.com/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Tether plans to take a stake in Ethena Labs, integrating its USDT stablecoin into Ethena's decentralized finance (DeFi) lending and USDe strategies.",
-        "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "id": "ddec8aaf650e",
+     "title": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-09T12:13:34+00:00",
+     "summary": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally.",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-12-03",
+       "title": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+       "source": "Markets-Economic Times"
+      }
+     ],
+     "story": null
     },
     {
-     "id": "7633ce036707",
-     "title": "Gold edges down as traders brace for Feds final rate decision of the year",
-     "link": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html",
+     "id": "2115ff171615",
+     "title": "Gold price holds above $3,738 despite $1.6 billion ETF outflows as markets await Fed's rate decision today",
+     "link": "https://www.livemint.com/market/commodities/gold-price-holds-above-3-738-despite-1-6-billion-etf-outflows-as-markets-await-feds-rate-decision-today-11796815824533.html",
      "source": "mint - markets",
-     "published": "2026-12-08T19:14:33+00:00",
-     "summary": "Gold prices dipped slightly as global investors wait for the Federal Reserve's final interest rate decision of the year.",
-     "explain": "The Federal Reserve is the US central bank. When they announce interest rate changes, it affects the value of the dollar and the global economy. Traders watch these meetings closely to decide if they should buy or sell assets like gold.",
+     "published": "2026-12-09T12:04:37+00:00",
+     "summary": "Gold held above $3,738 even as global ETFs saw $1.6 billion in outflows in November. Here's what could move gold and silver prices next.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-global-precious-metals-market",
-      "title": "Global Precious Metals Market",
-      "so_far": "Gold is traditionally viewed as a hedge against inflation and economic uncertainty. Its value often moves inversely to US interest rates: when rates rise, gold becomes less attractive because it doesn't pay interest like bonds do, but when rates fall, gold often gains value.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Gold prices remain sensitive to upcoming US Federal Reserve interest rate announcements.",
-        "link": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "615874975cdb",
-     "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
-     "link": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html",
+     "id": "f59862347917",
+     "title": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
+     "link": "https://www.livemint.com/market/commodities/how-us-fed-rate-hike-decision-may-impact-silver-prices-in-india-4-scenarios-decoded-by-experts-explained-11796812451884.html",
      "source": "mint - markets",
-     "published": "2026-12-08T19:06:14+00:00",
-     "summary": "The US Securities and Exchange Commission (SEC) has expanded its crackdown on illegal stock trading to include more brokers and companies.",
-     "explain": "The SEC is the main US financial regulator. When they conduct a 'crackdown' on market manipulation, they are investigating parties that artificially inflate or deflate stock prices to cheat other investors. This process is essential for keeping financial markets fair and transparent.",
-     "related": [],
-     "story": {
-      "id": "markets-opposition-to-okx-ice-tokenized-stock-pl",
-      "title": "Opposition to OKX-ICE Tokenized Stock Platform",
-      "so_far": "Tokenized stocks are blockchain tokens representing ownership of real shares, often operating in a regulatory gray area. Regulators like the SEC (Securities and Exchange Commission) are tasked with deciding whether these fall under existing securities laws, which would require strict oversight to prevent fraud and market manipulation.",
-      "timeline": [
-       {
-        "date": "2026-10-20",
-        "text": "Roughly 25% of the companies included in the platform's proposal are moving to opt-out of the service.",
-        "link": "https://cointelegraph.com/news/alphabet-microsoft-goldman-object-okx-ice-tokenized-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-10-20",
-        "text": "Goldman Sachs has joined the growing list of major firms seeking to block the platform from using their equities.",
-        "link": "https://www.coindesk.com/business/2026/10/19/microsoft-alphabet-and-goldman-sachs-join-objections-to-okx-ice-tokenized-stock-trading",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-10-26",
-        "text": "Securitize's tokenized stock value halved to $208.6 million as the broader tokenized equities market reached $3.3 billion.",
-        "link": "https://cointelegraph.com/markets/securitizes-tokenized-stock-circle-lead?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-11",
-        "text": "Kraken is scaling its tokenized stock offerings by adding hundreds of new global equities.",
-        "link": "https://www.coindesk.com/business/2026/11/11/kraken-s-xstocks-adds-200-uk-and-eu-shares-as-its-assets-top-usd1-1-billion",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-11-19",
-        "text": "A potential future SEC official advocates for a full regulatory rule-making process for tokenized assets.",
-        "link": "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "The UK regulator has set a clear timeline for providing official guidance on the legal status of tokenized assets.",
-        "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The SEC's investigation into illicit trading practices has broadened, naming additional broker-dealers and individual actors involved in market manipulation.",
-        "link": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "published": "2026-12-09T11:51:26+00:00",
+     "summary": "Fed rate hike decision impact on silver prices: Analysts said that higher US interest rates hurt silver twice: it pays no interest, and as an industrial metal, its demand tends to slow when borrowing costs rise.",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-12-06",
+       "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+       "link": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-08",
+       "title": "Explained: Will US Fed rate hike decision impact gold prices in India? What does history suggest about outcome affect",
+       "link": "https://www.livemint.com/market/commodities/explained-will-us-fed-rate-hike-decision-impact-gold-prices-in-india-what-does-history-suggest-about-outcome-affect-11796727246325.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": null
     },
     {
-     "id": "4b4797933846",
-     "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
-     "link": "https://www.livemint.com/market/wall-street-sees-record-muni-sales-above-600-billion-in-2027-11796755042762.html",
+     "id": "984c520dcc46",
+     "title": "Investors pile into Adani’s latest retail bond sale on first day",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-09T11:23:58+00:00",
+     "summary": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank depo",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "0499b47d5c33",
+     "title": "Eternal becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto; shares hit 52-week high | Buy, sell or hold?",
+     "link": "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
      "source": "mint - markets",
-     "published": "2026-12-08T18:37:22+00:00",
-     "summary": "Wall Street analysts expect record-breaking US municipal bond sales in 2027 as local governments seek funding for infrastructure.",
-     "explain": "When governments need to build new infrastructure, they 'borrow' money from investors by selling bonds. A record year for sales means local governments have a massive demand for cash to fix aging infrastructure across the US.",
+     "published": "2026-12-09T11:19:10+00:00",
+     "summary": "Eternal stock opened at ₹382 apiece on NSE on Wednesday, as compared to the previous close of ₹379.40 on Tuesday, and touched an intraday high of ₹405.65.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-us-municipal-bond-outlook",
-      "title": "US Municipal Bond Outlook",
-      "so_far": "Municipal bonds are debt securities issued by local governments to fund public works like schools, roads, and utilities. Because they are backed by taxes or government revenues, they are generally considered lower-risk investments that pay tax-free interest to holders.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Analysts predict municipal bond issuance will exceed $600 billion in 2027 to cover infrastructure repairs and long-term public projects.",
-        "link": "https://www.livemint.com/market/wall-street-sees-record-muni-sales-above-600-billion-in-2027-11796755042762.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a36aec00610d",
-     "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-     "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-08T18:14:25+00:00",
-     "summary": "The US Labor Department has issued new guidelines for retirement plan managers on how to evaluate cryptocurrency and other alternative investments.",
-     "explain": "A 401(k) is a popular retirement savings plan in the US. 'Fiduciaries' are the people legally responsible for managing the money in those plans. These new rules help these managers understand the risks of crypto so they don't face legal trouble for adding such volatile assets to retirement savings.",
-     "related": [],
-     "story": {
-      "id": "markets-bitcoin-long-term-market-outlook",
-      "title": "Bitcoin Long-term Market Outlook",
-      "so_far": "Bitcoin is a decentralized digital currency often referred to as 'digital gold' due to its fixed supply. Investors debate its role in portfolios, with proponents citing its potential for high growth and detractors pointing to its extreme price volatility and lack of intrinsic industrial value.",
-      "timeline": [
-       {
-        "date": "2026-12-04",
-        "text": "Market participants are reacting to security concerns regarding 'post-quantum' cryptography and its long-term implications for blockchain safety.",
-        "link": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "The decline in Bitcoin's price has been exacerbated by concerns over how future computing power might impact the security of digital assets.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "Bitcoin is showing signs of resilience against stock market movements, despite broader tech sector weakness.",
-        "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "New testing is surfacing that suggests the Bitcoin network could handle security upgrades without significant performance degradation.",
-        "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Bitcoin hit its lowest level since January 2024 following a 22% plunge linked to emerging AI-related concerns.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin ETFs faced significant outflows as investor sentiment soured over potential cybersecurity vulnerabilities.",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Corporate Bitcoin treasury strategies are diverging, with some firms buying more while others sell to manage debt.",
-        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin prices are fluctuating as the market balances institutional ETF demand against macro-economic uncertainty and security fears.",
-        "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Major financial institutions are backing development efforts to update Bitcoin's security for a post-quantum world.",
-        "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Industry figures are calling for urgent, coordinated action to harden Bitcoin security against emerging technological threats.",
-        "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Bitcoin prices saw a slight recovery after AI developer Anthropic moved to prevent its models from being used to compromise cryptography.",
-        "link": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "New US Labor Department rules clarify how 401(k) fiduciaries must evaluate digital assets for inclusion in retirement portfolios.",
-        "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "0888073b0bcc",
-     "title": "Manchester United shares surge 22% as Saudi investors reportedly eye takeover; how much could club fetch?",
-     "link": "https://www.livemint.com/market/stock-market-news/manchester-united-shares-surge-22-as-saudi-investors-reportedly-eye-takeover-how-much-could-club-fetch-11796752469429.html",
-     "source": "mint - markets",
-     "published": "2026-12-08T18:14:21+00:00",
-     "summary": "Manchester United's stock rose 22% on speculation that Saudi investors may launch an $8–$10 billion takeover bid.",
-     "explain": "A 'takeover' is when a party buys enough shares of a company to gain control of it. In this case, investors are betting that a new buyer might improve the club's finances or performance, which drives the stock price up.",
-     "related": [],
-     "story": {
-      "id": "markets-manchester-united-takeover-speculation",
-      "title": "Manchester United Takeover Speculation",
-      "so_far": "Manchester United is one of the world's most famous football clubs. Its ownership has been a subject of intense market speculation for years. Challenges for any potential owner include the club's high levels of debt, the need for stadium renovations, and the potential for relegation to lower competitive leagues.",
-      "timeline": [
-       {
-        "date": "2026-12-08",
-        "text": "Shares spiked 22% following reports of potential interest from Saudi investors, valuing the club at up to $10 billion.",
-        "link": "https://www.livemint.com/market/stock-market-news/manchester-united-shares-surge-22-as-saudi-investors-reportedly-eye-takeover-how-much-could-club-fetch-11796752469429.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "76b5dd662161",
-     "title": "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
-     "link": "https://www.livemint.com/market/stock-market-news/tesla-stock-extends-losing-streak-falls-another-4-3-after-spacex-deal-collapse-why-are-investors-turning-cautious-11796750193024.html",
-     "source": "mint - markets",
-     "published": "2026-12-08T17:25:22+00:00",
-     "summary": "Tesla shares dropped 4.3% after the company confirmed the cancellation of merger talks with SpaceX, totaling a 13% loss this week.",
-     "explain": "When two large companies discuss a 'merger' (combining into one), investors often buy the stock in anticipation of future growth. When those talks fail, investors often sell the stock quickly, causing a sharp decline in price as they reassess the company's standalone future.",
-     "related": [],
-     "story": {
-      "id": "markets-potential-tesla-and-spacex-merger",
-      "title": "Potential Tesla and SpaceX Merger",
-      "so_far": "Elon Musk leads both Tesla and SpaceX. There has been intense market speculation regarding a possible merger between the two firms to create a unified AI and engineering giant. However, such a move faces significant regulatory and structural hurdles that investors have been trying to price into the stock.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "Musk publicly commented that combining his major companies is a 'good idea' following a ninefold increase in AI-related revenue.",
-        "link": "https://cointelegraph.com/markets/musk-says-spacex-tesla-merger-a-good-idea-as-ai-revenue-jumps-ninefold?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-06",
-        "text": "Musk-affiliated companies saw share prices fall on fears that new US political leadership might place moratoriums on data center expansion.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/spacex-tesla-extend-losses-as-midterm-results-cloud-data-center-merger-outlook/articleshow/135590387.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Tesla shares fell sharply after the company officially ended merger discussions with SpaceX, contributing to a massive loss in market value.",
-        "link": "https://www.livemint.com/market/stock-market-news/tesla-stock-extends-losing-streak-falls-another-4-3-after-spacex-deal-collapse-why-are-investors-turning-cautious-11796750193024.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
     }
    ]
   }
