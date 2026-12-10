@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T01:01:32.835499+00:00",
- "prices_generated": "2026-12-10T06:02:50.145245+00:00",
+ "generated": "2026-12-10T15:47:32.776079+00:00",
+ "prices_generated": "2026-12-10T15:47:32.776079+00:00",
  "ai": "gemini",
- "pulse": "Indian markets remained largely flat today as investors weighed mixed reports on corporate profitability against news of Tata Sons' potential upcoming IPO. In the U.S., stocks saw minimal movement as traders parsed Nvidia’s latest filings and lingering uncertainty regarding Federal Reserve interest rate policy. Meanwhile, cryptocurrencies and precious metals rallied significantly, likely driven by investors seeking higher-growth assets and safe-haven hedges amid fluctuating global economic signals.",
+ "pulse": null,
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -55,10 +55,10 @@
   "^NSEI": {
    "symbol": "^NSEI",
    "name": "Nifty 50",
-   "price": 25877.5,
-   "change": -85.8496,
-   "pct": -0.33,
-   "pct_1m": 2.46,
+   "price": 25719.4492,
+   "change": -243.9004,
+   "pct": -0.94,
+   "pct_1m": 1.84,
    "spark": [
     25255.0508,
     25299.3496,
@@ -80,17 +80,17 @@
     25921.1992,
     25935.3496,
     25963.3496,
-    25877.5
+    25719.4492
    ],
    "asof": "2026-12-10"
   },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
-   "price": 84374.7109,
-   "change": -137.7422,
-   "pct": -0.16,
-   "pct_1m": 3.05,
+   "price": 83968.2891,
+   "change": -544.1641,
+   "pct": -0.64,
+   "pct_1m": 2.55,
    "spark": [
     81879.3984,
     81911.0078,
@@ -112,17 +112,17 @@
     84478.1328,
     84406.9375,
     84512.4531,
-    84374.7109
+    83968.2891
    ],
    "asof": "2026-12-10"
   },
   "^NSEBANK": {
    "symbol": "^NSEBANK",
    "name": "Bank Nifty",
-   "price": 64324.5508,
-   "change": 28.6016,
-   "pct": 0.04,
-   "pct_1m": 5.81,
+   "price": 63869.5508,
+   "change": -426.3984,
+   "pct": -0.66,
+   "pct_1m": 5.06,
    "spark": [
     60792.3984,
     61518.5,
@@ -144,17 +144,17 @@
     64265.6016,
     64155.6484,
     64295.9492,
-    64324.5508
+    63869.5508
    ],
    "asof": "2026-12-10"
   },
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7258.0698,
-   "change": 0.9897,
-   "pct": 0.01,
-   "pct_1m": -3.5,
+   "price": 7163.6401,
+   "change": -94.4297,
+   "pct": -1.3,
+   "pct_1m": -4.75,
    "spark": [
     7520.9302,
     7619.3799,
@@ -176,17 +176,18 @@
     7297.0698,
     7222.54,
     7257.0801,
-    7258.0698
+    7258.0698,
+    7163.6401
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 24063.3809,
-   "change": 37.2715,
-   "pct": 0.16,
-   "pct_1m": -4.0,
+   "price": 23792.6816,
+   "change": -270.6992,
+   "pct": -1.12,
+   "pct_1m": -5.08,
    "spark": [
     25065.8691,
     25466.1895,
@@ -208,17 +209,18 @@
     24186.7793,
     23826.0391,
     24026.1094,
-    24063.3809
+    24063.3809,
+    23792.6816
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 50735.1719,
-   "change": -3.6289,
-   "pct": -0.01,
-   "pct_1m": -2.87,
+   "price": 49822.9688,
+   "change": -912.2031,
+   "pct": -1.8,
+   "pct_1m": -4.61,
    "spark": [
     52231.8906,
     52486.4883,
@@ -240,17 +242,18 @@
     50760.7891,
     50420.6094,
     50738.8008,
-    50735.1719
+    50735.1719,
+    49822.9688
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 48817.5312,
-   "change": 1520.0117,
-   "pct": 3.21,
-   "pct_1m": -33.78,
+   "price": 47480.8789,
+   "change": -2939.25,
+   "pct": -5.83,
+   "pct_1m": -35.59,
    "spark": [
     73720.1172,
     73964.4688,
@@ -281,17 +284,18 @@
     46408.9492,
     47403.4336,
     47297.5195,
-    48817.5312
+    50420.1289,
+    47480.8789
    ],
    "asof": "2026-12-10"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1483.85,
-   "change": 55.0186,
-   "pct": 3.85,
-   "pct_1m": -27.62,
+   "price": 1461.91,
+   "change": -47.6971,
+   "pct": -3.16,
+   "pct_1m": -28.69,
    "spark": [
     2050.1809,
     2055.8762,
@@ -322,17 +326,18 @@
     1431.2723,
     1442.1001,
     1428.8314,
-    1483.85
+    1509.6072,
+    1461.91
    ],
    "asof": "2026-12-10"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 60.97,
-   "change": 1.3197,
-   "pct": 2.21,
-   "pct_1m": -26.77,
+   "price": 59.25,
+   "change": -3.1341,
+   "pct": -5.02,
+   "pct_1m": -28.84,
    "spark": [
     83.2603,
     83.3211,
@@ -363,17 +368,18 @@
     61.2493,
     59.2481,
     59.6503,
-    60.97
+    62.3841,
+    59.25
    ],
    "asof": "2026-12-10"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
    "name": "USD/INR",
-   "price": 92.625,
-   "change": 0.0827,
-   "pct": 0.09,
-   "pct_1m": -1.41,
+   "price": 92.657,
+   "change": 0.1147,
+   "pct": 0.12,
+   "pct_1m": -1.37,
    "spark": [
     93.9468,
     93.925,
@@ -397,17 +403,17 @@
     92.973,
     92.7273,
     92.5423,
-    92.625
+    92.657
    ],
    "asof": "2026-12-10"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 100.7945,
-   "change": 0.3305,
-   "pct": 0.33,
-   "pct_1m": -4.31,
+   "price": 100.0281,
+   "change": -0.4359,
+   "pct": -0.43,
+   "pct_1m": -5.03,
    "spark": [
     105.331,
     104.825,
@@ -431,17 +437,17 @@
     100.604,
     100.729,
     100.464,
-    100.7945
+    100.0281
    ],
    "asof": "2026-12-10"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0885,
-   "change": 0.0019,
-   "pct": 0.17,
-   "pct_1m": -3.01,
+   "price": 1.0796,
+   "change": -0.007,
+   "pct": -0.65,
+   "pct_1m": -3.8,
    "spark": [
     1.1222,
     1.1169,
@@ -465,17 +471,17 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0885
+    1.0796
    ],
    "asof": "2026-12-10"
   },
   "GBPINR=X": {
    "symbol": "GBPINR=X",
    "name": "GBP/INR",
-   "price": 120.746,
-   "change": 0.3092,
-   "pct": 0.26,
-   "pct_1m": -4.35,
+   "price": 119.9278,
+   "change": -0.509,
+   "pct": -0.42,
+   "pct_1m": -5.0,
    "spark": [
     126.2385,
     124.2259,
@@ -499,17 +505,17 @@
     120.5929,
     120.5109,
     120.4368,
-    120.746
+    119.9278
    ],
    "asof": "2026-12-10"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3801.8999,
-   "change": 0.0999,
-   "pct": 0.0,
-   "pct_1m": -5.66,
+   "price": 3771.6001,
+   "change": -30.2,
+   "pct": -0.79,
+   "pct_1m": -6.42,
    "spark": [
     4030.2,
     4000.5,
@@ -532,17 +538,17 @@
     3784.8,
     3797.1001,
     3801.8,
-    3801.8999
+    3771.6001
    ],
    "asof": "2026-12-10"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 45.62,
-   "change": 0.153,
-   "pct": 0.34,
-   "pct_1m": -10.73,
+   "price": 44.63,
+   "change": -0.837,
+   "pct": -1.84,
+   "pct_1m": -12.66,
    "spark": [
     51.101,
     51.881,
@@ -565,17 +571,17 @@
     44.634,
     44.924,
     45.467,
-    45.62
+    44.63
    ],
    "asof": "2026-12-10"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 82.1,
-   "change": 0.09,
-   "pct": 0.11,
-   "pct_1m": -4.58,
+   "price": 81.93,
+   "change": -0.08,
+   "pct": -0.1,
+   "pct_1m": -4.78,
    "spark": [
     86.04,
     86.53,
@@ -598,17 +604,17 @@
     81.59,
     82.29,
     82.01,
-    82.1
+    81.93
    ],
    "asof": "2026-12-10"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 87.97,
-   "change": -1.73,
-   "pct": -1.93,
-   "pct_1m": -3.85,
+   "price": 89.79,
+   "change": 0.09,
+   "pct": 0.1,
+   "pct_1m": -1.86,
    "spark": [
     91.49,
     92.76,
@@ -631,17 +637,17 @@
     89.89,
     90.75,
     89.7,
-    87.97
+    89.79
    ],
    "asof": "2026-12-10"
   },
   "RELIANCE.NS": {
    "symbol": "RELIANCE.NS",
    "name": "Reliance",
-   "price": 1304.6,
-   "change": -20.3,
-   "pct": -1.53,
-   "pct_1m": -2.31,
+   "price": 1278.8,
+   "change": -46.1,
+   "pct": -3.48,
+   "pct_1m": -4.24,
    "spark": [
     1335.4,
     1339.7,
@@ -663,17 +669,17 @@
     1339.0,
     1327.1,
     1324.9,
-    1304.6
+    1278.8
    ],
    "asof": "2026-12-10"
   },
   "TCS.NS": {
    "symbol": "TCS.NS",
    "name": "TCS",
-   "price": 2685.0,
-   "change": -8.0,
-   "pct": -0.3,
-   "pct_1m": 8.61,
+   "price": 2670.1001,
+   "change": -22.8999,
+   "pct": -0.85,
+   "pct_1m": 8.01,
    "spark": [
     2472.1001,
     2442.3999,
@@ -695,17 +701,17 @@
     2664.6001,
     2667.1001,
     2693.0,
-    2685.0
+    2670.1001
    ],
    "asof": "2026-12-10"
   },
   "HDFCBANK.NS": {
    "symbol": "HDFCBANK.NS",
    "name": "HDFC Bank",
-   "price": 862.15,
-   "change": -4.35,
-   "pct": -0.5,
-   "pct_1m": 6.89,
+   "price": 854.0,
+   "change": -12.5,
+   "pct": -1.44,
+   "pct_1m": 5.88,
    "spark": [
     806.6,
     812.3,
@@ -727,17 +733,17 @@
     869.0,
     870.9,
     866.5,
-    862.15
+    854.0
    ],
    "asof": "2026-12-10"
   },
   "INFY.NS": {
    "symbol": "INFY.NS",
    "name": "Infosys",
-   "price": 1231.3,
-   "change": -21.5,
-   "pct": -1.72,
-   "pct_1m": 6.61,
+   "price": 1228.0,
+   "change": -24.8,
+   "pct": -1.98,
+   "pct_1m": 6.32,
    "spark": [
     1155.0,
     1151.2,
@@ -759,17 +765,17 @@
     1221.9,
     1228.9,
     1252.8,
-    1231.3
+    1228.0
    ],
    "asof": "2026-12-10"
   },
   "AAPL": {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 352.27,
-   "change": -1.78,
-   "pct": -0.5,
-   "pct_1m": 1.16,
+   "price": 348.51,
+   "change": -3.76,
+   "pct": -1.07,
+   "pct_1m": 0.08,
    "spark": [
     348.2454,
     355.36,
@@ -791,17 +797,18 @@
     345.87,
     349.46,
     354.05,
-    352.27
+    352.27,
+    348.51
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "NVDA": {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 132.82,
-   "change": 2.96,
-   "pct": 2.28,
-   "pct_1m": -21.23,
+   "price": 128.1999,
+   "change": -4.6201,
+   "pct": -3.48,
+   "pct_1m": -23.97,
    "spark": [
     168.6205,
     173.4528,
@@ -823,17 +830,18 @@
     138.81,
     130.87,
     129.86,
-    132.82
+    132.82,
+    128.1999
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "MSFT": {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 457.89,
-   "change": -18.99,
-   "pct": -3.98,
-   "pct_1m": -13.95,
+   "price": 454.62,
+   "change": -3.27,
+   "pct": -0.71,
+   "pct_1m": -14.57,
    "spark": [
     532.132,
     520.1252,
@@ -855,9 +863,10 @@
     450.0,
     458.57,
     476.88,
-    457.89
+    457.89,
+    454.62
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   }
  },
  "mutual_funds": [
@@ -949,444 +958,121 @@
    "label": "India",
    "articles": [
     {
-     "id": "90785b5b913a",
-     "title": "Specially-Abled Girl, 10, Raped And Murdered In Pune, 3 Labourers Arrested",
-     "link": "https://www.ndtv.com/india-news/specially-abled-girl-10-raped-and-murdered-in-pune-3-labourers-arrested-12441807#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-09T18:15:53+00:00",
-     "summary": "A 10-year-old girl with a disability was kidnapped, raped, and murdered in Pune. Three labourers have been arrested in connection with the crime.",
-     "explain": "This is a serious criminal case involving the abduction and murder of a vulnerable minor. The arrest of the suspects marks the initial phase of a criminal investigation. Such cases in India trigger intense public outrage and demand swift justice under the Protection of Children from Sexual Offences (POCSO) Act, which carries stringent penalties for crimes against minors.",
-     "related": [],
-     "story": {
-      "id": "india-pune-minor-rape-and-murder",
-      "title": "Pune Minor Rape and Murder",
-      "so_far": "In a tragic incident in Pune, a 10-year-old girl with a disability was kidnapped on Sunday. Following a police investigation and questioning of suspects, the child's body was recovered and three labourers were arrested for the rape and murder.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "A 10-year-old girl with a disability was kidnapped, raped, and murdered in Pune. Three labourers have been arrested in connection with the crime.",
-        "link": "https://www.ndtv.com/india-news/specially-abled-girl-10-raped-and-murdered-in-pune-3-labourers-arrested-12441807#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Police have confirmed the arrest of three laborers following the recovery of the victim's body.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/10-year-old-girl-raped-murdered-in-pune-three-arrested/article71792529.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "8887a667229e",
-     "title": "10-year-old girl raped, murdered in Pune; three arrested",
-     "link": "https://www.thehindu.com/news/national/maharashtra/10-year-old-girl-raped-murdered-in-pune-three-arrested/article71792529.ece",
+     "id": "d497efdb7d28",
+     "title": "Keralam govt. gives in-principle nod to ‘floor level’ in plan devolution",
+     "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-gives-in-principle-nod-to-floor-level-in-plan-devolution/article71800667.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T17:44:38+00:00",
-     "summary": "A 10-year-old girl with a disability was kidnapped, raped, and murdered in Pune; three suspects have been taken into custody.",
-     "explain": "This is a serious criminal case involving the abduction and murder of a vulnerable minor. The arrest of the suspects marks the initial phase of a criminal investigation. Such cases in India trigger intense public outrage and demand swift justice under the Protection of Children from Sexual Offences (POCSO) Act, which carries stringent penalties for crimes against minors.",
+     "published": "2026-12-10T15:34:51+00:00",
+     "summary": "The commission’s Supplementary Report for the 2026-27 fiscal handed over to the Governor in June had recommended that the Development Fund should be equal to or above 11% of the net State’s own tax revenue (SOTR)",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-pune-minor-rape-and-murder",
-      "title": "Pune Minor Rape and Murder",
-      "so_far": "In a tragic incident in Pune, a 10-year-old girl with a disability was kidnapped on Sunday. Following a police investigation and questioning of suspects, the child's body was recovered and three labourers were arrested for the rape and murder.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "A 10-year-old girl with a disability was kidnapped, raped, and murdered in Pune. Three labourers have been arrested in connection with the crime.",
-        "link": "https://www.ndtv.com/india-news/specially-abled-girl-10-raped-and-murdered-in-pune-3-labourers-arrested-12441807#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Police have confirmed the arrest of three laborers following the recovery of the victim's body.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/10-year-old-girl-raped-murdered-in-pune-three-arrested/article71792529.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "170003948062",
-     "title": "India, Oman Coast Guards discuss enhanced maritime cooperation in Arabian Sea",
-     "link": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece",
+     "id": "a2df68cdec26",
+     "title": "Nadakkavu overbridge inauguration turns controversial over Pisharody’s missing name",
+     "link": "https://www.thehindu.com/news/national/kerala/nadakkavu-overbridge-inauguration-turns-controversial-over-pisharodys-missing-name/article71800751.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T00:00:59+00:00",
-     "summary": "The Indian and Omani Coast Guards held their 7th high-level meeting in New Delhi to strengthen maritime security cooperation.",
-     "explain": "The India Coast Guard (ICG) and Royal Oman Police Coast Guard meet regularly to coordinate on maritime safety and security. These dialogues are important for deterring illegal activities like drug trafficking and piracy, and for ensuring the safety of merchant vessels moving through the Arabian Sea.",
+     "published": "2026-12-10T15:34:27+00:00",
+     "summary": "",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-india-oman-maritime-security-cooperation",
-      "title": "India-Oman Maritime Security Cooperation",
-      "so_far": "India and Oman share a strategic maritime boundary in the Arabian Sea. The two nations have maintained a long-standing defense relationship focused on counter-piracy, search and rescue operations, and securing regional trade routes.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "The Indian and Omani Coast Guards held their 7th high-level meeting in New Delhi to strengthen maritime security cooperation.",
-        "link": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "6247abc36d6c",
-     "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-     "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
+     "id": "b4b4ac185406",
+     "title": "Karnataka High Court quashes KHB’s action of doubling site price seven years after collecting lower amount for allotment",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-quashes-khbs-action-of-doubling-site-price-seven-years-after-collecting-lower-amount-for-allotment/article71800038.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T23:07:03+00:00",
-     "summary": "U.S. Secretary of State Marco Rubio stated that a trade deal with India is not ready for the G20 summit but remains optimistic about reaching an agreement soon.",
-     "explain": "Trade deals are formal agreements between countries to lower taxes (tariffs) on imported goods to encourage business. The G20 is an international forum for the world's largest economies. The mention of 'impediments' refers to unresolved disagreements, which often involve sensitive sectors like agriculture or technology where each nation wants to protect its own workers and businesses.",
+     "published": "2026-12-10T15:33:55+00:00",
+     "summary": "The High Court has said that the Karnataka Housing Board has carried out the exercise of price revision for the second time without any reasons",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-india-us-trade-negotiations",
-      "title": "India-US Trade Negotiations",
-      "so_far": "India and the United States maintain a robust economic relationship, frequently negotiating terms to lower tariffs and improve market access. These talks often face complexities regarding domestic manufacturing protections, labor standards, and digital service regulations.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "U.S. Secretary of State Marco Rubio stated that a trade deal with India is not ready for the G20 summit but remains optimistic about reaching an agreement soon.",
-        "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "9b5fc3208f6a",
-     "title": "\"We're In Opposition\": NCP (SP) Leader Rejects Speculation Of Joining NDA",
-     "link": "https://www.ndtv.com/india-news/were-in-opposition-ncp-sp-leader-jayant-patil-rejects-speculation-of-joining-nda-12442266#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-09T22:44:12+00:00",
-     "summary": "NCP (SP) leader Jayant Patil has denied rumors that his party intends to join the NDA coalition.",
-     "explain": "In Indian politics, the 'Opposition' is the bloc of parties not currently in power. The NDA (National Democratic Alliance) is the ruling coalition led by the BJP. Speculation about parties switching sides is common during periods of political instability, often aimed at predicting shifts in power dynamics within state legislatures.",
-     "related": [],
-     "story": {
-      "id": "india-political-realignments-and-legal-battles",
-      "title": "Political Realignments and Legal Battles",
-      "so_far": "Legislative Council elections involve complex power dynamics where alliances are often tested. Internal dissent and accusations of failing to support party-aligned candidates reflect broader instability within party hierarchies.",
-      "timeline": [
-       {
-        "date": "2026-12-01",
-        "text": "Kamal Haasan has endorsed the Delimitation Bill, citing the need to look beyond population-based representation.",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "Internal disciplinary actions are escalating as political parties in Punjab punish members for perceived betrayal and cross-voting during key parliamentary votes.",
-        "link": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Internal friction within the MVA opposition alliance has surfaced following the exclusion of the NCP (SP) from a recent joint media event.",
-        "link": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-not-invited-for-press-meet-but-count-me-in-opposition-rohit-pawar-to-mva-allies/article71783264.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "A senior BJP leader met with a top opposition figure, highlighting the complex personal and political relationships that persist despite ideological divides.",
-        "link": "https://www.ndtv.com/india-news/maharashtra-chief-minister-devendra-fadnavis-visits-sharad-pawar-at-hospital-enquires-about-his-health-12424278#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "The political tension surrounding the NCP (SP) is exacerbated by its decision to break ranks with the opposition to vote in favor of a government bill.",
-        "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "The MVA alliance has moved to reconcile with the NCP (SP) by extending an official invitation to the party after internal pushback.",
-        "link": "https://www.ndtv.com/india-news/after-rohit-pawars-jibe-sharad-pawars-ncp-invited-to-opposition-meet-12424290#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Internal dissent surfaced in the Samajwadi Party after two MPs voted with the ruling party on a key bill.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-suspects-2-sp-mps-holed-up-in-bjp-leaders-office-during-delimitation-vote/article71786444.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Tejashwi Yadav publicly addressed party instability following recent incidents of cross-voting.",
-        "link": "https://www.ndtv.com/india-news/tejashwi-yadavs-mahabharat-lesson-as-his-party-rjd-faces-questions-over-delimitation-cross-voting-12428825#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Rahul Gandhi accused MPs of 'selling out' for supporting the controversial delimitation legislation.",
-        "link": "https://indianexpress.com/article/india/many-sold-out-rahul-gandhi-letter-to-mps-who-voted-against-delimitation-bill-10995949/",
-        "source": "India | The Indian Express"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Internal family and party dynamics are strained following the RJD's inconsistent stance on the national delimitation legislation.",
-        "link": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Kalyan Banerjee clarified his allegiance to the Trinamool Congress while meeting with Rahul Gandhi to discuss opposition strategy.",
-        "link": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Jayant Patil reaffirmed that the NCP (SP) remains in opposition and is reviewing internal party discipline regarding specific MLAs.",
-        "link": "https://www.ndtv.com/india-news/were-in-opposition-ncp-sp-leader-jayant-patil-rejects-speculation-of-joining-nda-12442266#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2eee2d55d972",
-     "title": "U.P. BJP leaders write to ECI pushing demands, calls for state-wide verification of suspected dual voters",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-bjp-leaders-write-to-eci-pushing-demands-calls-for-state-wide-verification-of-suspected-dual-voters/article71795938.ece",
+     "id": "94d9360bd9d9",
+     "title": "Forest Department seeks to distance Climate Conclave from Jubilee Hills tree felling",
+     "link": "https://www.thehindu.com/news/national/telangana/forest-department-seeks-to-distance-climate-conclave-from-jubilee-hills-tree-felling/article71800215.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T22:41:47+00:00",
-     "summary": "BJP leaders in Uttar Pradesh have petitioned the Election Commission to conduct a state-wide verification to identify and remove dual voters from the electoral rolls.",
-     "explain": "The Election Commission of India (ECI) is the independent body responsible for free and fair elections. Voter roll verification ensures that every eligible citizen is registered to vote exactly once. 'Dual voters' are people registered in two different locations, which can lead to voter fraud. Cross-referencing databases is a standard audit method used to improve the integrity of these lists.",
+     "published": "2026-12-10T15:31:11+00:00",
+     "summary": "",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-election-commission-internal-operations",
-      "title": "Election Commission Internal Operations",
-      "so_far": "The ECI is responsible for maintaining the accuracy of the national electoral roll. Periodic reviews, such as the verification of SIR notices, are essential to remove duplicate, deceased, or ineligible voters to ensure the integrity of the polling process.",
-      "timeline": [
-       {
-        "date": "2026-11-11",
-        "text": "A citizens' collective in Tamil Nadu is protesting the removal of 74 lakh voters from electoral rolls, citing errors in the revision process.",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/over-74-lakh-voters-missing-from-tamil-nadu-electoral-rolls-says-citizens-collective/article71685695.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-13",
-        "text": "Rajasthan has officially recorded over 5.26 crore voters following a recent intensive revision process.",
-        "link": "https://www.thehindu.com/news/national/rajasthan/special-summary-revision-draft-roll-records-526-crore-voters-in-rajasthan/article71697685.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-17",
-        "text": "Opposition leader Rahul Gandhi is contesting the ECI's October 26 affidavit, demanding evidence of internal consensus on the controversial electoral reform process.",
-        "link": "https://www.thehindu.com/news/national/no-proof-from-eci-to-show-sir-was-a-unanimous-decision-rahul-gandhi-to-sc/article71707772.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-17",
-        "text": "A audit found that over 1.13 lakh new voter registrations in Bengaluru lack corresponding Form 6 or Form 8 documentation.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/sir-no-application-records-for-over-113-lakh-new-enrollments-in-bengalurus-final-voter-rolls/article71690564.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-18",
-        "text": "The ECI has addressed nearly all pending electoral notices regarding voter registration in Delhi.",
-        "link": "https://www.ndtv.com/india-news/32-8-lakh-of-33-lakh-sir-notices-issued-in-delhi-cleared-by-election-commission-12346165#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-11-21",
-        "text": "The SIR commission is officially probing a high-profile claim by the Uttar Pradesh Chief Minister regarding mass voter exclusion.",
-        "link": "https://www.thehindu.com/news/national/independent-sir-commission-asks-cm-adityanath-for-proof-of-his-statement-that-127-crore-hindus-excluded/article71727732.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "Groups are pushing for a public audit of electoral roll deletions in Karnataka ahead of local polls, arguing the current list is inaccurate.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/civil-society-groups-urge-karnataka-chief-minister-to-scrutinise-sir-deletions-ahead-of-local-polls/article71752033.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-01",
-        "text": "The Calcutta High Court has limited police involvement in the verification of voters removed from the electoral rolls.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-stays-police-verification-of-voters-deleted-during-sir/article71766274.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "A coalition of activists and politicians in West Bengal is protesting the recent voter roll verification processes, demanding the reinstatement of voters removed by the ECI.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/bengal-sir-activists-leaders-demand-wrongfully-deleted-voters-be-restored-to-electoral-rolls/article71769253.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-03",
-        "text": "Karnataka officials stated they need a month to finalize voter lists for upcoming polls, pending a Supreme Court decision on the use of existing SIR (voter registry) data.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/karnataka-government-committed-to-holding-gba-polls-awaiting-sc-hearing-on-december-9-krishna-byre-gowda/article71772532.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Voters are facing administrative hurdles and a lack of clarity regarding notices received during the ongoing Special Intensive Revision of electoral rolls.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/sir-the-right-to-vote-on-trial/article71498267.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "BJP representatives are calling for the cross-referencing of national electoral rolls with local Panchayat and municipal records to clean the voter lists.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-bjp-leaders-write-to-eci-pushing-demands-calls-for-state-wide-verification-of-suspected-dual-voters/article71795938.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "c943d50309e3",
-     "title": "Drugs Worth Rs 4.86 Crore Seized At Kolkata's Howrah Station, 1 Arrested",
-     "link": "https://www.ndtv.com/india-news/drugs-worth-rs-4-86-crore-seized-at-kolkatas-howrah-station-1-arrested-12442237#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-09T22:21:48+00:00",
-     "summary": "One person was arrested at Kolkata's Howrah Station after authorities seized drugs valued at Rs 4.86 crore.",
-     "explain": "This incident involves the inter-state smuggling of narcotics. Law enforcement agencies monitor major transport hubs like train stations to intercept illegal goods. The investigation now aims to track the source of the drugs and dismantle the supply network connected to the arrested individual.",
-     "related": [],
-     "story": {
-      "id": "india-crime-and-investigation-reports",
-      "title": "Crime and Investigation Reports",
-      "so_far": "Remand refers to the period during which an accused person is held in custody while a criminal investigation is ongoing. Being released from remand does not mean the investigation has ended or that charges have been dropped, but rather that the legal window for pre-trial detention has concluded or bail has been granted.",
-      "timeline": [
-       {
-        "date": "2026-11-30",
-        "text": "A suicide case in Uttar Pradesh is linked to the aftermath of a minor's alleged rape, underscoring intense social distress.",
-        "link": "https://www.ndtv.com/india-news/distressed-over-minor-daughters-rape-up-father-dies-by-suicide-cops-12399035#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "A case has been booked against a YouTuber for domestic cruelty and the alleged non-consensual recording of private videos.",
-        "link": "https://www.thehindu.com/news/national/kerala/popular-keralam-youtuber-shaji-pappan-absconding-after-wife-alleges-cruelty-threat-to-leak-private-video/article71768066.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-03",
-        "text": "A murder investigation has been launched in Karnataka involving political allegations against the family of a sitting legislator.",
-        "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-03",
-        "text": "Law enforcement in Hyderabad has disrupted a child trafficking ring that targeted impoverished tribal families.",
-        "link": "https://www.thehindu.com/news/national/telangana/nine-held-for-interstate-child-trafficking-three-infants-rescued-in-hyderabad/article71772528.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "A high-ranking police officer is under investigation for professional misconduct and harassment.",
-        "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-police-book-shivamogga-inspector-for-seeking-sexual-favours-from-woman/article71778667.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Police in Belagavi have made an arrest in a case where a physical altercation over a mobile phone resulted in a fatal stabbing.",
-        "link": "https://www.thehindu.com/news/national/karnataka/man-arrested-for-murdering-co-worker-over-mobile-phone-in-belagavi/article71781567.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "An FIR has been filed against a legislator following allegations of sexual harassment and attempted bribery.",
-        "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Police in Kozhikode dismantled a vehicle theft ring, recovering 30 stolen bikes.",
-        "link": "https://www.thehindu.com/news/national/kerala/inter-state-vehicle-theft-two-held-in-kozhikode-30-motorcycles-recovered/article71784099.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Authorities are investigating the authenticity of the weapons and the suspect's potential involvement in a broader criminal forgery network.",
-        "link": "https://www.thehindu.com/news/cities/mumbai/woman-working-in-entertainment-industry-arrested-with-four-pistols-in-mumbai-forgery-angle-under-probe/article71787351.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "A suspect has been arrested following the death, which occurred amid an altercation.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/man-killed-during-altercation-between-two-women-in-chickballapur/article71786902.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "The court has permitted temporary release from custody for personal family reasons.",
-        "link": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-grants-interim-bail-to-pavithra-gowda-to-attend-brothers-wedding/article71787676.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "The suspect revealed the illegal consignment was sourced from Mandsaur, Madhya Pradesh.",
-        "link": "https://www.ndtv.com/india-news/drugs-worth-rs-4-86-crore-seized-at-kolkatas-howrah-station-1-arrested-12442237#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       }
-      ]
-     }
-    },
-    {
-     "id": "1645b613175e",
-     "title": "Lives of security personnel can’t be put at risk to take Anmol Bishnoi to Punjab: HC",
-     "link": "https://www.thehindu.com/news/national/punjab/lives-of-security-personnel-cant-be-put-at-risk-to-take-anmol-bishnoi-to-punjab-hc/article71796058.ece",
+     "id": "ace5035e8270",
+     "title": "Raja’s Seat: Entry restricted till December 20",
+     "link": "https://www.thehindu.com/news/national/karnataka/rajas-seat-entry-restricted-till-december-20/article71800561.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T22:16:35+00:00",
-     "summary": "The High Court denied a request to transport Anmol Bishnoi to Punjab for his parent's last rites due to security risks.",
-     "explain": "The court's decision emphasizes that 'state security' and the safety of the police escort outweigh individual personal requests. This is a common legal dilemma in cases involving high-security prisoners, where the potential for violence or a security breach during travel is high.",
+     "published": "2026-12-10T15:30:48+00:00",
+     "summary": "",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-high-court-security-rulings",
-      "title": "High Court Security Rulings",
-      "so_far": "High-profile detainees with significant criminal records or links to organized crime pose substantial security risks during transport. Courts must balance a prisoner's humanitarian request, such as attending a funeral, against the risk of an escape or an attack on the prisoner while in public custody.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The High Court denied a request to transport Anmol Bishnoi to Punjab for his parent's last rites due to security risks.",
-        "link": "https://www.thehindu.com/news/national/punjab/lives-of-security-personnel-cant-be-put-at-risk-to-take-anmol-bishnoi-to-punjab-hc/article71796058.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "98b917766060",
-     "title": "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket",
-     "link": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
+     "id": "3ce8810ada8f",
+     "title": "Karnataka government transfers B.Ed. colleges to Higher Education Department",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-government-transfers-bed-colleges-to-higher-education-department/article71800230.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T22:04:55+00:00",
-     "summary": "The Maharashtra FDA has suspended the licenses of 18 food establishments, including Zepto and BigBasket, for safety violations.",
-     "explain": "The FDA is the government body that ensures food items are safe to consume. Suspending a license means a company cannot legally conduct business in that specific location until they rectify the safety violations. This action is part of the government's effort to enforce consumer protection standards in the rapidly growing 'quick-commerce' (fast delivery) sector.",
+     "published": "2026-12-10T15:28:49+00:00",
+     "summary": "The move follows a proposal from the Commissioner of the Department of Public Instruction to shift the BEd admission process to the Higher Education Department, citing the workload of the Centralised Admission Cell.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-maharashtra-food-safety-regulations",
-      "title": "Maharashtra Food Safety Regulations",
-      "so_far": "The Food and Drug Administration (FDA) is tasked with enforcing food safety standards to protect public health. Major e-commerce and quick-commerce companies operating warehouses must comply with stringent storage and hygiene regulations in the state.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The Maharashtra FDA has suspended the licenses of 18 food establishments, including Zepto and BigBasket, for safety violations.",
-        "link": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "19e6b80ba2ae",
-     "title": "Bengal police anti-corruption branch arrest top KMC official over bribery allegations",
-     "link": "https://www.thehindu.com/news/cities/kolkata/bengal-police-anti-corruption-branch-arrest-top-kmc-official-over-bribery-allegations/article71795750.ece",
+     "id": "e325ef8af3f4",
+     "title": "Government moves to fill vacancies in urban local bodies",
+     "link": "https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-09T21:44:47+00:00",
-     "summary": "The Bengal anti-corruption branch arrested a top official from the Kolkata Municipal Corporation (KMC) on bribery charges.",
-     "explain": "An anti-corruption branch is a specialized police unit that investigates government employees accused of taking bribes or misusing their public office for private gain. The political weight of these arrests stems from whether the current administration is seen as cracking down on corruption within its own municipal bodies.",
+     "published": "2026-12-10T15:28:25+00:00",
+     "summary": "The State government has submitted a proposal to the Finance Department seeking approval to fill vacant direct recruitment posts in urban local bodies, Minister for Municipal Administration H.C. Balakrishna informed the ",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-11-01",
+       "title": "Stage set for polling in 92 urban local bodies in Andhra Pradesh | LIVE",
+       "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-urban-local-body-elections-polling-municipalities-corporation-results-november-1-2026-live-updates/article71651965.ece",
+       "source": "India Latest News: Top National Headline"
+      }
+     ],
+     "story": null
+    },
+    {
+     "id": "b69538e2ac2b",
+     "title": "Neary 8% Telangana continues to have very deep or moderately deep groundwater levels; average drops to 8.70 m bgl in November 2026",
+     "link": "https://www.thehindu.com/news/national/telangana/neary-8-telangana-continues-to-have-very-deep-or-moderately-deep-groundwater-levels-average-drops-to-870-m-bgl-in-november-2026/article71800033.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-10T15:27:10+00:00",
+     "summary": "With nearly 80% to 90% of groundwater extraction used for irrigation, groundwater expert suggests methods to conserve the natural resource",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "india-west-bengal-anti-corruption-drive",
-      "title": "West Bengal Anti-Corruption Drive",
-      "so_far": "Anti-corruption agencies in West Bengal have recently intensified investigations into municipal officials following allegations of systemic bribery in local government offices. These arrests are politically significant as they challenge the perceived accountability of local governance.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The Bengal anti-corruption branch arrested a top official from the Kolkata Municipal Corporation (KMC) on bribery charges.",
-        "link": "https://www.thehindu.com/news/cities/kolkata/bengal-police-anti-corruption-branch-arrest-top-kmc-official-over-bribery-allegations/article71795750.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
+     "story": null
+    },
+    {
+     "id": "af4481f1de72",
+     "title": "Updated Ayyan app aids Sabarimala pilgrims with real-time support",
+     "link": "https://www.thehindu.com/news/national/kerala/updated-ayyan-app-aids-sabarimala-pilgrims-with-real-time-support/article71800329.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-10T15:26:45+00:00",
+     "summary": "",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "451fcb74ce5d",
+     "title": "Lakshmi Venu is shedding “crocodile tears,” says her father Venu Srinivasan before Madras High Court",
+     "link": "https://www.thehindu.com/business/lakshmi-venu-is-shedding-crocodile-tears-says-her-father-venu-srinivasan-before-madras-high-court/article71799849.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-10T15:25:38+00:00",
+     "summary": "However, mother Mallika Srinivasan says the father wants to be intrinisically unfair to their daughter when it comes to sharing family properties",
+     "explain": null,
+     "related": [],
+     "story": null
     }
    ]
   },
@@ -1394,351 +1080,121 @@
    "label": "World",
    "articles": [
     {
-     "id": "3495d8b92e07",
-     "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+     "id": "bfe31ddf3f4f",
+     "title": "South Korea parliament votes to impeach Supreme Court chief justice",
+     "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-09T22:18:06+00:00",
-     "summary": "Princess Diana's famous black 'revenge dress' has been sold at auction for a record-breaking $7.2 million.",
-     "explain": "The 'revenge dress' refers to an outfit worn by a public figure to make a statement after a personal betrayal or public breakup. This specific dress is famous in fashion history for representing Princess Diana's transition from a royal-restrained style to a more bold, independent image. Its high sale price reflects the enduring public fascination with Diana's life and her impact on global pop culture.",
+     "published": "2026-12-10T12:31:02+00:00",
+     "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea&#039;s history.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-princess-diana-s-dress-auction",
-      "title": "Princess Diana's Dress Auction",
-      "so_far": "Princess Diana, the late Princess of Wales, wore this black silk evening gown to a Serpentine Gallery gala in 1994. The dress became culturally iconic after it was revealed she wore it on the same evening that then-Prince Charles gave a televised interview admitting to infidelity. It has since become known as the 'revenge dress' due to its association with Diana's reclamation of her public image.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The iconic garment sold at auction for $7.2 million, setting a new world record for a dress sold at auction.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Multiple reports clarify the final sale price of the historic garment auctioned in New York.",
-        "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "e6d7cebcbd44",
-     "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+     "id": "772eb95f8ed9",
+     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T19:29:10+00:00",
-     "summary": "Princess Diana's 'revenge dress' was sold at a New York auction for $5.8 million, highlighting its status as an iconic piece of pop culture history.",
-     "explain": "This article covers the same event as the previous one, where the dress gained historical significance due to its connection to Princess Diana's public life. Auctions of celebrity items often fetch high prices because collectors value the emotional and historical weight attached to the objects.",
+     "published": "2026-12-10T11:20:41+00:00",
+     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-princess-diana-s-dress-auction",
-      "title": "Princess Diana's Dress Auction",
-      "so_far": "Princess Diana, the late Princess of Wales, wore this black silk evening gown to a Serpentine Gallery gala in 1994. The dress became culturally iconic after it was revealed she wore it on the same evening that then-Prince Charles gave a televised interview admitting to infidelity. It has since become known as the 'revenge dress' due to its association with Diana's reclamation of her public image.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The iconic garment sold at auction for $7.2 million, setting a new world record for a dress sold at auction.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Multiple reports clarify the final sale price of the historic garment auctioned in New York.",
-        "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "c43d9568c1d2",
-     "title": "One year on, has Australia’s social media ban for under-16s worked?",
-     "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-09T22:59:20+00:00",
-     "summary": "One year after Australia implemented a world-first social media ban for children under 16, other nations are observing the policy's efficacy.",
-     "explain": "This policy forces social media companies to implement strict age verification tools to prevent minors from accessing their platforms. Supporters argue it protects children from harmful online content, while critics suggest it infringes on privacy and creates technological challenges for platforms like TikTok or Instagram.",
-     "related": [
-      {
-       "date": "2026-11-03",
-       "title": "Australia’s High Court hears bid to overturn under-16s social media ban",
-       "link": "https://www.aljazeera.com/news/2026/11/3/australias-high-court-hears-bid-to-overturn-under-16s-social-media-ban?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-11-03",
-       "title": "Major test for Australia's social media ban begins in High Court",
-       "link": "https://www.bbc.co.uk/news/articles/ck79py02p1jlo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      }
-     ],
-     "story": {
-      "id": "world-australia-s-social-media-ban",
-      "title": "Australia's Social Media Ban",
-      "so_far": "Australia introduced legislation to restrict social media access for users under 16, citing concerns over mental health, cyberbullying, and addiction. This policy made Australia the first country to mandate such age-based restrictions, placing the burden of enforcement on tech platforms.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The one-year mark of Australia's controversial youth social media ban has prompted international interest in its impact.",
-        "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "TikTok was fined for failing to provide requested documentation during a government investigation into law compliance.",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "2cb622bcdeb3",
-     "title": "TikTok first company to be fined under Australia's social media ban",
-     "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-09T11:01:36+00:00",
-     "summary": "TikTok has become the first company fined under Australia's new youth social media access laws.",
-     "explain": "The Australian government is using fines to ensure social media companies are taking the necessary steps to block users under 16. By fining non-compliant companies, regulators aim to exert pressure on platforms to improve their internal moderation and compliance systems.",
-     "related": [
-      {
-       "date": "2026-11-03",
-       "title": "Australia’s High Court hears bid to overturn under-16s social media ban",
-       "link": "https://www.aljazeera.com/news/2026/11/3/australias-high-court-hears-bid-to-overturn-under-16s-social-media-ban?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      }
-     ],
-     "story": {
-      "id": "world-australia-s-social-media-ban",
-      "title": "Australia's Social Media Ban",
-      "so_far": "Australia introduced legislation to restrict social media access for users under 16, citing concerns over mental health, cyberbullying, and addiction. This policy made Australia the first country to mandate such age-based restrictions, placing the burden of enforcement on tech platforms.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The one-year mark of Australia's controversial youth social media ban has prompted international interest in its impact.",
-        "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "TikTok was fined for failing to provide requested documentation during a government investigation into law compliance.",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "cb4973dfe433",
-     "title": "Serbia’s students pick medical doctor as PM candidate",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-10T00:44:31+00:00",
-     "summary": "Serbian students have nominated doctor and first-time Member of Parliament Jugoslav Gasic as their choice for Prime Minister.",
-     "explain": "A Prime Minister nominee is the person put forward by political groups to lead the government and its cabinet. By choosing a doctor rather than a career politician, these students are signaling a preference for non-traditional leaders, a trend often seen when the public is dissatisfied with the status quo.",
-     "related": [],
-     "story": {
-      "id": "world-serbia-prime-minister-nomination",
-      "title": "Serbia Prime Minister Nomination",
-      "so_far": "Serbia has recently experienced increased political activism among the youth, who have sought to influence national leadership to address systemic issues. This nomination reflects a growing desire for fresh political representation outside of the traditional party apparatus.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Student movements have put forward a 48-year-old physician as their preferred candidate for the head of government.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f40964759a65",
-     "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
-     "link": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+     "id": "6e9dfad2bedf",
+     "title": "South Korea parliament impeaches Chief Justice over martial law cases",
+     "link": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-10T00:31:01+00:00",
-     "summary": "Federal Reserve Chair Kevin Warsh stated that he remains confident in the U.S. economy's ability to manage inflation without drastic late-stage intervention.",
-     "explain": "A 'rate hike' increases the cost of borrowing money, which cools down the economy by encouraging less spending and investment. This is the main method used by central banks to slow down inflation. A Chair's public comments are closely watched because they signal future economic policy, which influences global markets.",
+     "published": "2026-12-10T09:46:55+00:00",
+     "summary": "It is the first time in ⁠South Korea’s modern history that a chief justice has been impeached",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-u-s-federal-reserve-policy",
-      "title": "U.S. Federal Reserve Policy",
-      "so_far": "The U.S. Federal Reserve, or 'the Fed,' is the central bank responsible for maintaining stable prices and maximum employment. Its primary tool for fighting inflation—the rate at which prices rise—is adjusting the federal funds rate, which influences borrowing costs for businesses and consumers.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "The Fed chair indicated that current inflation trends do not necessarily require a shift in the central bank's rate-hiking strategy.",
-        "link": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "7f5996b6c6ec",
-     "title": "Who are the foreign military contractors operating in eastern DRC?",
-     "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-10T00:06:18+00:00",
-     "summary": "UN experts are investigating the presence and influence of foreign military contractors within the Democratic Republic of the Congo.",
-     "explain": "Private military contractors are private companies that provide specialized security and combat services. Their presence in war zones is often controversial because they operate outside the standard chain of command, raising questions about accountability and potential human rights violations.",
+     "id": "1488d72d3e30",
+     "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-10T06:07:39+00:00",
+     "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-drc-military-contractors",
-      "title": "DRC Military Contractors",
-      "so_far": "Eastern DRC has long been a conflict zone, with numerous rebel groups, government forces, and international actors vying for control of natural resources. The involvement of mercenaries or private military companies has been a recurring complication in the efforts to stabilize the region.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "New documentation links private security firms to active military combat alongside government forces in eastern DRC.",
-        "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "e3e7cec7830d",
-     "title": "Iran war live: Rubio says economic pressure against Iran will continue",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-10T00:00:00+00:00",
-     "summary": "U.S. Secretary of State Marco Rubio reaffirmed that economic sanctions on Iran will remain in place for the foreseeable future.",
-     "explain": "Economic pressure, or sanctions, are penalties used by governments to restrict trade and financial activity with a target country to influence its political behavior. This remains a central component of U.S. foreign policy toward Iran, as both nations disagree on regional influence and nuclear policy.",
+     "id": "17c1fdf48ee1",
+     "title": "Colombian President says his helicopter targeted by drone strike, one dead",
+     "link": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-10T01:11:40+00:00",
+     "summary": "'Prison or grave'",
+     "explain": null,
      "related": [
       {
-       "date": "2026-11-01",
-       "title": "Rubio says U.S. yet to decide on new Iran strikes",
-       "link": "https://www.thehindu.com/news/international/rubio-says-us-yet-to-decide-on-new-iran-strikes/article71651951.ece",
+       "date": "2026-12-06",
+       "title": "Israel says it targeted top Hamas militant in Gaza strike",
+       "link": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
        "source": "World News: Latest International News & "
       }
      ],
-     "story": {
-      "id": "world-u-s-iran-diplomatic-standoff",
-      "title": "U.S.-Iran Diplomatic Standoff",
-      "so_far": "The International Atomic Energy Agency (IAEA) is the global body responsible for monitoring nuclear technology to ensure it is used for peaceful purposes. Access to Iranian facilities has been a central point of contention for years, particularly following military strikes that disrupted previous inspection protocols.",
-      "timeline": [
-       {
-        "date": "2026-11-03",
-        "text": "U.S. leadership signaled optimism regarding potential diplomatic settlements with Iran despite ongoing regional military friction.",
-        "link": "https://www.thehindu.com/news/international/us-strikes-iran-strait-of-hormuz-midterm-elections-trump-netanyahu-vance/article71659244.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-11-03",
-        "text": "Despite military action, Iranian officials appear to be signaling a commitment to ongoing diplomatic tracks.",
-        "link": "https://www.aljazeera.com/news/2026/11/3/us-hits-qeshm-island-pezeshkian-signals-more-diplomacy-iran-war-latest?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-11-03",
-        "text": "Hostility persists as a billboard threatening Donald Trump’s life was erected in Tehran's Enghelab Square.",
-        "link": "https://www.thehindu.com/news/international/iran-unveils-huge-billboard-with-threat-against-donald-trumps-life/article71660523.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-11-03",
-        "text": "Multiple defensive strikes were reported on Qeshm Island, marking a significant escalation in the recent cycle of regional activity.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/us-conducts-series-of-defensive-strikes-against-iran?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-11-07",
-        "text": "The U.S. is using financial incentives to gather intelligence on Iran's nuclear program amidst threats of potential military strikes.",
-        "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-11-07",
-        "text": "The U.S. government announced a $20 million reward through the Rewards for Justice program for intelligence related to Iran's nuclear activities.",
-        "link": "https://www.thehindu.com/news/international/united-states-offers-20-million-reward-for-information-on-irans-nuclear-program-centcom/article71677324.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-11-12",
-        "text": "Trump publicly distanced himself from reports of pending negotiations between his Vice President and Iranian officials.",
-        "link": "https://www.thehindu.com/news/international/trump-says-us-does-not-need-a-deal-with-iran/article71695103.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-11-13",
-        "text": "President Trump declared that the U.S. does not need a deal with Iran, potentially overruling reported efforts by Vice President Vance to initiate high-level talks.",
-        "link": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-11-13",
-        "text": "Iran intensified rhetoric and reported a tactical strike on a U.S. military asset in the Persian Gulf region.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/13-11-reported-resul-serdar-iran-basij?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-11-13",
-        "text": "The IAEA issued a renewed demand for site access, pointing to a long-term information gap regarding Iran's nuclear activities.",
-        "link": "https://www.thehindu.com/news/international/un-nuclear-watchdog-urges-iran-to-take-steps-towards-inspections/article71697585.ece",
-        "source": "World News: Latest International News & "
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The U.S. military forcibly intercepted and disabled a ship violating an Iranian blockade, signaling an escalation in maritime enforcement.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-10",
-        "text": "The U.S. government has formally committed to maintaining its current strategy of economic pressure on Iran.",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "f69bf88a69e5",
-     "title": "Canada PM Mark Carney to skip Modi rally in Toronto",
-     "link": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-09T23:55:30+00:00",
-     "summary": "Canadian Prime Minister Mark Carney will skip a rally for Indian Prime Minister Narendra Modi in Toronto.",
-     "explain": "Diplomatic 'thawing' describes the process of improving relations between two countries after a period of tension. When leaders from different nations hold rallies, it is usually to build support among the diaspora population, but such events can also become flashpoints for protest if there are underlying community grievances.",
+     "id": "4285b5f58448",
+     "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+     "link": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-09T17:47:54+00:00",
+     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged infidelity.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-canada-india-trade-relations",
-      "title": "Canada-India Trade Relations",
-      "so_far": "Canada and India have been working to reset trade relations following diplomatic strains. PM Modi's visit is seen as an attempt to strengthen economic ties, though Canadian domestic politics, particularly the concerns of the Sikh diaspora, complicate these diplomatic efforts.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The Canadian PM is avoiding a high-profile political rally amid tensions within the local Sikh community regarding India's current leadership.",
-        "link": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "f1cbfb396466",
-     "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
-     "link": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-09T23:29:19+00:00",
-     "summary": "Porto secured a comeback victory against Liverpool in their recent Champions League match.",
-     "explain": "A 'comeback win' occurs when a team is behind in score but rallies to win the game. The Champions League is the premier tournament for club-level soccer in Europe, making it one of the most-watched sporting events globally.",
+     "id": "44f30632b2a0",
+     "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+     "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-09T16:55:04+00:00",
+     "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "world-champions-league-results",
-      "title": "Champions League Results",
-      "so_far": "The Champions League is a prestigious annual European club football competition. Liverpool, an English Premier League team, frequently hosts matches at their home ground, Anfield, where they are known for a strong atmosphere.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "Porto defeated Liverpool 2-1 in a match played at Anfield.",
-        "link": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
+     "story": null
+    },
+    {
+     "id": "31988e267faf",
+     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+     "link": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-10T15:46:38+00:00",
+     "summary": "“I grew up in a country where simply because of ‌the colour of my skin I was treated as a lesser human being. Growing up I never ‌thought ⁠that apartheid would end in my lifetime,” she said in her speech",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "c8d01526fc14",
+     "title": "PM Modi four-nation tour LIVE updates: PM Modi arrives in Czech Republic on the first leg of his four-nation tour",
+     "link": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-10T15:43:59+00:00",
+     "summary": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "6e551b06ff8a",
+     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+     "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-10T15:21:37+00:00",
+     "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+     "explain": null,
+     "related": [],
+     "story": null
     }
    ]
   },
@@ -1746,391 +1202,114 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "08654bb26711",
-     "title": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
-     "link": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece",
+     "id": "429a9d80d59a",
+     "title": "JSW closer to majority control of MG Motor India",
+     "link": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-09T15:59:14+00:00",
-     "summary": "Tata Sons is preparing to inform the Reserve Bank of India (RBI) that it will pursue an IPO within six months of receiving shareholder approval. This follows the regulator's rejection of the company's attempt to avoid listing.",
-     "explain": "An IPO (Initial Public Offering) is the process by which a private company offers shares to the public for the first time, allowing it to raise capital from public investors. Tata Sons is a holding company that owns many Tata Group businesses, and its listing is highly significant due to the group's massive influence on the Indian economy. The RBI mandates this listing because of the company's status as a 'Core Investment Company' (CIC).",
+     "published": "2026-12-10T15:42:10+00:00",
+     "summary": "The ownership restructuring, announced jointly by JSW and China’s SAIC Motor on Thursday, will reduce SAIC’s stake to 38.7% from 49%, subject to government and regulatory approvals",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-tata-trusts-governance-dispute",
-      "title": "Tata Trusts Governance Dispute",
-      "so_far": "Tata Trusts and Tata Sons form a complex ownership structure that is central to the Tata Group's governance. Disputes over leadership and oversight are currently being managed by regulatory bodies like the Charity Commissioner, while the prospect of an IPO for Tata Sons adds pressure to clarify these structural valuations.",
-      "timeline": [
-       {
-        "date": "2026-11-27",
-        "text": "The charitable arm of Tata is pushing for greater board influence and is actively blocking a stock market listing for the group's holding company.",
-        "link": "https://www.thehindubusinessline.com/companies/inside-tata-sons-the-rules-the-rift-and-what-happens-next/article71749777.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The Bombay High Court cleared the way for Tata Sons to hold a board meeting regarding IPO plans despite ongoing legal challenges from Tata Trusts.",
-        "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The court confirmed that Tata Sons can hold its meeting, with all decisions made therein remaining subject to the court’s final ruling.",
-        "link": "https://www.livemint.com/companies/tata-trusts-vs-tata-sons-bombay-high-court-11795785693009.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-29",
-        "text": "The board is navigating leadership continuity and the RBI-mandated listing process amidst ongoing internal tension.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-to-discuss-way-ahead-on-listing-chandra-reappointment-amid-noel-concerns/article71757401.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-29",
-        "text": "This meeting highlights the continuing organizational friction regarding the Chairmanship and the necessary public listing.",
-        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-to-tackle-controversial-listing-and-chandrasekaran-reappointment-amidst-noel-tatas-dissent/articleshow/136264239.cms",
-        "source": "Economic Times"
-       },
-       {
-        "date": "2026-11-30",
-        "text": "The Tata Sons board officially approved an IPO plan and rejected a merger proposal from Noel Tata, all while legal battles with Tata Trusts over governance persist.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-plan-rejects-noel-tatas-merger-proposal/article71762361.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-30",
-        "text": "Noel Tata is resisting the board's decision to proceed with an IPO, deepening the divide within the company's leadership.",
-        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms",
-        "source": "Economic Times"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "The news of Tata Sons' potential IPO has renewed discussions about why such holding companies are valued lower than their component businesses.",
-        "link": "https://www.thehindubusinessline.com/portfolio/big-story/holdco-discounts-indian-markets-unsolved-puzzle/article71778217.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Tata Sons has committed to a timeline for its public listing after the RBI blocked its request to remain a private entity.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "The company has confirmed it will list within six months of shareholder approval following regulatory pressure from the RBI.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "013dc380797a",
-     "title": "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report",
-     "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
+     "id": "160d0aa85115",
+     "title": "JSW raises stake in MG Motor India to 47.5%, tightens control",
+     "link": "https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html",
      "source": "mint - companies",
-     "published": "2026-12-09T13:05:47+00:00",
-     "summary": "Tata Sons plans to move forward with a public listing following a failed attempt to avoid the regulatory requirement.",
-     "explain": "The RBI acts as the financial regulator in India. By requiring Tata Sons to list, they are forcing the conglomerate to increase its transparency and accountability to public shareholders, preventing it from operating solely as a private, closed-loop holding company.",
+     "published": "2026-12-10T04:48:22+00:00",
+     "summary": "The JSW group will command 60% voting rights in the joint venture as it seeks to reduce dependence on SAIC, which accounted for nearly 70% of its purchases in FY26.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-tata-trusts-governance-dispute",
-      "title": "Tata Trusts Governance Dispute",
-      "so_far": "Tata Trusts and Tata Sons form a complex ownership structure that is central to the Tata Group's governance. Disputes over leadership and oversight are currently being managed by regulatory bodies like the Charity Commissioner, while the prospect of an IPO for Tata Sons adds pressure to clarify these structural valuations.",
-      "timeline": [
-       {
-        "date": "2026-11-27",
-        "text": "The charitable arm of Tata is pushing for greater board influence and is actively blocking a stock market listing for the group's holding company.",
-        "link": "https://www.thehindubusinessline.com/companies/inside-tata-sons-the-rules-the-rift-and-what-happens-next/article71749777.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The Bombay High Court cleared the way for Tata Sons to hold a board meeting regarding IPO plans despite ongoing legal challenges from Tata Trusts.",
-        "link": "https://www.thehindubusinessline.com/companies/bombay-high-court-declines-relief-to-tata-trusts/article71752030.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The court confirmed that Tata Sons can hold its meeting, with all decisions made therein remaining subject to the court’s final ruling.",
-        "link": "https://www.livemint.com/companies/tata-trusts-vs-tata-sons-bombay-high-court-11795785693009.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-files-caveats-after-bombay-hc-refuses-relief-to-tata-trusts-plea/article71753773.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-28",
-        "text": "Tata Sons preemptively filed caveats in the Bombay High Court and Supreme Court to block potential appeals from Tata Trusts regarding the company's upcoming board meeting and leadership appointments.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-11-29",
-        "text": "The board is navigating leadership continuity and the RBI-mandated listing process amidst ongoing internal tension.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-to-discuss-way-ahead-on-listing-chandra-reappointment-amid-noel-concerns/article71757401.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-29",
-        "text": "This meeting highlights the continuing organizational friction regarding the Chairmanship and the necessary public listing.",
-        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-to-tackle-controversial-listing-and-chandrasekaran-reappointment-amidst-noel-tatas-dissent/articleshow/136264239.cms",
-        "source": "Economic Times"
-       },
-       {
-        "date": "2026-11-30",
-        "text": "The Tata Sons board officially approved an IPO plan and rejected a merger proposal from Noel Tata, all while legal battles with Tata Trusts over governance persist.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-board-clears-ipo-plan-rejects-noel-tatas-merger-proposal/article71762361.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-30",
-        "text": "Noel Tata is resisting the board's decision to proceed with an IPO, deepening the divide within the company's leadership.",
-        "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms",
-        "source": "Economic Times"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "The news of Tata Sons' potential IPO has renewed discussions about why such holding companies are valued lower than their component businesses.",
-        "link": "https://www.thehindubusinessline.com/portfolio/big-story/holdco-discounts-indian-markets-unsolved-puzzle/article71778217.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Tata Sons has committed to a timeline for its public listing after the RBI blocked its request to remain a private entity.",
-        "link": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "The company has confirmed it will list within six months of shareholder approval following regulatory pressure from the RBI.",
-        "link": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "c1b57747bf60",
-     "title": "Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services",
-     "link": "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html",
-     "source": "mint - companies",
-     "published": "2026-12-10T00:31:13+00:00",
-     "summary": "Fintech startup Oolka has secured $45 million in funding to grow its AI-driven personal finance assistant, Dhruva.",
-     "explain": "An AI agent is a software program capable of performing tasks—like managing personal finances or recommending credit products—by processing data autonomously. Companies like Oolka use these agents to help consumers navigate complex banking products without needing a human financial advisor for every decision.",
-     "related": [
-      {
-       "date": "2026-12-08",
-       "title": "Navi raises $100 million in Series B led by Elevation, Prosus",
-       "link": "https://www.thehindubusinessline.com/companies/navi-raises-100-million-in-series-b-led-by-elevation-prosus/article71791266.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-oolka-ai-financial-services-funding",
-      "title": "Oolka AI Financial Services Funding",
-      "so_far": "Oolka is an emerging Indian fintech firm that uses artificial intelligence to provide personalized credit and financial advice. This funding round signifies continued investor interest in AI-enabled financial services in the Indian market.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Oolka raised $45 million from Bessemer Venture Partners and Prosus to scale its AI-based financial guidance platform.",
-        "link": "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "id": "dc12ba881847",
+     "title": "RBI issues draft norms for acquisition of shareholding/control in NBFCs",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-issues-draft-norms-for-acquisition-of-shareholdingcontrol-in-nbfcs/article71800904.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:44:52+00:00",
+     "summary": "The Directions seek to ensure that the person having significant shareholding in or exercising control over an NBFC is ‘fit & proper’ on a continuing basis",
+     "explain": null,
+     "related": [],
+     "story": null
     },
     {
-     "id": "e2382804b73b",
-     "title": "Beyond likes and views, e-commerce firms want creators to deliver sales",
-     "link": "https://www.livemint.com/companies/creator-affiliate-programmes-ecommerce-myntra-meesho-amazon-snapdeal-11796798730180.html",
-     "source": "mint - companies",
-     "published": "2026-12-10T00:10:49+00:00",
-     "summary": "E-commerce companies in India are increasingly shifting marketing budgets from generic brand awareness to creator-led affiliate programs. This strategy incentivizes content creators to drive direct sales rather than just views.",
-     "explain": "Affiliate programs allow companies to pay content creators a commission only when a viewer clicks a link and makes a purchase. It matters because it shifts the financial risk from the company to the creator, ensuring the company only spends money when a sale is successfully generated.",
+     "id": "8d2693ae6788",
+     "title": "Tight times",
+     "link": "https://www.thehindubusinessline.com/opinion/editorial/tight-times/article71800208.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:43:57+00:00",
+     "summary": "Fed rate hike not helpful to India’s cause",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-e-commerce-affiliate-marketing-trends",
-      "title": "E-commerce Affiliate Marketing Trends",
-      "so_far": "As India's e-commerce landscape matures, platforms are moving beyond high-cost celebrity endorsements to influencer marketing. Affiliate marketing programs allow smaller creators, especially from non-metropolitan cities, to earn revenue through sales conversions, effectively lowering the cost of customer acquisition for retailers.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Platforms are pivoting towards performance-based commissions for creators to optimize marketing ROI.",
-        "link": "https://www.livemint.com/companies/creator-affiliate-programmes-ecommerce-myntra-meesho-amazon-snapdeal-11796798730180.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "635efeef62d9",
-     "title": "A calendar quirk gives more miles with less leaves",
-     "link": "https://economictimes.indiatimes.com/nri/visit/a-calendar-quirk-gives-more-miles-with-less-leaves-bookings-across-international-domestic-getaways-surge-as-new-year-xmas-fall-on-fridays/articleshow/136602487.cms",
-     "source": "Economic Times",
-     "published": "2026-12-10T00:00:00+00:00",
-     "summary": "A calendar anomaly in 2027 is allowing employees to maximize their vacation time with fewer leave requests.",
-     "explain": "This refers to 'bridge leaves' or 'long weekends' created when public holidays fall on a Friday or Monday, or close to weekends. By taking just one or two days off in between, an employee can effectively create a much longer vacation period.",
+     "id": "d1bcf611b4c0",
+     "title": "Letters to Editor",
+     "link": "https://www.thehindubusinessline.com/opinion/letters-to-editor/article71800906.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:41:02+00:00",
+     "summary": "",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-optimizing-vacation-time",
-      "title": "Optimizing Vacation Time",
-      "so_far": "This is a recurring annual phenomenon where the specific alignment of weekends and public holidays allows for extended travel periods. Such 'calendar quirks' are frequently analyzed by travel and lifestyle media to help employees manage their limited annual leave more efficiently.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Strategic planning around the 2027 calendar is enabling workers to bridge holidays for longer travel periods.",
-        "link": "https://economictimes.indiatimes.com/nri/visit/a-calendar-quirk-gives-more-miles-with-less-leaves-bookings-across-international-domestic-getaways-surge-as-new-year-xmas-fall-on-fridays/articleshow/136602487.cms",
-        "source": "Economic Times"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "0ef61b8e434e",
-     "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-     "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-     "source": "Business News",
-     "published": "2026-12-09T23:24:09+00:00",
-     "summary": "The U.S. House of Representatives has passed legislation prohibiting the purchase of Chinese-manufactured vehicles, citing national security concerns and unfair trade practices.",
-     "explain": "The ban effectively prevents Chinese-made cars from being sold in the U.S. to ensure that the domestic auto industry is not undercut by foreign competitors that may benefit from government subsidies, and to prevent potential cybersecurity threats posed by modern connected vehicles.",
+     "id": "9bf13657ff9e",
+     "title": "1 in 4 major Indian reservoirs filled below 40% of capacity",
+     "link": "https://www.thehindubusinessline.com/economy/agri-business/1-in-4-major-indian-reservoirs-filled-below-40-of-capacity/article71800176.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:40:16+00:00",
+     "summary": "The IMD’s data showed of the 736 districts, 58% received deficient rainfall between October 1 and December 9; this is in addition to the 13% deficit in the South-West Monsoon",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-us-ban-on-chinese-vehicles",
-      "title": "US Ban on Chinese Vehicles",
-      "so_far": "The U.S. government has been increasingly protective of its domestic automotive sector, particularly regarding electric vehicles and software-reliant technology. Tensions over Chinese state subsidies and supply chain control have led to multiple trade barriers aimed at securing U.S. infrastructure and data.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The House passed a bill that would prevent Chinese vehicles from entering the U.S. market through 2042.",
-        "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-        "source": "Business News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "52936c3e0220",
-     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-     "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-     "source": "Business News",
-     "published": "2026-12-09T22:35:23+00:00",
-     "summary": "Rivian is enhancing its electric vehicle software through an integration with Anthropic’s Claude AI and is preparing for a driverless rideshare initiative.",
-     "explain": "Anthropic’s Claude is a 'Large Language Model' (LLM) similar to ChatGPT. By integrating it into a car, Rivian aims to create an AI assistant that can understand complex voice commands, control car functions, and assist drivers more naturally than traditional voice-recognition systems.",
+     "id": "effd89473e1d",
+     "title": "LPG-to-PNG drive gets boost with Railways to add 1.5 lakh homes",
+     "link": "https://www.thehindubusinessline.com/economy/lpg-to-png-drive-gets-boost-with-railways-to-add-15-lakh-homes/article71800769.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:40:11+00:00",
+     "summary": "Indian Railways has earmarked ₹200 crore for the initiative, which is spread across two phases",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-rivian-ai-and-autonomy-strategy",
-      "title": "Rivian AI and Autonomy Strategy",
-      "so_far": "Rivian, a competitor in the EV market, has been focusing heavily on its software-defined vehicle platform. This strategy involves integrating advanced AI features to improve user experience and automation, which differentiates its products from legacy automakers.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "Rivian announced an integration with Anthropic’s AI and confirmed plans for an autonomous vehicle service with Uber for 2028.",
-        "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-        "source": "Business News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "3ca0838ce6e5",
-     "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-     "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-     "source": "Business News",
-     "published": "2026-12-09T20:15:16+00:00",
-     "summary": "Proposed federal restrictions on hemp-derived THC products have created uncertainty for the legal cannabis and beverage industries in the U.S.",
-     "explain": "THC (tetrahydrocannabinol) is the psychoactive compound in cannabis. The 'hemp loophole' refers to using legal hemp to extract THC, allowing shops to sell products that produce a 'high' in states where recreational marijuana is not fully legalized. A federal ban would classify these as controlled substances, effectively ending these product lines.",
+     "id": "9e24bd93185b",
+     "title": "Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes",
+     "link": "https://www.thehindubusinessline.com/economy/gov-malhotra-at-two-rbis-policy-pendulum-swings-from-rate-cuts-to-hikes/article71800492.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:39:02+00:00",
+     "summary": "Inflation fight earns praise, forecasting draws attention",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-federal-hemp-thc-regulations",
-      "title": "Federal Hemp THC Regulations",
-      "so_far": "The hemp industry grew rapidly following the 2018 Farm Bill, which legalized hemp production. However, the surge in products containing hemp-derived THC has drawn regulatory attention due to the unclear legal status of these psychoactive components, which are often sold as 'legal' alternatives to traditional cannabis.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "The industry faces potential supply chain and product viability crises if new federal bans on hemp-derived cannabinoids are enforced.",
-        "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-        "source": "Business News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "54bd3364fb5e",
-     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-     "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-     "source": "Business News",
-     "published": "2026-12-09T19:05:14+00:00",
-     "summary": "PepsiCo is restructuring its U.S. management team and halting plans to merge the supply chain operations of its food and drink divisions.",
-     "explain": "Supply chain integration involves merging the logistics, warehousing, and distribution of two different business units (food and drinks) to cut costs. Halting this suggests that the company found the transition too disruptive to its core operations, opting for a leadership shakeup instead to refocus on growth.",
+     "id": "4ed7140acfb8",
+     "title": "Gadkari favours GM crops, calls for leveraging genetic technology",
+     "link": "https://www.thehindubusinessline.com/economy/agri-business/gadkari-favours-gm-crops-calls-for-leveraging-genetic-technology/article71800631.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:36:49+00:00",
+     "summary": "He highlighted the need to strengthen water management, agricultural research, food processing, value addition and alternative energy production",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-pepsico-india-festive-strategy",
-      "title": "PepsiCo India Festive Strategy",
-      "so_far": "PepsiCo has been navigating sluggish growth in its salty snacks segment and North American drink market. The company relies on long-term 'pouring rights' agreements—where fast-food chains exclusively sell their drinks—to ensure steady volume sales and maintain market dominance in a highly competitive sector.",
-      "timeline": [
-       {
-        "date": "2026-10-20",
-        "text": "PepsiCo India is banking on a portfolio expansion into premium and healthier snack options to boost sales during the current festive season.",
-        "link": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/pepsico-india-expects-festive-snack-sales-to-match-last-year-as-new-launches-roll-out/articleshow/135063870.cms",
-        "source": "Economic Times"
-       },
-       {
-        "date": "2026-10-20",
-        "text": "The company is specifically targeting diverse consumer segments by rolling out premium snacks and health-conscious food alternatives.",
-        "link": "https://www.thehindubusinessline.com/companies/pepsico-india-expects-steady-festive-snack-sales-driven-by-new-launches/article71603620.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-10-23",
-        "text": "PepsiCo is maintaining key fast-food partnerships despite recent struggles in its core North American beverage and snacks business.",
-        "link": "https://www.livemint.com/companies/pepsi-renews-taco-bell-partnership-days-after-kfc-switches-to-coca-cola-in-us-how-the-two-have-been-linked-for-decades-11792756197109.html",
-        "source": "mint - companies"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "PepsiCo is reversing structural changes in its U.S. supply chain to stabilize its turnaround efforts.",
-        "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-        "source": "Business News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "9bafcc97a7f4",
-     "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
-     "link": "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html",
-     "source": "mint - companies",
-     "published": "2026-12-09T18:36:27+00:00",
-     "summary": "Apollo Global Management’s CEO has raised concerns regarding the sustainability of the current AI ecosystem, particularly if Nvidia’s dominance faces challenges.",
-     "explain": "The 'AI ecosystem' relies on specialized chips for training models. If Nvidia were to falter, companies would struggle to find adequate hardware to continue developing or running their AI services, leading to a potential stall in the growth of the broader tech sector.",
+     "id": "4022cab4b63e",
+     "title": "BroCode maker IndoBevs eyes 40-plus international markets by 2030",
+     "link": "https://www.thehindubusinessline.com/companies/brocode-maker-indobevs-eyes-40-plus-international-markets-by-2030/article71800609.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T15:35:29+00:00",
+     "summary": "The company is also prioritising profitable growth; in FY26, its EBITDA grew 61% against revenue growth of 28.5%, and it wants to widen the gap between the two",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "business-nvidia-dependency-and-ai-risks",
-      "title": "Nvidia Dependency and AI Risks",
-      "so_far": "Nvidia is the primary provider of the advanced graphical processing units (GPUs) required to train large AI models. The tech industry's massive investment in AI is currently built on the assumption of a continuous supply of high-end computing hardware, making the sector vulnerable to fluctuations in the semiconductor supply chain.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "Apollo CEO warned of systemic risks to AI if major chip suppliers like Nvidia experience a market setback.",
-        "link": "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html",
-        "source": "mint - companies"
-       }
-      ]
-     }
+     "story": null
     }
    ]
   },
@@ -2138,488 +1317,121 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "09162502df55",
-     "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
-     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
+     "id": "7c9b2077d48d",
+     "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
+     "link": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html",
+     "source": "mint - markets",
+     "published": "2026-12-10T15:40:45+00:00",
+     "summary": "Best Tata stock to buy: Tata Group stocks will remain in focus on Friday, December 11, ahead of the deadline for Tata Sons to submit its listing plan to the Reserve Bank of India (RBI).",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "80340d891e33",
+     "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
      "source": "Markets-Economic Times",
-     "published": "2026-12-10T00:45:26+00:00",
-     "summary": "Nvidia stock rose following the filing of a delayed quarterly report and the announcement that CEO Jensen Huang's salary has been reduced to $1 per year. The company is working to resolve internal financial control issues that previously caused the reporting delay.",
-     "explain": "A quarterly report is a mandatory document that public companies must file to inform investors about their financial health. When a company delays this, it often signals internal management problems, which scares investors. Reducing a CEO's salary to $1 is a symbolic move often used to demonstrate accountability and align the leader's interests with shareholders during difficult periods.",
+     "published": "2026-12-10T15:26:02+00:00",
+     "summary": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "dcbc97b1a198",
+     "title": "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
+     "link": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html",
+     "source": "mint - markets",
+     "published": "2026-12-10T15:21:02+00:00",
+     "summary": "Sebi has proposed replacing the existing framework under the Credit Rating Agencies Regulations with a standalone regulatory regime for ESG rating providers",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "2da02cf9f3e1",
+     "title": "Zee Entertainment shares in focus tom after Zee5's big Magnite deal: What investors should know; check stock returns",
+     "link": "https://www.livemint.com/market/stock-market-news/zee-entertainment-shares-in-focus-tom-after-zee5s-big-magnite-deal-what-investors-should-know-check-stock-returns-11796911526247.html",
+     "source": "mint - markets",
+     "published": "2026-12-10T14:35:27+00:00",
+     "summary": "Shares of Zee Entertainment Enterprises (ZEEL) will remain in focus on Friday, December 11, after its digital streaming platform, ZEE5, announced a strategic partnership with Magnite",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "3b42571b6f5e",
+     "title": "Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders?",
+     "link": "https://www.livemint.com/market/stock-market-news/why-reliance-industries-shares-plunged-3-64-800-crore-wiped-out-in-a-day-what-s-next-for-ril-shareholders-11796908211121.html",
+     "source": "mint - markets",
+     "published": "2026-12-10T13:53:24+00:00",
+     "summary": "Reliance Industries shares are witnessing selling pressure amid a combination of global macroeconomic concerns and company-specific factors.",
+     "explain": null,
      "related": [
       {
-       "date": "2026-11-13",
-       "title": "NVIDIA stock crash: Why did AMD, Broadcom shares rise up to 5% after Jensen Huang's exit? Experts' views",
-       "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-crash-why-did-amd-broadcom-shares-rise-up-to-5-after-jensen-huangs-exit-experts-views-11794530850114.html",
+       "date": "2026-10-31",
+       "title": "Mukesh Ambani stocks: Reliance Industries vs Jio Platforms shares compared - RIL or JPL? What to buy? Experts' views",
+       "link": "https://www.livemint.com/market/stock-market-news/mukesh-ambani-stocks-reliance-industries-vs-jio-platforms-shares-compared-ril-or-jpl-what-to-buy-experts-views-11793435085388.html",
        "source": "mint - markets"
       }
      ],
-     "story": {
-      "id": "markets-nvidia-financial-oversight-and-leadershi",
-      "title": "Nvidia Financial Oversight and Leadership",
-      "so_far": "Nvidia, a primary leader in the global AI hardware market, faced recent scrutiny due to internal financial control lapses. These issues resulted in a delay of its quarterly filings, causing investor uncertainty. The company is currently navigating these governance challenges while maintaining its status as a critical supplier for global AI infrastructure.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Nvidia has finally filed its delayed earnings report and moved to adjust executive compensation following governance concerns.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "4874f5bf9487",
-     "title": "Stock recommendations for 10 December from MarketSmith India",
-     "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T00:30:55+00:00",
-     "summary": "MarketSmith India has released a list of stock recommendations for December 10, aimed at providing investors with technical and fundamental analysis to guide their trading decisions.",
-     "explain": "Stock recommendations are suggestions provided by financial analysts regarding which stocks to buy, hold, or sell. These are often based on technical analysis, which looks at price patterns and trading volume, rather than just the long-term growth potential of a business.",
-     "related": [
-      {
-       "date": "2026-11-22",
-       "title": "Stock recommendations for 23 November from MarketSmith India",
-       "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-23-november-from-marketsmith-india-11795351438248.html",
-       "source": "mint - markets"
-      }
-     ],
-     "story": {
-      "id": "markets-indian-market-technical-recommendations",
-      "title": "Indian Market Technical Recommendations",
-      "so_far": "Technical analysis is the study of price charts and volume data to forecast future moves, distinct from evaluating a company's business health. Foreign Institutional Investors (FIIs) are large global funds whose buying or selling can move the entire Indian market.",
-      "timeline": [
-       {
-        "date": "2026-11-16",
-        "text": "MarketSmith India has issued fresh stock picks based on their performance screening criteria.",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-16-november-from-marketsmith-india-11794745234974.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-17",
-        "text": "New investment insights and stock picks have been provided by MarketSmith India for today's trading session.",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-17-november-from-marketsmith-india-11794834560676.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-19",
-        "text": "New stock recommendations were issued for November 19, focusing on technical analysis strategies for traders.",
-        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-19-november-11795049041614.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-29",
-        "text": "Market participants are being advised to watch the 25,800–26,000 zone as a critical support level for the current Nifty rally.",
-        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-01",
-        "text": "Experts recommend buying Signature Global, Castrol India, GE Shipping, and Piramal Pharma based on positive technical indicators.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "New price targets and stop-loss levels have been set for Jio Platforms, Infosys, and NTPC amid a broader market downturn.",
-        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "New stock picks have been provided based on current price action and technical analysis charts.",
-        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-4-december-11796344975311.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Market experts are warning investors to exercise caution and avoid aggressive buying due to a bearish bias in the current market.",
-        "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-05",
-        "text": "Technical indicators suggest improved investor sentiment due to recent value-picking activity in large-cap stocks.",
-        "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Analyst Ganesh Dongre provided specific stock recommendations for Havells India, DLF, and HDFC Bank, citing a positive market trend.",
-        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Kkunal Parar of Choice Broking released new buy recommendations based on technical analysis for the Indian market.",
-        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-10",
-        "text": "MarketSmith India updated its list of stock recommendations on December 10.",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "68400a6f9565",
-     "title": "Three smallcap stocks with order books greater than their market cap",
-     "link": "https://www.livemint.com/market/stock-market-news/small-cap-stocks-knr-constructions-power-mech-projects-welspun-enterprises-share-price-11796821527902.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T00:30:50+00:00",
-     "summary": "Three small-cap infrastructure firms in India have reported order books that exceed their current total market capitalization.",
-     "explain": "Market capitalization (market cap) is the total value of all a company's shares. When a company has more work signed up (the order book) than its total market value, analysts often view it as 'undervalued' because the work already in the pipeline could potentially generate massive revenue compared to what the company is currently priced at.",
+     "id": "b597def371ec",
+     "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-10T13:34:35+00:00",
+     "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leaders",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-small-cap-infrastructure-order-book-anal",
-      "title": "Small-cap Infrastructure Order Book Analysis",
-      "so_far": "In the infrastructure sector, companies often sign long-term contracts for construction or engineering projects. An 'order book' represents the total value of these signed, uncompleted contracts. When an order book is significantly larger than a company's market cap, it indicates high future revenue potential relative to its current valuation, which can be an attractive signal for investors.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Three specific small-cap companies have revealed they hold order books larger than their stock market value.",
-        "link": "https://www.livemint.com/market/stock-market-news/small-cap-stocks-knr-constructions-power-mech-projects-welspun-enterprises-share-price-11796821527902.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "79727b3039d1",
-     "title": "India Inc's profits outrun GDP growth, but now face headwinds",
-     "link": "https://www.livemint.com/market/stock-market-news/india-inc-profit-vs-gdp-growth-market-cap-11796808246168.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T00:30:30+00:00",
-     "summary": "While Indian corporate profits have tracked GDP growth due to cost efficiencies and lower debt, rising costs and uneven consumer demand are creating new challenges.",
-     "explain": "Headwinds are economic conditions that make it difficult for a company to grow or stay profitable. For Indian corporations, this currently includes higher operational expenses and fluctuating demand from customers, which may make it harder for them to maintain the record profit growth seen previously.",
-     "related": [],
-     "story": {
-      "id": "markets-india-inc-earnings-outlook",
-      "title": "India Inc Earnings Outlook",
-      "so_far": "Over the past few years, Indian companies have focused on reducing debt and tightening internal costs to boost margins. This strategy allowed many firms to grow profits in line with India's broader economic (GDP) growth. However, this model is now being tested by external factors like inflation and changing consumer behavior.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Indian corporate performance is shifting from a period of high efficiency to one facing macroeconomic headwinds.",
-        "link": "https://www.livemint.com/market/stock-market-news/india-inc-profit-vs-gdp-growth-market-cap-11796808246168.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "89c9c8a7d79e",
-     "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
-     "link": "https://www.livemint.com/market/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending-11796861861142.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T00:17:40+00:00",
-     "summary": "Japanese defense stocks are expected to see renewed growth in 2027 as Prime Minister Sanae Takaichi shifts toward increased military spending.",
-     "explain": "Defense stocks represent companies that manufacture weapons, aircraft, and surveillance technology. When a government increases its military budget, these companies receive more orders, which improves their earnings potential. Investors watch these developments to identify sectors expected to benefit from government spending priorities.",
-     "related": [],
-     "story": {
-      "id": "markets-japanese-defense-market-outlook",
-      "title": "Japanese Defense Market Outlook",
-      "so_far": "Defense spending is highly sensitive to government policy and geopolitical climate. In Japan, defense stocks are specifically influenced by the national budget and military procurement plans. Changes in leadership and security strategy often lead to re-evaluations of the sector by international and domestic investors.",
-      "timeline": [
-       {
-        "date": "2026-12-10",
-        "text": "Anticipated policy changes under Prime Minister Takaichi suggest a boost for Japanese defense manufacturers starting in 2027.",
-        "link": "https://www.livemint.com/market/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending-11796861861142.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f78868f9388f",
-     "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-     "link": "https://www.livemint.com/market/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes-11796860560199.html",
-     "source": "mint - markets",
-     "published": "2026-12-09T23:55:59+00:00",
-     "summary": "Gold prices remained stable as investors weighed signals from the US Federal Reserve regarding future interest rates against Treasury bond yield shifts.",
-     "explain": "Gold is often seen as a hedge against inflation. When interest rates rise, Treasury bonds (debt issued by the government) become more attractive because they pay interest, while gold pays nothing, which usually causes gold prices to fall. A retreat in Treasury yields makes gold more appealing to investors by comparison.",
-     "related": [],
-     "story": {
-      "id": "markets-global-currency-market-trends",
-      "title": "Global Currency Market Trends",
-      "so_far": "The value of currencies like the yuan is influenced by national economic health and global trade sentiment. When investors lose 'risk appetite,' they often sell assets in emerging markets or currencies considered riskier and move capital into the US dollar, which is viewed as a safer, more stable store of value.",
-      "timeline": [
-       {
-        "date": "2026-11-19",
-        "text": "Gold prices rose 0.6% as investors weigh the likelihood of a 25-basis-point US interest rate hike in December.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-recovers-from-one-year-low-as-markets-assess-fed-rate-outlook/articleshow/135975129.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-11-19",
-        "text": "FOMC minutes indicate a stronger consensus for interest rate hikes than previously suggested by recent votes, pushing markets to price in a December increase.",
-        "link": "https://cointelegraph.com/markets/fed-officials-saw-october-rate-hold-as-close-call-minutes-show?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-19",
-        "text": "The offshore Chinese yuan hit a one-month low as investors seek the safety of the US dollar.",
-        "link": "https://www.livemint.com/market/offshore-chinese-yuan-drops-to-weakest-level-in-over-a-month-11795114293193.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-21",
-        "text": "The dollar index dipped to 103.86 as investor confidence wavered, while Bitcoin experienced a parallel decline below $60,000.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-weaker-as-fed-fueled-rally-stalls-lower-us-yields-help-yen/articleshow/136045620.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-11-26",
-        "text": "Gold is declining as anticipation of a 'hawkish' Fed policy increases the appeal of the US dollar.",
-        "link": "https://www.livemint.com/market/gold-drifts-lower-as-fed-rate-hike-fears-loom-11795720313647.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The dollar index hit a 22-month high this week, supported by speculation regarding Federal Reserve interest rate hikes.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-lingers-near-22-month-peak-as-ai-worries-simmer/articleshow/136207046.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-11-27",
-        "text": "The Canadian dollar is holding gains due to market bets on an upcoming interest rate increase.",
-        "link": "https://www.livemint.com/market/canadian-dollar-holds-on-to-weekly-gain-as-investors-bet-on-december-rate-hike-11795807102867.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-01",
-        "text": "Gold continues to trade lower due to the strengthening US dollar.",
-        "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "Gold prices are facing downward pressure as a stronger US dollar attracts investors, diverting capital away from non-yielding assets.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Emerging market investors are bucking the traditional trend of fleeing to the US dollar despite expectations of tightening US monetary policy.",
-        "link": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The Indian rupee has strengthened to a one-week high, supported by robust foreign institutional inflows into local stocks.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Gold prices are being supported by a decline in Treasury yields even as the Federal Reserve maintains a cautious stance on interest rates.",
-        "link": "https://www.livemint.com/market/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes-11796860560199.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "8361241bd80b",
-     "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
-     "link": "https://www.livemint.com/market/chinas-biggest-credit-selloff-in-years-sparks-contagion-fears-11796858529408.html",
-     "source": "mint - markets",
-     "published": "2026-12-09T23:22:09+00:00",
-     "summary": "China is experiencing a significant credit sell-off, leading to concerns about the stability of state-backed firms and the potential for regional financial contagion.",
-     "explain": "A credit sell-off happens when investors lose confidence in the ability of borrowers to pay back their debt. Contagion is the term used for the 'domino effect' where a crisis in one company or sector spreads to others, damaging the broader financial market because everything is interconnected.",
-     "related": [],
-     "story": {
-      "id": "markets-china-credit-market-stress",
-      "title": "China Credit Market Stress",
-      "so_far": "China's credit market has historically relied on the assumption that state-owned or state-backed companies would be bailed out by local governments if they ran into financial trouble. Recent stress in this sector suggests that these safeguards may be weakening, raising concerns about defaults spreading across the Chinese financial system.",
-      "timeline": [
-       {
-        "date": "2026-12-09",
-        "text": "Investors are worried about the systemic risk of state-backed companies defaulting as local government support becomes uncertain.",
-        "link": "https://www.livemint.com/market/chinas-biggest-credit-selloff-in-years-sparks-contagion-fears-11796858529408.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "39b4ab28736b",
-     "title": "Broadridge pilots stock tokenization for employee shareholders",
-     "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-09T23:10:25+00:00",
-     "summary": "Broadridge Financial Solutions is testing a platform to allow employees and shareholders to hold their stock as digital tokens on a blockchain.",
-     "explain": "Tokenization involves turning ownership of an asset, like a company share, into a digital 'token' on a blockchain. This is designed to make trading and tracking ownership faster and more transparent, but it is under heavy scrutiny by regulators who worry that these systems might bypass traditional security laws meant to protect investors.",
-     "related": [],
-     "story": {
-      "id": "markets-opposition-to-okx-ice-tokenized-stock-pl",
-      "title": "Opposition to OKX-ICE Tokenized Stock Platform",
-      "so_far": "Tokenized stocks are blockchain tokens representing ownership of real shares, often operating in a regulatory gray area. Regulators like the SEC (Securities and Exchange Commission) are tasked with deciding whether these fall under existing securities laws, which would require strict oversight to prevent fraud and market manipulation.",
-      "timeline": [
-       {
-        "date": "2026-10-20",
-        "text": "Roughly 25% of the companies included in the platform's proposal are moving to opt-out of the service.",
-        "link": "https://cointelegraph.com/news/alphabet-microsoft-goldman-object-okx-ice-tokenized-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-10-20",
-        "text": "Goldman Sachs has joined the growing list of major firms seeking to block the platform from using their equities.",
-        "link": "https://www.coindesk.com/business/2026/10/19/microsoft-alphabet-and-goldman-sachs-join-objections-to-okx-ice-tokenized-stock-trading",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-10-26",
-        "text": "Securitize's tokenized stock value halved to $208.6 million as the broader tokenized equities market reached $3.3 billion.",
-        "link": "https://cointelegraph.com/markets/securitizes-tokenized-stock-circle-lead?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-11-11",
-        "text": "Kraken is scaling its tokenized stock offerings by adding hundreds of new global equities.",
-        "link": "https://www.coindesk.com/business/2026/11/11/kraken-s-xstocks-adds-200-uk-and-eu-shares-as-its-assets-top-usd1-1-billion",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-11-19",
-        "text": "A potential future SEC official advocates for a full regulatory rule-making process for tokenized assets.",
-        "link": "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "The UK regulator has set a clear timeline for providing official guidance on the legal status of tokenized assets.",
-        "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The SEC's investigation into illicit trading practices has broadened, naming additional broker-dealers and individual actors involved in market manipulation.",
-        "link": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Broadridge has begun a pilot program for stock tokenization to simplify shareholding processes.",
-        "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "story": null
     },
     {
      "id": "78f7a83e386d",
      "title": "Here’s what happened in crypto today",
      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph.com News",
-     "published": "2026-12-09T22:26:52+00:00",
-     "summary": "General market update regarding trends in Bitcoin, blockchain, and Web3 regulation.",
-     "explain": "Blockchain is the underlying technology of cryptocurrencies—a digital ledger that records transactions across many computers. Web3 refers to the vision of a decentralized internet built on these blockchain technologies.",
+     "published": "2026-12-10T13:30:36+00:00",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-daily-crypto-market-trends",
-      "title": "Daily Crypto Market Trends",
-      "so_far": "The cryptocurrency sector involves digital assets that operate on decentralized blockchain ledgers. It is currently defined by a tension between institutional adoption and evolving global regulatory frameworks that seek to classify tokens as securities or commodities.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "The crypto market remains active with ongoing monitoring of price volatility and regulatory updates.",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "dcea8825f808",
-     "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-     "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-09T22:23:37+00:00",
-     "summary": "Federal Reserve officials are maintaining a firm stance on monetary policy despite signs of easing inflation, while Bitcoin prices show signs of recovery.",
-     "explain": "A 'hawkish' stance from the Fed means they are focused on keeping interest rates high to fight inflation. When the Fed signals they are still concerned about inflation, it usually pushes the value of the US dollar up and can make speculative assets like Bitcoin more volatile. Investors look to these statements to gauge when the Fed might stop raising rates.",
+     "id": "c997399c7538",
+     "title": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
+     "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html",
+     "source": "mint - markets",
+     "published": "2026-12-10T13:28:31+00:00",
+     "summary": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-bitcoin-long-term-market-outlook",
-      "title": "Bitcoin Long-term Market Outlook",
-      "so_far": "Bitcoin is a decentralized digital currency often referred to as 'digital gold' due to its fixed supply. Investors debate its role in portfolios, with proponents citing its potential for high growth and detractors pointing to its extreme price volatility and lack of intrinsic industrial value.",
-      "timeline": [
-       {
-        "date": "2026-12-04",
-        "text": "The decline in Bitcoin's price has been exacerbated by concerns over how future computing power might impact the security of digital assets.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "Bitcoin is showing signs of resilience against stock market movements, despite broader tech sector weakness.",
-        "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "New testing is surfacing that suggests the Bitcoin network could handle security upgrades without significant performance degradation.",
-        "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Bitcoin hit its lowest level since January 2024 following a 22% plunge linked to emerging AI-related concerns.",
-        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin ETFs faced significant outflows as investor sentiment soured over potential cybersecurity vulnerabilities.",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Corporate Bitcoin treasury strategies are diverging, with some firms buying more while others sell to manage debt.",
-        "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Bitcoin prices are fluctuating as the market balances institutional ETF demand against macro-economic uncertainty and security fears.",
-        "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Major financial institutions are backing development efforts to update Bitcoin's security for a post-quantum world.",
-        "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Industry figures are calling for urgent, coordinated action to harden Bitcoin security against emerging technological threats.",
-        "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "Bitcoin prices saw a slight recovery after AI developer Anthropic moved to prevent its models from being used to compromise cryptography.",
-        "link": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "New US Labor Department rules clarify how 401(k) fiduciaries must evaluate digital assets for inclusion in retirement portfolios.",
-        "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Bitcoin is recovering amid mixed economic signals from the US Federal Reserve regarding interest rates and inflation.",
-        "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
+     "story": null
+    },
+    {
+     "id": "003d250efbf9",
+     "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+     "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph.com News",
+     "published": "2026-12-10T13:20:33+00:00",
+     "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "62f8438a8fd1",
+     "title": "Dow plunges 850 pts, S&amp;P falls 1% after Fed signals more aggressive stance on rates: Stock Market Live Update",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-10T13:19:09+00:00",
+     "summary": "",
+     "explain": null,
+     "related": [],
+     "story": null
     }
    ]
   }
