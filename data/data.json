@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T15:47:32.776079+00:00",
- "prices_generated": "2026-12-10T23:42:42.123556+00:00",
+ "generated": "2026-12-11T03:42:36.641580+00:00",
+ "prices_generated": "2026-12-11T03:42:36.641580+00:00",
  "ai": "gemini",
- "pulse": null,
+ "pulse": "Indian markets edged lower today, likely as investors took a cautious approach following a broad selloff in global equities. US markets saw a sharp decline led by a selloff in major AI and technology stocks, which likely soured risk appetite worldwide. Additionally, cryptocurrencies and precious metals experienced significant drops, possibly due to shifting expectations around Federal Reserve interest rate policy and investors moving away from volatile assets.",
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -55,10 +55,10 @@
   "^NSEI": {
    "symbol": "^NSEI",
    "name": "Nifty 50",
-   "price": 25963.3496,
-   "change": 28.0,
-   "pct": 0.11,
-   "pct_1m": 2.8,
+   "price": 25590.3496,
+   "change": -129.0996,
+   "pct": -0.5,
+   "pct_1m": 1.33,
    "spark": [
     25255.0508,
     25299.3496,
@@ -79,17 +79,19 @@
     25698.9004,
     25921.1992,
     25935.3496,
-    25963.3496
+    25963.3496,
+    25719.4492,
+    25590.3496
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
-   "price": 84512.4531,
-   "change": 105.5156,
-   "pct": 0.13,
-   "pct_1m": 3.22,
+   "price": 83839.7734,
+   "change": -672.6797,
+   "pct": -0.8,
+   "pct_1m": 2.39,
    "spark": [
     81879.3984,
     81911.0078,
@@ -110,17 +112,18 @@
     83796.9375,
     84478.1328,
     84406.9375,
-    84512.4531
+    84512.4531,
+    83839.7734
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-10"
   },
   "^NSEBANK": {
    "symbol": "^NSEBANK",
    "name": "Bank Nifty",
-   "price": 64295.9492,
-   "change": 140.3008,
-   "pct": 0.22,
-   "pct_1m": 5.76,
+   "price": 63536.3516,
+   "change": -333.1992,
+   "pct": -0.52,
+   "pct_1m": 4.51,
    "spark": [
     60792.3984,
     61518.5,
@@ -141,9 +144,11 @@
     64118.75,
     64265.6016,
     64155.6484,
-    64295.9492
+    64295.9492,
+    63869.5508,
+    63536.3516
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "^GSPC": {
    "symbol": "^GSPC",
@@ -244,12 +249,11 @@
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 47024.4688,
-   "change": -3395.6602,
-   "pct": -6.73,
-   "pct_1m": -36.21,
+   "price": 46625.0391,
+   "change": -3795.0898,
+   "pct": -7.53,
+   "pct_1m": -36.96,
    "spark": [
-    73720.1172,
     73964.4688,
     71342.9688,
     68249.2734,
@@ -279,19 +283,18 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    47024.4688
+    46625.0391
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1448.6,
-   "change": -61.0072,
-   "pct": -4.04,
-   "pct_1m": -29.34,
+   "price": 1448.25,
+   "change": -61.3572,
+   "pct": -4.06,
+   "pct_1m": -29.56,
    "spark": [
-    2050.1809,
     2055.8762,
     2016.8297,
     1927.5889,
@@ -321,19 +324,18 @@
     1442.1001,
     1428.8314,
     1509.6072,
-    1448.6
+    1448.25
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 57.94,
-   "change": -4.4441,
-   "pct": -7.12,
-   "pct_1m": -30.41,
+   "price": 57.84,
+   "change": -4.5441,
+   "pct": -7.28,
+   "pct_1m": -30.58,
    "spark": [
-    83.2603,
     83.3211,
     81.6607,
     78.0961,
@@ -363,19 +365,18 @@
     59.2481,
     59.6503,
     62.3841,
-    57.94
+    57.84
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
    "name": "USD/INR",
-   "price": 92.657,
-   "change": 0.1147,
-   "pct": 0.12,
-   "pct_1m": -1.37,
+   "price": 92.75,
+   "change": 0.2524,
+   "pct": 0.27,
+   "pct_1m": -1.25,
    "spark": [
-    93.9468,
     93.925,
     93.6984,
     94.0338,
@@ -397,19 +398,19 @@
     92.973,
     92.7273,
     92.5423,
-    92.657
+    92.4976,
+    92.75
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 99.7681,
-   "change": -0.6959,
-   "pct": -0.69,
-   "pct_1m": -5.28,
+   "price": 99.8825,
+   "change": -0.7765,
+   "pct": -0.77,
+   "pct_1m": -4.71,
    "spark": [
-    105.331,
     104.825,
     103.875,
     103.849,
@@ -431,19 +432,19 @@
     100.604,
     100.729,
     100.464,
-    99.7681
+    100.659,
+    99.8825
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0768,
-   "change": -0.0098,
-   "pct": -0.9,
-   "pct_1m": -4.05,
+   "price": 1.0772,
+   "change": -0.012,
+   "pct": -1.1,
+   "pct_1m": -3.55,
    "spark": [
-    1.1222,
     1.1169,
     1.1095,
     1.105,
@@ -465,19 +466,19 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0768
+    1.0892,
+    1.0772
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "GBPINR=X": {
    "symbol": "GBPINR=X",
    "name": "GBP/INR",
-   "price": 119.6256,
-   "change": -0.8112,
-   "pct": -0.67,
-   "pct_1m": -5.24,
+   "price": 119.6753,
+   "change": -0.9803,
+   "pct": -0.81,
+   "pct_1m": -3.66,
    "spark": [
-    126.2385,
     124.2259,
     124.4102,
     124.4156,
@@ -499,17 +500,18 @@
     120.5929,
     120.5109,
     120.4368,
-    119.6256
+    120.6556,
+    119.6753
    ],
-   "asof": "2026-12-10"
+   "asof": "2026-12-11"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3701.3,
-   "change": -100.5,
-   "pct": -2.64,
-   "pct_1m": -8.16,
+   "price": 3676.0,
+   "change": -125.8,
+   "pct": -3.31,
+   "pct_1m": -8.79,
    "spark": [
     4030.2,
     4000.5,
@@ -532,17 +534,17 @@
     3784.8,
     3797.1001,
     3801.8,
-    3701.3
+    3676.0
    ],
    "asof": "2026-12-10"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 43.145,
-   "change": -2.322,
-   "pct": -5.11,
-   "pct_1m": -15.57,
+   "price": 42.855,
+   "change": -2.612,
+   "pct": -5.74,
+   "pct_1m": -16.14,
    "spark": [
     51.101,
     51.881,
@@ -565,17 +567,17 @@
     44.634,
     44.924,
     45.467,
-    43.145
+    42.855
    ],
    "asof": "2026-12-10"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 81.19,
-   "change": -0.82,
-   "pct": -1.0,
-   "pct_1m": -5.64,
+   "price": 80.23,
+   "change": -1.78,
+   "pct": -2.17,
+   "pct_1m": -6.75,
    "spark": [
     86.04,
     86.53,
@@ -598,17 +600,17 @@
     81.59,
     82.29,
     82.01,
-    81.19
+    80.23
    ],
    "asof": "2026-12-10"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 89.53,
-   "change": -0.17,
-   "pct": -0.19,
-   "pct_1m": -2.14,
+   "price": 88.48,
+   "change": -1.22,
+   "pct": -1.36,
+   "pct_1m": -3.29,
    "spark": [
     91.49,
     92.76,
@@ -631,17 +633,17 @@
     89.89,
     90.75,
     89.7,
-    89.53
+    88.48
    ],
    "asof": "2026-12-10"
   },
   "RELIANCE.NS": {
    "symbol": "RELIANCE.NS",
    "name": "Reliance",
-   "price": 1324.9,
-   "change": -2.2,
-   "pct": -0.17,
-   "pct_1m": -0.79,
+   "price": 1278.8,
+   "change": 0.0,
+   "pct": 0.0,
+   "pct_1m": -4.24,
    "spark": [
     1335.4,
     1339.7,
@@ -662,17 +664,19 @@
     1341.6,
     1339.0,
     1327.1,
-    1324.9
+    1324.9,
+    1278.8,
+    1278.8
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "TCS.NS": {
    "symbol": "TCS.NS",
    "name": "TCS",
-   "price": 2693.0,
-   "change": 25.8999,
-   "pct": 0.97,
-   "pct_1m": 8.94,
+   "price": 2670.1001,
+   "change": 0.0,
+   "pct": 0.0,
+   "pct_1m": 8.01,
    "spark": [
     2472.1001,
     2442.3999,
@@ -693,17 +697,19 @@
     2546.0,
     2664.6001,
     2667.1001,
-    2693.0
+    2693.0,
+    2670.1001,
+    2670.1001
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "HDFCBANK.NS": {
    "symbol": "HDFCBANK.NS",
    "name": "HDFC Bank",
-   "price": 866.5,
-   "change": -4.4,
-   "pct": -0.51,
-   "pct_1m": 7.43,
+   "price": 854.0,
+   "change": 0.0,
+   "pct": 0.0,
+   "pct_1m": 5.88,
    "spark": [
     806.6,
     812.3,
@@ -724,17 +730,19 @@
     862.1,
     869.0,
     870.9,
-    866.5
+    866.5,
+    854.0,
+    854.0
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "INFY.NS": {
    "symbol": "INFY.NS",
    "name": "Infosys",
-   "price": 1252.8,
-   "change": 23.9,
-   "pct": 1.94,
-   "pct_1m": 8.47,
+   "price": 1228.0,
+   "change": 0.0,
+   "pct": 0.0,
+   "pct_1m": 6.32,
    "spark": [
     1155.0,
     1151.2,
@@ -755,9 +763,11 @@
     1171.3,
     1221.9,
     1228.9,
-    1252.8
+    1252.8,
+    1228.0,
+    1228.0
    ],
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "AAPL": {
    "symbol": "AAPL",
@@ -794,12 +804,11 @@
   "NVDA": {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 128.1999,
-   "change": -4.6201,
-   "pct": -3.48,
-   "pct_1m": -23.97,
+   "price": 125.57,
+   "change": -7.25,
+   "pct": -5.46,
+   "pct_1m": -27.61,
    "spark": [
-    168.6205,
     173.4528,
     165.9248,
     162.5901,
@@ -820,7 +829,7 @@
     130.87,
     129.86,
     132.82,
-    128.1999
+    125.57
    ],
    "asof": "2026-12-10"
   },
@@ -946,121 +955,265 @@
    "label": "India",
    "articles": [
     {
-     "id": "d497efdb7d28",
-     "title": "Keralam govt. gives in-principle nod to ‘floor level’ in plan devolution",
-     "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-gives-in-principle-nod-to-floor-level-in-plan-devolution/article71800667.ece",
+     "id": "050ef94eb16c",
+     "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
+     "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:34:51+00:00",
-     "summary": "The commission’s Supplementary Report for the 2026-27 fiscal handed over to the Governor in June had recommended that the Development Fund should be equal to or above 11% of the net State’s own tax revenue (SOTR)",
-     "explain": null,
+     "published": "2026-12-11T01:58:04+00:00",
+     "summary": "The Maharashtra Assembly has passed a bill that classifies organized paper leaks in competitive exams as a serious crime, punishable by up to 10 years in prison and a ₹10 crore fine.",
+     "explain": "A 'paper leak' occurs when exam questions are accessed and distributed illegally before the test, allowing some candidates to cheat. This bill aims to curb this by treating it as 'organized crime,' which carries much harsher penalties than standard fraud. It matters because it protects the integrity of exams that determine thousands of careers each year.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-maharashtra-anti-exam-leak-legislation",
+      "title": "Maharashtra Anti-Exam Leak Legislation",
+      "so_far": "Competitive examinations in India often face threats from organized rackets that steal or leak question papers, undermining the fairness of the recruitment process for lakhs of students. Various states have been exploring stricter punitive measures to address this systemic issue and restore public trust in government-run entrance tests.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "The assembly officially passed the bill, elevating leaks to the status of organized crime.",
+        "link": "https://www.ndtv.com/india-news/maharashtra-assembly-passes-anti-paper-leak-bill-12447298#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Maharashtra Assembly has passed a bill that classifies organized paper leaks in competitive exams as a serious crime, punishable by up to 10 years in prison and a ₹10 crore fine.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     },
     {
-     "id": "a2df68cdec26",
-     "title": "Nadakkavu overbridge inauguration turns controversial over Pisharody’s missing name",
-     "link": "https://www.thehindu.com/news/national/kerala/nadakkavu-overbridge-inauguration-turns-controversial-over-pisharodys-missing-name/article71800751.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:34:27+00:00",
-     "summary": "",
-     "explain": null,
+     "id": "8337e85255e9",
+     "title": "Maharashtra Assembly Passes Anti-Paper Leak Bill",
+     "link": "https://www.ndtv.com/india-news/maharashtra-assembly-passes-anti-paper-leak-bill-12447298#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-10T19:07:05+00:00",
+     "summary": "The Maharashtra Assembly has passed a bill that classifies organized paper leaks in competitive exams as a serious crime, punishable by up to 10 years in prison and a ₹10 crore fine.",
+     "explain": "A 'paper leak' occurs when exam questions are accessed and distributed illegally before the test, allowing some candidates to cheat. This bill aims to curb this by treating it as 'organized crime,' which carries much harsher penalties than standard fraud. It matters because it protects the integrity of exams that determine thousands of careers each year.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-maharashtra-anti-exam-leak-legislation",
+      "title": "Maharashtra Anti-Exam Leak Legislation",
+      "so_far": "Competitive examinations in India often face threats from organized rackets that steal or leak question papers, undermining the fairness of the recruitment process for lakhs of students. Various states have been exploring stricter punitive measures to address this systemic issue and restore public trust in government-run entrance tests.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "The assembly officially passed the bill, elevating leaks to the status of organized crime.",
+        "link": "https://www.ndtv.com/india-news/maharashtra-assembly-passes-anti-paper-leak-bill-12447298#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Maharashtra Assembly has passed a bill that classifies organized paper leaks in competitive exams as a serious crime, punishable by up to 10 years in prison and a ₹10 crore fine.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     },
     {
-     "id": "b4b4ac185406",
-     "title": "Karnataka High Court quashes KHB’s action of doubling site price seven years after collecting lower amount for allotment",
-     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-quashes-khbs-action-of-doubling-site-price-seven-years-after-collecting-lower-amount-for-allotment/article71800038.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:33:55+00:00",
-     "summary": "The High Court has said that the Karnataka Housing Board has carried out the exercise of price revision for the second time without any reasons",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "94d9360bd9d9",
-     "title": "Forest Department seeks to distance Climate Conclave from Jubilee Hills tree felling",
-     "link": "https://www.thehindu.com/news/national/telangana/forest-department-seeks-to-distance-climate-conclave-from-jubilee-hills-tree-felling/article71800215.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:31:11+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "ace5035e8270",
-     "title": "Raja’s Seat: Entry restricted till December 20",
-     "link": "https://www.thehindu.com/news/national/karnataka/rajas-seat-entry-restricted-till-december-20/article71800561.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:30:48+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "3ce8810ada8f",
-     "title": "Karnataka government transfers B.Ed. colleges to Higher Education Department",
-     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-government-transfers-bed-colleges-to-higher-education-department/article71800230.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:28:49+00:00",
-     "summary": "The move follows a proposal from the Commissioner of the Department of Public Instruction to shift the BEd admission process to the Higher Education Department, citing the workload of the Centralised Admission Cell.",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "e325ef8af3f4",
-     "title": "Government moves to fill vacancies in urban local bodies",
-     "link": "https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:28:25+00:00",
-     "summary": "The State government has submitted a proposal to the Finance Department seeking approval to fill vacant direct recruitment posts in urban local bodies, Minister for Municipal Administration H.C. Balakrishna informed the ",
-     "explain": null,
+     "id": "cd2a34a200c9",
+     "title": "Bihar DElEd 2027 Admissions: Application Deadline Extended To December 16, Check Details",
+     "link": "https://www.ndtv.com/education/bihar-deled-2027-admissions-bseb-extends-application-deadline-apply-by-december-16-check-exam-pattern-minimum-qualifying-marks-12448164#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-11T03:31:59+00:00",
+     "summary": "The deadline for applying to the Bihar Diploma in Elementary Education (DElEd) 2027 admissions has been extended to December 16.",
+     "explain": "DElEd stands for Diploma in Elementary Education, a mandatory professional certification for those wanting to teach children at the primary level. By extending the application deadline, the government allows more candidates to apply. The reservation policy ensures a specific percentage of teaching roles are set aside for women to improve representation.",
      "related": [
       {
-       "date": "2026-11-01",
-       "title": "Stage set for polling in 92 urban local bodies in Andhra Pradesh | LIVE",
-       "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-urban-local-body-elections-polling-municipalities-corporation-results-november-1-2026-live-updates/article71651965.ece",
-       "source": "India Latest News: Top National Headline"
+       "date": "2026-11-15",
+       "title": "NIFT Entrance Exam 2027 Registration Deadline Extended: Check Last Date To Apply, Application Process",
+       "link": "https://www.ndtv.com/education/nift-entrance-exam-2027-registration-deadline-extended-check-last-date-to-apply-application-process-12328331#publisher=newsstand",
+       "source": "NDTV News Search Records Found 1000"
       }
      ],
-     "story": null
+     "story": {
+      "id": "india-bihar-deled-admission-updates",
+      "title": "Bihar DElEd Admission Updates",
+      "so_far": "The DElEd program is a foundational teacher training course required for primary school educators in India. States frequently manage their own admission cycles and reservation policies, such as Bihar's focus on increasing female participation in the teaching workforce for primary education.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "The deadline for applying to the Bihar Diploma in Elementary Education (DElEd) 2027 admissions has been extended to December 16.",
+        "link": "https://www.ndtv.com/education/bihar-deled-2027-admissions-bseb-extends-application-deadline-apply-by-december-16-check-exam-pattern-minimum-qualifying-marks-12448164#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       }
+      ]
+     }
     },
     {
-     "id": "b69538e2ac2b",
-     "title": "Neary 8% Telangana continues to have very deep or moderately deep groundwater levels; average drops to 8.70 m bgl in November 2026",
-     "link": "https://www.thehindu.com/news/national/telangana/neary-8-telangana-continues-to-have-very-deep-or-moderately-deep-groundwater-levels-average-drops-to-870-m-bgl-in-november-2026/article71800033.ece",
+     "id": "0b436e3d5a92",
+     "title": "Assam drive to end child marriage can be global model: Rights activist",
+     "link": "https://www.thehindu.com/news/national/assam/assam-drive-to-end-child-marriage-can-be-global-model-rights-activist/article71799856.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:27:10+00:00",
-     "summary": "With nearly 80% to 90% of groundwater extraction used for irrigation, groundwater expert suggests methods to conserve the natural resource",
-     "explain": null,
+     "published": "2026-12-11T03:15:58+00:00",
+     "summary": "Rights activist Bhuwan Ribhu has stated that Assam's efforts to end child marriage could serve as a global model, citing significant declines in child marriage rates over three years.",
+     "explain": "Child marriage is the formal or informal union of individuals before they reach the legal age of adulthood (18 for women, 21 for men in India). Ending the practice is critical for the health, education, and economic empowerment of children. Assam's reduction statistics are viewed as a potential blueprint for other states facing similar challenges.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-assam-anti-child-marriage-initiatives",
+      "title": "Assam Anti-Child Marriage Initiatives",
+      "so_far": "Child marriage is a major social issue in India, often deeply rooted in cultural and economic factors, particularly in rural regions. The Assam government has implemented aggressive administrative and legal measures to reduce these numbers and enforce existing laws against the practice.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Rights activist Bhuwan Ribhu has stated that Assam's efforts to end child marriage could serve as a global model, citing significant declines in child marriage rates over three years.",
+        "link": "https://www.thehindu.com/news/national/assam/assam-drive-to-end-child-marriage-can-be-global-model-rights-activist/article71799856.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     },
     {
-     "id": "af4481f1de72",
-     "title": "Updated Ayyan app aids Sabarimala pilgrims with real-time support",
-     "link": "https://www.thehindu.com/news/national/kerala/updated-ayyan-app-aids-sabarimala-pilgrims-with-real-time-support/article71800329.ece",
+     "id": "36727fb0838f",
+     "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+     "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:26:45+00:00",
-     "summary": "",
-     "explain": null,
+     "published": "2026-12-11T03:10:03+00:00",
+     "summary": "Prime Minister Narendra Modi congratulated Gadi Eisenkot on his appointment as the new Prime Minister of Israel and expressed his intent to strengthen the strategic partnership between the two nations.",
+     "explain": "A 'strategic partnership' is a long-term agreement between countries to cooperate on key interests like national security, technology sharing, and economic trade. Prime Ministerial congratulatory messages are standard protocol to signal continued goodwill and intent to maintain stable international cooperation between governments.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-india-israel-diplomatic-relations",
+      "title": "India-Israel Diplomatic Relations",
+      "so_far": "India and Israel maintain a 'Special Strategic Partnership' that spans defense, agriculture, and technological collaboration. Diplomatic changes in Israel are closely watched in New Delhi due to the importance of this bilateral relationship for regional stability and industrial growth.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Prime Minister Narendra Modi congratulated Gadi Eisenkot on his appointment as the new Prime Minister of Israel and expressed his intent to strengthen the strategic partnership between the two nations.",
+        "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     },
     {
-     "id": "451fcb74ce5d",
-     "title": "Lakshmi Venu is shedding “crocodile tears,” says her father Venu Srinivasan before Madras High Court",
-     "link": "https://www.thehindu.com/business/lakshmi-venu-is-shedding-crocodile-tears-says-her-father-venu-srinivasan-before-madras-high-court/article71799849.ece",
+     "id": "41f021b3f8f5",
+     "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+     "link": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-10T15:25:38+00:00",
-     "summary": "However, mother Mallika Srinivasan says the father wants to be intrinisically unfair to their daughter when it comes to sharing family properties",
-     "explain": null,
+     "published": "2026-12-11T03:08:17+00:00",
+     "summary": "India and the UK have resolved a bottleneck regarding 50,000 litres of Scotch whisky by allowing its release, though the underlying dispute over customs tariffs remains unresolved.",
+     "explain": "Tariffs are taxes imposed by a government on imported goods. The dispute over Scotch whisky involves disagreement on how it should be classified for tax purposes upon entry into India. Resolving these small logistics issues is a step toward building broader trade trust, even if the primary tax policy remains a point of negotiation.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-india-uk-trade-and-tariff-disputes",
+      "title": "India-UK Trade and Tariff Disputes",
+      "so_far": "Trade relations between India and the UK often hit friction points involving high import tariffs on luxury goods like alcohol and automobiles. These disputes are part of larger, ongoing negotiations regarding a Free Trade Agreement (FTA) that aims to lower barriers for both nations.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "India and the UK have resolved a bottleneck regarding 50,000 litres of Scotch whisky by allowing its release, though the underlying dispute over customs tariffs remains unresolved.",
+        "link": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "f6d9615d0af2",
+     "title": "Centre Softens SIM-Binding Rules For WhatsApp, Other Messaging Apps Amid Pushback",
+     "link": "https://www.ndtv.com/india-news/centre-softens-sim-binding-rules-for-whatsapp-other-messaging-apps-amid-pushback-12448067#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-11T02:58:20+00:00",
+     "summary": "The central government has retracted its proposal to mandate 'SIM-binding' for messaging apps like WhatsApp, following significant public and industry pushback.",
+     "explain": "SIM-binding is a technical rule that would require a messaging app to stop functioning if the user changes their SIM card. Critics argued this could compromise privacy, limit user flexibility, and be difficult to implement for apps used globally. The government dropping the rule signifies a pivot to alternative methods of preventing fraud that do not disrupt user account access.",
+     "related": [],
+     "story": {
+      "id": "india-messaging-app-regulatory-policy",
+      "title": "Messaging App Regulatory Policy",
+      "so_far": "The Indian government has been actively drafting rules to increase digital accountability and prevent online fraud, including scams that originate from messaging platforms. Regulations like 'SIM-binding' were intended to link a user's account permanently to an active SIM card to ensure account identity verification.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "The central government has retracted its proposal to mandate 'SIM-binding' for messaging apps like WhatsApp, following significant public and industry pushback.",
+        "link": "https://www.ndtv.com/india-news/centre-softens-sim-binding-rules-for-whatsapp-other-messaging-apps-amid-pushback-12448067#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Ministry officially abandoned the SIM-binding policy introduced in late 2025.",
+        "link": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "f89aa5767895",
+     "title": "No new cases of Nipah recorded on December 10",
+     "link": "https://www.thehindu.com/news/national/telangana/five-die-in-nipah-outbreak-in-jagtial-karimnagar-districts-as-of-thursday/article71801063.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-11T02:45:17+00:00",
+     "summary": "No new cases of the Nipah virus were reported on December 10 in Karimnagar, as authorities continue to monitor test results for the remaining samples.",
+     "explain": "Zoonotic diseases are illnesses caused by germs that spread between animals and people. Because Nipah has a high mortality rate, health officials act quickly when a possible case is identified, conducting contact tracing and mass testing to contain the virus before it spreads in a community.",
+     "related": [],
+     "story": {
+      "id": "india-nipah-virus-monitoring",
+      "title": "Nipah Virus Monitoring",
+      "so_far": "The Nipah virus is a zoonotic pathogen, meaning it can jump from animals to humans, causing severe respiratory illness and brain inflammation. India, particularly in states like Kerala and occasionally elsewhere, maintains strict surveillance and testing protocols whenever suspected cases emerge to prevent an outbreak.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "No new cases of the Nipah virus were reported on December 10 in Karimnagar, as authorities continue to monitor test results for the remaining samples.",
+        "link": "https://www.thehindu.com/news/national/telangana/five-die-in-nipah-outbreak-in-jagtial-karimnagar-districts-as-of-thursday/article71801063.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "492470fd4902",
+     "title": "India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+     "link": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-11T02:30:19+00:00",
+     "summary": "The Telecoms Ministry has scrapped plans to force messaging apps like WhatsApp to cease operations if a user removes their registered SIM card.",
+     "explain": "SIM-binding is a technical rule that would require a messaging app to stop functioning if the user changes their SIM card. Critics argued this could compromise privacy, limit user flexibility, and be difficult to implement for apps used globally. The government dropping the rule signifies a pivot to alternative methods of preventing fraud that do not disrupt user account access.",
+     "related": [],
+     "story": {
+      "id": "india-messaging-app-regulatory-policy",
+      "title": "Messaging App Regulatory Policy",
+      "so_far": "The Indian government has been actively drafting rules to increase digital accountability and prevent online fraud, including scams that originate from messaging platforms. Regulations like 'SIM-binding' were intended to link a user's account permanently to an active SIM card to ensure account identity verification.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "The central government has retracted its proposal to mandate 'SIM-binding' for messaging apps like WhatsApp, following significant public and industry pushback.",
+        "link": "https://www.ndtv.com/india-news/centre-softens-sim-binding-rules-for-whatsapp-other-messaging-apps-amid-pushback-12448067#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Ministry officially abandoned the SIM-binding policy introduced in late 2025.",
+        "link": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "cdf83413687d",
+     "title": "Grandson writes book on Kumaran Asan to dispel ‘propaganda about the poet being anti-Muslim’",
+     "link": "https://www.thehindu.com/news/national/kerala/grandson-writes-book-on-kumaran-asan-to-dispel-propaganda-about-the-poet-being-anti-muslim/article71800418.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-11T02:28:06+00:00",
+     "summary": "A new book titled 'A Glorious Revolution' by P. Vijaya Kumar is set to be released, aiming to clarify the legacy of the poet Kumaran Asan and address claims that he was anti-Muslim.",
+     "explain": "Historical discourse involves the ongoing public debate and study of past figures. By addressing allegations of bias against a poet from the early 1900s, the author is attempting to protect the historical reputation of a significant cultural figure against what he describes as modern 'propaganda' or misinformation.",
+     "related": [],
+     "story": {
+      "id": "india-literature-and-historical-discourse",
+      "title": "Literature and Historical Discourse",
+      "so_far": "Kumaran Asan was a renowned 20th-century Malayalam poet and social reformer who played a critical role in the literary and cultural history of Kerala. Public discourse on historical figures often resurfaces as modern political and social groups re-interpret their writings for contemporary contexts.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "A new book titled 'A Glorious Revolution' by P. Vijaya Kumar is set to be released, aiming to clarify the legacy of the poet Kumaran Asan and address claims that he was anti-Muslim.",
+        "link": "https://www.thehindu.com/news/national/kerala/grandson-writes-book-on-kumaran-asan-to-dispel-propaganda-about-the-poet-being-anti-muslim/article71800418.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     }
    ]
   },
@@ -1068,121 +1221,526 @@
    "label": "World",
    "articles": [
     {
-     "id": "bfe31ddf3f4f",
-     "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-     "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+     "id": "0661df65aa91",
+     "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-10T12:31:02+00:00",
-     "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea&#039;s history.",
-     "explain": null,
+     "published": "2026-12-10T21:08:34+00:00",
+     "summary": "Former military chief Gadi Eisenkot has been elected as Israel's new prime minister, ending Benjamin Netanyahu's tenure.",
+     "explain": "Gadi Eisenkot, a former top military general, has taken over leadership of Israel. This change marks a significant political shift, as Netanyahu served as Israel's leader for many years and his time in office was characterized by specific right-leaning policies. The 'Knesset' is the Israeli parliament, and a 'confidence vote' is a procedure used to determine if a government has enough support from lawmakers to stay in power.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
     },
     {
-     "id": "772eb95f8ed9",
-     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T11:20:41+00:00",
-     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "6e9dfad2bedf",
-     "title": "South Korea parliament impeaches Chief Justice over martial law cases",
-     "link": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
+     "id": "36727fb0838f",
+     "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+     "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-10T09:46:55+00:00",
-     "summary": "It is the first time in ⁠South Korea’s modern history that a chief justice has been impeached",
-     "explain": null,
+     "published": "2026-12-11T03:10:03+00:00",
+     "summary": "Prime Minister Narendra Modi congratulated Gadi Eisenkot on his appointment as the new Prime Minister of Israel and expressed his intent to strengthen the strategic partnership between the two nations.",
+     "explain": "A 'strategic partnership' is a long-term agreement between countries to cooperate on key interests like national security, technology sharing, and economic trade. Prime Ministerial congratulatory messages are standard protocol to signal continued goodwill and intent to maintain stable international cooperation between governments.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "india-india-israel-diplomatic-relations",
+      "title": "India-Israel Diplomatic Relations",
+      "so_far": "India and Israel maintain a 'Special Strategic Partnership' that spans defense, agriculture, and technological collaboration. Diplomatic changes in Israel are closely watched in New Delhi due to the importance of this bilateral relationship for regional stability and industrial growth.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Prime Minister Narendra Modi congratulated Gadi Eisenkot on his appointment as the new Prime Minister of Israel and expressed his intent to strengthen the strategic partnership between the two nations.",
+        "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     },
     {
-     "id": "1488d72d3e30",
-     "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-10T06:07:39+00:00",
-     "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "17c1fdf48ee1",
-     "title": "Colombian President says his helicopter targeted by drone strike, one dead",
-     "link": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+     "id": "a6886038dbb0",
+     "title": "Gadi Eisenkot: What to know about Israel’s new Prime Minister",
+     "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-10T01:11:40+00:00",
-     "summary": "'Prison or grave'",
-     "explain": null,
+     "published": "2026-12-11T03:08:28+00:00",
+     "summary": "Profile of Gadi Eisenkot, the new Israeli Prime Minister who previously served as the IDF Chief of Staff.",
+     "explain": "Gadi Eisenkot's transition from military leadership to the role of prime minister is significant in Israeli politics, where top generals often enter the civilian government. The IDF is the Israel Defense Forces, the state's military branch. Being a 'centrist' means his party generally seeks policies between the traditional left and right wings of the country's political spectrum.",
      "related": [
       {
-       "date": "2026-12-06",
-       "title": "Israel says it targeted top Hamas militant in Gaza strike",
-       "link": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
-       "source": "World News: Latest International News & "
+       "date": "2026-10-30",
+       "title": "What we know about Binance's $6.3bn hack",
+       "link": "https://www.bbc.co.uk/news/videos/cv2d62e34rw5o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      },
+      {
+       "date": "2026-10-30",
+       "title": "What to know about California’s midterm elections",
+       "link": "https://www.aljazeera.com/news/2026/10/30/what-to-know-about-the-midterm-elections-in-california?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      },
+      {
+       "date": "2026-11-13",
+       "title": "What we know about the global Microsoft outage",
+       "link": "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
       }
      ],
-     "story": null
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
     },
     {
-     "id": "4285b5f58448",
-     "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-     "link": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+     "id": "0da49b2f5ce9",
+     "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+     "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-09T17:47:54+00:00",
-     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged infidelity.",
-     "explain": null,
-     "related": [],
-     "story": null
+     "published": "2026-12-11T01:45:11+00:00",
+     "summary": "The Israeli parliament approved Gadi Eisenkot as prime minister with a vote of 58 to 50.",
+     "explain": "The vote highlights the slim margin by which the new government was formed, indicating a divided political landscape in Israel. An 'abstention' occurs when a lawmaker chooses not to vote for or against a motion. This narrow victory means Eisenkot will need to manage a delicate coalition to pass legislation.",
+     "related": [
+      {
+       "date": "2026-11-08",
+       "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+       "link": "https://www.aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
     },
     {
-     "id": "44f30632b2a0",
-     "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-     "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+     "id": "47beb4ec2280",
+     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-09T16:55:04+00:00",
-     "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-     "explain": null,
+     "published": "2026-12-11T00:12:22+00:00",
+     "summary": "Eisenkot has formed the most diverse coalition in Israel's history to secure the premiership.",
+     "explain": "In parliamentary systems like Israel's, a 'coalition' is an agreement between multiple political parties to govern together. Because no single party usually holds a majority of seats, diverse coalitions are often formed to build a working government, though these can be difficult to manage due to differing ideological priorities.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
     },
     {
-     "id": "31988e267faf",
-     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
-     "link": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-10T15:46:38+00:00",
-     "summary": "“I grew up in a country where simply because of ‌the colour of my skin I was treated as a lesser human being. Growing up I never ‌thought ⁠that apartheid would end in my lifetime,” she said in her speech",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "c8d01526fc14",
-     "title": "PM Modi four-nation tour LIVE updates: PM Modi arrives in Czech Republic on the first leg of his four-nation tour",
-     "link": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-10T15:43:59+00:00",
-     "summary": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "6e551b06ff8a",
-     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-     "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+     "id": "b977a5851a16",
+     "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-10T15:21:37+00:00",
-     "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-     "explain": null,
+     "published": "2026-12-11T00:11:25+00:00",
+     "summary": "Gadi Eisenkot has vowed to change the country's course after successfully ousting Benjamin Netanyahu.",
+     "explain": "The 'course' of a country refers to its major policy goals, such as foreign relations, economic direction, or social laws. By promising to 'change the course,' the new Prime Minister is signaling that he plans to diverge from the specific policies that defined Netanyahu's lengthy administration.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "9ee115656125",
+     "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-10T21:44:43+00:00",
+     "summary": "Gadi Eisenkot, 66, was officially sworn in as the 15th Prime Minister of Israel on Thursday.",
+     "explain": "Being 'sworn in' is the final formal step of becoming a head of government, where a leader takes an oath of office. This confirms the transition of power from the previous administration to the current one.",
+     "related": [
+      {
+       "date": "2026-11-08",
+       "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+       "link": "https://www.aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "f973c8aaeb1e",
+     "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+     "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-10T20:21:38+00:00",
+     "summary": "The Knesset voted to replace Benjamin Netanyahu with Gadi Eisenkot in a rebuke of the former leader's term.",
+     "explain": "A 'rebuke' in this context means the vote was interpreted as a formal expression of disapproval by the parliament regarding the past government's actions or direction. It signals a desire among the majority of voting members for a departure from the previous policies.",
+     "related": [
+      {
+       "date": "2026-11-08",
+       "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+       "link": "https://www.aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-gadi-eisenkot-elected-israeli-pm",
+      "title": "Gadi Eisenkot Elected Israeli PM",
+      "so_far": "Benjamin Netanyahu had been Israel's longest-serving prime minister, leading the country through various periods of political and regional instability. Gadi Eisenkot, a former Israel Defense Forces (IDF) chief and leader of the centrist Yashar party, recently formed a diverse coalition to challenge Netanyahu's government.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Gadi Eisenkot was sworn in as Israel's 15th prime minister following a narrow parliamentary confidence vote.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The inauguration of Gadi Eisenkot marks the beginning of the 15th Israeli administration.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The vote count of 58-50 officially finalized the change in government.",
+        "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Gadi Eisenkot, 66, has officially assumed office after leading the centrist Yashar party to power.",
+        "link": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "The Knesset confirmed Eisenkot's government with 58 votes in favor, 50 against, and 12 abstentions.",
+        "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot secured power by building a broad-based, diverse coalition of parties.",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Eisenkot is now officially the head of government, replacing the outgoing long-term leader.",
+        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1c55d8b0b4db",
+     "title": "Thai prime minister survives no-confidence vote",
+     "link": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-11T03:25:55+00:00",
+     "summary": "Thai Prime Minister Anutin Charnvirakul survived a no-confidence vote in the lower house.",
+     "explain": "A 'no-confidence vote' is a mechanism where parliament votes to determine if a leader or government still has the support required to continue governing. If they lose, they are usually forced to resign. Since the Prime Minister survived, the government remains in place.",
+     "related": [],
+     "story": {
+      "id": "world-thai-pm-survival",
+      "title": "Thai PM Survival",
+      "so_far": "Thailand's political environment has remained volatile, with frequent debates regarding government management and leadership stability. The current administration has faced scrutiny from opposition parties, leading to a vote intended to test their parliamentary majority.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Anutin Charnvirakul successfully defended his leadership with 346 members voting to support him.",
+        "link": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "41f021b3f8f5",
+     "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+     "link": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-11T03:08:17+00:00",
+     "summary": "India and the UK have resolved a bottleneck regarding 50,000 litres of Scotch whisky by allowing its release, though the underlying dispute over customs tariffs remains unresolved.",
+     "explain": "Tariffs are taxes imposed by a government on imported goods. The dispute over Scotch whisky involves disagreement on how it should be classified for tax purposes upon entry into India. Resolving these small logistics issues is a step toward building broader trade trust, even if the primary tax policy remains a point of negotiation.",
+     "related": [],
+     "story": {
+      "id": "india-india-uk-trade-and-tariff-disputes",
+      "title": "India-UK Trade and Tariff Disputes",
+      "so_far": "Trade relations between India and the UK often hit friction points involving high import tariffs on luxury goods like alcohol and automobiles. These disputes are part of larger, ongoing negotiations regarding a Free Trade Agreement (FTA) that aims to lower barriers for both nations.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "India and the UK have resolved a bottleneck regarding 50,000 litres of Scotch whisky by allowing its release, though the underlying dispute over customs tariffs remains unresolved.",
+        "link": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
     }
    ]
   },
@@ -1190,15 +1748,273 @@
    "label": "Business & Finance",
    "articles": [
     {
+     "id": "f91ac091bbad",
+     "title": "TVS family dispute: Venu Srinivasan, Sudarshan say no to mediation in assets row",
+     "link": "https://www.thehindubusinessline.com/companies/tvs-family-dispute-venu-srinivasan-sudarshan-venu-decline-mediation-in-partition-suit/article71799010.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-11T02:25:02+00:00",
+     "summary": "The TVS family property dispute has intensified as Venu and Sudarshan Srinivasan reject mediation, while Lakshmi Venu alleges they colluded to hide documents.",
+     "explain": "A family business dispute occurs when members of the founding or managing family disagree on how assets, shares, or the company itself should be divided. Such disputes often end up in court if private settlements or mediation fail. It matters because internal conflict can distract leadership and create uncertainty for investors and employees.",
+     "related": [
+      {
+       "date": "2026-10-27",
+       "title": "Venu Srinivasan family members file cross-caveats",
+       "link": "https://www.thehindubusinessline.com/companies/venu-srinivasan-family-members-file-cross-caveats/article71632027.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-11-16",
+       "title": "Lakshmi Venu issues partition notice to father Venu Srinivasan, seeks share in family assets",
+       "link": "https://www.thehindubusinessline.com/companies/lakshmi-venu-issues-partition-notice-to-father-venu-srinivasan-seeks-share-in-family-assets/article71707268.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-11-23",
+       "title": "Kalyani family dispute: SC suggests arbitration after mediation fails",
+       "link": "https://www.livemint.com/companies/people/baba-kalyani-sugandha-hiremath-family-dispute-supreme-court-arbitration-11795422643554.html",
+       "source": "mint - companies"
+      }
+     ],
+     "story": {
+      "id": "business-tvs-family-property-dispute",
+      "title": "TVS Family Property Dispute",
+      "so_far": "The TVS group, a major Indian industrial conglomerate, is facing a high-profile internal conflict. Lakshmi Venu has initiated legal action against her father and brother, alleging the unfair management of trust assets and the concealment of crucial financial documents regarding the family's inheritance.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Lakshmi Venu has asked the court to intervene by freezing shares to prevent further erosion of her alleged family inheritance.",
+        "link": "https://www.livemint.com/companies/news/tvs-family-dispute-deepens-why-madras-hc-may-freeze-venu-srinivasan-and-sudarshan-venus-shares-11796903582747.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Family members have rejected mediation as the legal conflict over assets and trust documents escalates.",
+        "link": "https://www.thehindubusinessline.com/companies/tvs-family-dispute-venu-srinivasan-sudarshan-venu-decline-mediation-in-partition-suit/article71799010.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "4d6c7c86be4d",
+     "title": "Govt rolls back mandatory SIM-binding rule for WhatsApp, other messaging apps",
+     "link": "https://www.thehindubusinessline.com/info-tech/govt-rolls-back-mandatory-sim-binding-rule-for-whatsapp-other-messaging-apps/article71801033.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T16:27:36+00:00",
+     "summary": "The Indian government has canceled a proposed regulation that would have required messaging apps like WhatsApp to disable services if a user removed their SIM card.",
+     "explain": "SIM-binding is a technical verification method that locks an app account to a specific phone number's SIM card. The government's goal was to ensure greater accountability, but tech firms argued it would hurt usability. The shift to a 'graded' approach means the government will likely seek more moderate, flexible security solutions rather than a complete service shutdown.",
+     "related": [],
+     "story": {
+      "id": "business-india-drops-messaging-sim-binding-rule",
+      "title": "India Drops Messaging SIM-Binding Rule",
+      "so_far": "The government had proposed rules to tie messaging accounts directly to active SIM cards as a security measure to prevent fraud and account impersonation. Meta and other technology companies lobbied against the move, citing technical challenges and privacy concerns for users who switch devices or travel internationally.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "The government abandoned its mandate for mandatory SIM-binding after industry opposition, shifting to a 'graded' compliance approach.",
+        "link": "https://www.thehindubusinessline.com/info-tech/govt-rolls-back-mandatory-sim-binding-rule-for-whatsapp-other-messaging-apps/article71801033.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The ministry of telecoms issued formal communication to companies to adopt a 'graded' approach to compliance instead of an immediate lockout.",
+        "link": "https://www.thehindubusinessline.com/info-tech/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800745.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The decision was formally reached after heavy opposition from Meta, which cited user privacy and functional concerns.",
+        "link": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "52c7821053ee",
+     "title": "India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+     "link": "https://www.thehindubusinessline.com/info-tech/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800745.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-10T16:26:13+00:00",
+     "summary": "India drops plan mandating WhatsApp, other apps to stop when SIM card removed.",
+     "explain": "The government is seeking ways to prevent digital fraud, which has surged alongside smartphone usage in India. By backing away from a rigid mandate, regulators are trying to balance security requirements with the practicalities of how people use global messaging platforms.",
+     "related": [],
+     "story": {
+      "id": "business-india-drops-messaging-sim-binding-rule",
+      "title": "India Drops Messaging SIM-Binding Rule",
+      "so_far": "The government had proposed rules to tie messaging accounts directly to active SIM cards as a security measure to prevent fraud and account impersonation. Meta and other technology companies lobbied against the move, citing technical challenges and privacy concerns for users who switch devices or travel internationally.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "The government abandoned its mandate for mandatory SIM-binding after industry opposition, shifting to a 'graded' compliance approach.",
+        "link": "https://www.thehindubusinessline.com/info-tech/govt-rolls-back-mandatory-sim-binding-rule-for-whatsapp-other-messaging-apps/article71801033.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The ministry of telecoms issued formal communication to companies to adopt a 'graded' approach to compliance instead of an immediate lockout.",
+        "link": "https://www.thehindubusinessline.com/info-tech/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800745.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The decision was formally reached after heavy opposition from Meta, which cited user privacy and functional concerns.",
+        "link": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
      "id": "429a9d80d59a",
      "title": "JSW closer to majority control of MG Motor India",
      "link": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:42:10+00:00",
-     "summary": "The ownership restructuring, announced jointly by JSW and China’s SAIC Motor on Thursday, will reduce SAIC’s stake to 38.7% from 49%, subject to government and regulatory approvals",
-     "explain": null,
+     "published": "2026-12-10T15:46:35+00:00",
+     "summary": "JSW Group is increasing its stake in MG Motor India, moving closer to majority control.",
+     "explain": "A joint venture occurs when two companies pool resources to form a new entity. In this case, JSW is buying more of the company to gain 'majority control,' meaning they will have the final say on strategic decisions. This shift is common in India's automotive sector to satisfy local regulatory preferences and supply chain localization.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-jsw-increases-control-in-mg-motor",
+      "title": "JSW Increases Control in MG Motor",
+      "so_far": "MG Motor India has historically been a subsidiary of the Chinese automotive giant SAIC Motor. JSW Group has been gradually increasing its influence in the joint venture as part of a strategy to 'Indianize' operations and reduce reliance on Chinese supply chains.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "JSW and SAIC Motor announced a restructuring that will reduce SAIC's stake to 38.7% pending regulatory approval.",
+        "link": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "Voting rights have been weighted in favor of JSW, signaling a shift in management control away from SAIC Motor.",
+        "link": "https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "5780e00f1bce",
+     "title": "India drops mandatory SIM-binding plan for WhatsApp, other messaging apps amid Meta's opposition",
+     "link": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html",
+     "source": "mint - companies",
+     "published": "2026-12-10T15:30:08+00:00",
+     "summary": "India has dropped its mandatory SIM-binding rule for messaging apps following pushback from Meta.",
+     "explain": "Meta owns platforms like WhatsApp and Facebook. Large tech companies often work with governments to shape regulations, ensuring that new laws do not break the fundamental functionality of their software or violate user data protections.",
+     "related": [],
+     "story": {
+      "id": "business-india-drops-messaging-sim-binding-rule",
+      "title": "India Drops Messaging SIM-Binding Rule",
+      "so_far": "The government had proposed rules to tie messaging accounts directly to active SIM cards as a security measure to prevent fraud and account impersonation. Meta and other technology companies lobbied against the move, citing technical challenges and privacy concerns for users who switch devices or travel internationally.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "The government abandoned its mandate for mandatory SIM-binding after industry opposition, shifting to a 'graded' compliance approach.",
+        "link": "https://www.thehindubusinessline.com/info-tech/govt-rolls-back-mandatory-sim-binding-rule-for-whatsapp-other-messaging-apps/article71801033.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The ministry of telecoms issued formal communication to companies to adopt a 'graded' approach to compliance instead of an immediate lockout.",
+        "link": "https://www.thehindubusinessline.com/info-tech/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800745.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The decision was formally reached after heavy opposition from Meta, which cited user privacy and functional concerns.",
+        "link": "https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "6c93596290b6",
+     "title": "Anthropic CEO Dario Amodei is TIME’s 2026 Person of the Year: ‘Salvation of our species or world’s most dangerous man’",
+     "link": "https://www.livemint.com/companies/people/anthropic-ceo-dario-amodei-is-time-s-2026-person-of-the-year-salvation-of-our-species-or-world-s-most-dangerous-man-11796910711298.html",
+     "source": "mint - companies",
+     "published": "2026-12-10T14:33:03+00:00",
+     "summary": "Anthropic CEO Dario Amodei has been named TIME’s 2026 Person of the Year for his work in AI safety and development.",
+     "explain": "Artificial Intelligence (AI) is software that can perform tasks normally requiring human intelligence. Anthropic's focus on 'AI safety' means they build systems designed to stay within human-defined moral or practical boundaries. The Person of the Year award highlights how central AI has become to global public discourse and the future of human society.",
+     "related": [],
+     "story": {
+      "id": "business-anthropic-ceo-named-time-person-of-year",
+      "title": "Anthropic CEO Named TIME Person of Year",
+      "so_far": "Anthropic is a leading AI research company known for its 'Constitutional AI' approach, which prioritizes safety. As AI adoption accelerates globally, the company has become a central voice in the debate between rapid innovation and catastrophic risk management.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Dario Amodei was honored for his dual focus on AI's potential for medical breakthroughs and his public advocacy regarding the existential risks of the technology.",
+        "link": "https://www.livemint.com/companies/people/anthropic-ceo-dario-amodei-is-time-s-2026-person-of-the-year-salvation-of-our-species-or-world-s-most-dangerous-man-11796910711298.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The Economic Times confirms the selection, highlighting the global focus on AI leadership.",
+        "link": "https://economictimes.indiatimes.com/world/us/time-person-of-the-year-2026-last-year-dario-amodei-shared-times-cover-with-seven-other-ai-leaders-this-year-the-anthropic-ceo-has-it-to-himself-what-changed-in-12-months/articleshow/136625818.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "d5297a9758dd",
+     "title": "Dario Amodei is TIME's Person of the Year",
+     "link": "https://economictimes.indiatimes.com/world/us/time-person-of-the-year-2026-last-year-dario-amodei-shared-times-cover-with-seven-other-ai-leaders-this-year-the-anthropic-ceo-has-it-to-himself-what-changed-in-12-months/articleshow/136625818.cms",
+     "source": "Economic Times",
+     "published": "2026-12-10T14:11:11+00:00",
+     "summary": "Dario Amodei is TIME's Person of the Year.",
+     "explain": "Being named Person of the Year is an editorial recognition of influence. In 2026, the selection of an AI CEO underscores that technology development is currently considered the most important factor shaping global events.",
+     "related": [],
+     "story": {
+      "id": "business-anthropic-ceo-named-time-person-of-year",
+      "title": "Anthropic CEO Named TIME Person of Year",
+      "so_far": "Anthropic is a leading AI research company known for its 'Constitutional AI' approach, which prioritizes safety. As AI adoption accelerates globally, the company has become a central voice in the debate between rapid innovation and catastrophic risk management.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Dario Amodei was honored for his dual focus on AI's potential for medical breakthroughs and his public advocacy regarding the existential risks of the technology.",
+        "link": "https://www.livemint.com/companies/people/anthropic-ceo-dario-amodei-is-time-s-2026-person-of-the-year-salvation-of-our-species-or-world-s-most-dangerous-man-11796910711298.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The Economic Times confirms the selection, highlighting the global focus on AI leadership.",
+        "link": "https://economictimes.indiatimes.com/world/us/time-person-of-the-year-2026-last-year-dario-amodei-shared-times-cover-with-seven-other-ai-leaders-this-year-the-anthropic-ceo-has-it-to-himself-what-changed-in-12-months/articleshow/136625818.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e4fdb2936603",
+     "title": "TVS family dispute deepens: Why Madras HC may freeze Venu Srinivasan and Sudarshan Venu's shares",
+     "link": "https://www.livemint.com/companies/news/tvs-family-dispute-deepens-why-madras-hc-may-freeze-venu-srinivasan-and-sudarshan-venus-shares-11796903582747.html",
+     "source": "mint - companies",
+     "published": "2026-12-10T13:39:17+00:00",
+     "summary": "The Madras High Court is reviewing a request to freeze shares held by Venu and Sudarshan Venu amid a widening family dispute.",
+     "explain": "A 'share freeze' is a legal action that prevents parties from selling or transferring their ownership stakes in a company while a court case is pending. This is used to ensure that if a judge eventually awards those assets to someone else, they are still available.",
+     "related": [],
+     "story": {
+      "id": "business-tvs-family-property-dispute",
+      "title": "TVS Family Property Dispute",
+      "so_far": "The TVS group, a major Indian industrial conglomerate, is facing a high-profile internal conflict. Lakshmi Venu has initiated legal action against her father and brother, alleging the unfair management of trust assets and the concealment of crucial financial documents regarding the family's inheritance.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "Lakshmi Venu has asked the court to intervene by freezing shares to prevent further erosion of her alleged family inheritance.",
+        "link": "https://www.livemint.com/companies/news/tvs-family-dispute-deepens-why-madras-hc-may-freeze-venu-srinivasan-and-sudarshan-venus-shares-11796903582747.html",
+        "source": "mint - companies"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Family members have rejected mediation as the legal conflict over assets and trust documents escalates.",
+        "link": "https://www.thehindubusinessline.com/companies/tvs-family-dispute-venu-srinivasan-sudarshan-venu-decline-mediation-in-partition-suit/article71799010.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
     },
     {
      "id": "160d0aa85115",
@@ -1206,98 +2022,51 @@
      "link": "https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html",
      "source": "mint - companies",
      "published": "2026-12-10T04:48:22+00:00",
-     "summary": "The JSW group will command 60% voting rights in the joint venture as it seeks to reduce dependence on SAIC, which accounted for nearly 70% of its purchases in FY26.",
-     "explain": null,
+     "summary": "JSW Group has raised its stake in the MG Motor India joint venture to 47.5% and now commands 60% of the voting rights.",
+     "explain": "Voting rights determine who makes decisions at a company, such as appointing executives or approving new strategy. Even if ownership is split, one party can hold 'majority voting rights' to effectively control the day-to-day direction of the business.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "business-jsw-increases-control-in-mg-motor",
+      "title": "JSW Increases Control in MG Motor",
+      "so_far": "MG Motor India has historically been a subsidiary of the Chinese automotive giant SAIC Motor. JSW Group has been gradually increasing its influence in the joint venture as part of a strategy to 'Indianize' operations and reduce reliance on Chinese supply chains.",
+      "timeline": [
+       {
+        "date": "2026-12-10",
+        "text": "JSW and SAIC Motor announced a restructuring that will reduce SAIC's stake to 38.7% pending regulatory approval.",
+        "link": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "Voting rights have been weighted in favor of JSW, signaling a shift in management control away from SAIC Motor.",
+        "link": "https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
     },
     {
-     "id": "dc12ba881847",
-     "title": "RBI issues draft norms for acquisition of shareholding/control in NBFCs",
-     "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-issues-draft-norms-for-acquisition-of-shareholdingcontrol-in-nbfcs/article71800904.ece",
+     "id": "fd0e5656d570",
+     "title": "Atomberg Technologies raises ₹596 cr in anchor round",
+     "link": "https://www.thehindubusinessline.com/markets/atomberg-technologies-raises-596-cr-in-anchor-round/article71802621.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:44:52+00:00",
-     "summary": "The Directions seek to ensure that the person having significant shareholding in or exercising control over an NBFC is ‘fit & proper’ on a continuing basis",
-     "explain": null,
+     "published": "2026-12-11T03:34:57+00:00",
+     "summary": "Atomberg Technologies, an Indian appliance maker, raised ₹596 crore in an anchor investment round.",
+     "explain": "An 'anchor round' is an investment phase where large institutional investors (like mutual funds or insurance firms) commit capital early to signal confidence in the company. This helps smaller investors feel comfortable joining later. ₹596 crore is a significant sum, indicating investors see strong growth potential for the brand in India's appliance sector.",
      "related": [],
-     "story": null
-    },
-    {
-     "id": "8d2693ae6788",
-     "title": "Tight times",
-     "link": "https://www.thehindubusinessline.com/opinion/editorial/tight-times/article71800208.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:43:57+00:00",
-     "summary": "Fed rate hike not helpful to India’s cause",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "d1bcf611b4c0",
-     "title": "Letters to Editor",
-     "link": "https://www.thehindubusinessline.com/opinion/letters-to-editor/article71800906.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:41:02+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "9bf13657ff9e",
-     "title": "1 in 4 major Indian reservoirs filled below 40% of capacity",
-     "link": "https://www.thehindubusinessline.com/economy/agri-business/1-in-4-major-indian-reservoirs-filled-below-40-of-capacity/article71800176.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:40:16+00:00",
-     "summary": "The IMD’s data showed of the 736 districts, 58% received deficient rainfall between October 1 and December 9; this is in addition to the 13% deficit in the South-West Monsoon",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "effd89473e1d",
-     "title": "LPG-to-PNG drive gets boost with Railways to add 1.5 lakh homes",
-     "link": "https://www.thehindubusinessline.com/economy/lpg-to-png-drive-gets-boost-with-railways-to-add-15-lakh-homes/article71800769.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:40:11+00:00",
-     "summary": "Indian Railways has earmarked ₹200 crore for the initiative, which is spread across two phases",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "9e24bd93185b",
-     "title": "Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes",
-     "link": "https://www.thehindubusinessline.com/economy/gov-malhotra-at-two-rbis-policy-pendulum-swings-from-rate-cuts-to-hikes/article71800492.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:39:02+00:00",
-     "summary": "Inflation fight earns praise, forecasting draws attention",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "4ed7140acfb8",
-     "title": "Gadkari favours GM crops, calls for leveraging genetic technology",
-     "link": "https://www.thehindubusinessline.com/economy/agri-business/gadkari-favours-gm-crops-calls-for-leveraging-genetic-technology/article71800631.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:36:49+00:00",
-     "summary": "He highlighted the need to strengthen water management, agricultural research, food processing, value addition and alternative energy production",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "4022cab4b63e",
-     "title": "BroCode maker IndoBevs eyes 40-plus international markets by 2030",
-     "link": "https://www.thehindubusinessline.com/companies/brocode-maker-indobevs-eyes-40-plus-international-markets-by-2030/article71800609.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-10T15:35:29+00:00",
-     "summary": "The company is also prioritising profitable growth; in FY26, its EBITDA grew 61% against revenue growth of 28.5%, and it wants to widen the gap between the two",
-     "explain": null,
-     "related": [],
-     "story": null
+     "story": {
+      "id": "business-atomberg-technologies-funding-round",
+      "title": "Atomberg Technologies Funding Round",
+      "so_far": "Atomberg is a startup known for energy-efficient smart fans and home appliances. The company has been scaling rapidly in the Indian consumer market as customers move toward sustainable home tech.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "The company secured funding from major institutional investors including Fidelity and SBI Mutual Fund.",
+        "link": "https://www.thehindubusinessline.com/markets/atomberg-technologies-raises-596-cr-in-anchor-round/article71802621.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
     }
    ]
   },
@@ -1305,121 +2074,586 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "7c9b2077d48d",
-     "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
-     "link": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html",
+     "id": "25d518f678ee",
+     "title": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
+     "link": "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
      "source": "mint - markets",
-     "published": "2026-12-10T15:40:45+00:00",
-     "summary": "Best Tata stock to buy: Tata Group stocks will remain in focus on Friday, December 11, ahead of the deadline for Tata Sons to submit its listing plan to the Reserve Bank of India (RBI).",
-     "explain": null,
+     "published": "2026-12-11T03:36:01+00:00",
+     "summary": "Gold and silver prices on the MCX dropped significantly following signals that the US Federal Reserve may continue raising interest rates.",
+     "explain": "MCX stands for Multi Commodity Exchange, the primary place where these metals are traded in India. When the US Federal Reserve increases interest rates, it makes dollar-denominated assets more attractive, causing investors to sell gold and silver. This matters because it signals a shift in global investor sentiment regarding inflation and borrowing costs.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-precious-metals-market-correction",
+      "title": "Precious Metals Market Correction",
+      "so_far": "Precious metals like gold and silver are often treated as hedges against economic instability. Their prices are inversely related to interest rates; when central banks like the US Federal Reserve raise rates to fight inflation, the opportunity cost of holding non-yielding assets like gold increases, typically leading to price declines.",
+      "timeline": [
+       {
+        "date": "2026-11-27",
+        "text": "In November, gold futures dropped 13% and silver fell 20% on the domestic market.",
+        "link": "https://www.livemint.com/market/commodities/gold-vs-silver-precious-metals-prices-crashed-and-rebounded-which-of-them-could-deliver-better-returns-in-2027-11795767982019.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Gold and silver-backed assets are retreating, with market experts recommending gradual accumulation over impulsive trading.",
+        "link": "https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "MCX gold prices fell by over ₹2000 and silver by nearly ₹5000 on December 11, reflecting global downward pressure.",
+        "link": "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Spot gold dropped to $3,650.79 per ounce, its lowest point this month, as the Fed's latest 0.25% rate hike keeps downward pressure on the metal.",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "80340d891e33",
-     "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-10T15:26:02+00:00",
-     "summary": "In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone",
-     "explain": null,
+     "id": "fefacbe7012d",
+     "title": "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down ?",
+     "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-selloff-deepens-falls-5-as-nasdaq-drops-3-micron-amd-nebius-drop-up-to-10-why-are-ai-stocks-down-11796958086270.html",
+     "source": "mint - markets",
+     "published": "2026-12-11T03:19:00+00:00",
+     "summary": "Nvidia stock plummeted by 5% as part of a wider sell-off in AI-related technology companies.",
+     "explain": "Nvidia is a dominant manufacturer of the specialized chips that power artificial intelligence. When the stock price of such a key leader falls significantly, it often drags down the rest of the tech market, as investors reassess whether the massive spending on AI infrastructure will actually lead to long-term profitability.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-global-ai-sector-sell-off",
+      "title": "Global AI Sector Sell-off",
+      "so_far": "Global tech markets have recently faced volatility as investor enthusiasm for AI-related infrastructure and chip manufacturing cools. Companies that saw massive growth during the AI boom are now struggling with market corrections and reassessments of their long-term earnings potential.",
+      "timeline": [
+       {
+        "date": "2026-11-13",
+        "text": "Market participants are rotating capital away from Nvidia following leadership instability, moving instead toward competitors AMD and Broadcom.",
+        "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-crash-why-did-amd-broadcom-shares-rise-up-to-5-after-jensen-huangs-exit-experts-views-11794530850114.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-13",
+        "text": "Tech shares fell as investors react to uncertainty regarding Nvidia, a key driver of the AI hardware boom.",
+        "link": "https://www.livemint.com/market/wall-st-slides-as-nvidia-uncertainty-drags-tech-shares-lower-11794599915160.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-17",
+        "text": "The MSCI Asia Pacific Index and South Korean Kospi dropped as the broader tech-driven market rout continues, with US chip shares falling 5.3%.",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-as-wall-street-selloff-deepens-ahead-of-nvidia-earnings/articleshow/135906533.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-18",
+        "text": "Nvidia's strong earnings report helped improve investor sentiment regarding AI tech stocks across Asian markets.",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-rebound-as-nvidia-forecast-eases-ai-trade-concerns/articleshow/135944698.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-20",
+        "text": "The sell-off has expanded beyond AI tech stocks, impacting digital assets like Bitcoin as investors retreat from high-risk sectors.",
+        "link": "https://cointelegraph.com/markets/bitcoin-falls-below-60k-for-first-time-since-july-amid-broader-market-selloff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       },
+       {
+        "date": "2026-11-24",
+        "text": "The broader market is showing signs of exhaustion as cooling interest in AI-related stocks leads to stagnation in US bond yields.",
+        "link": "https://www.livemint.com/market/us-yields-little-changed-as-ai-rally-fades-11795550412000.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-24",
+        "text": "Nvidia is seeing a sharp reversal following a record-breaking rally, driven by growing investor concerns over AI profitability, regulations, and interest rate trends.",
+        "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-tumble-9-after-biggest-rally-in-over-two-decades-as-ai-related-concerns-return-11795537721863.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "Analysts warn that if the Federal Reserve does not provide clearer, more 'dovish' signals, stock markets could face a December downturn.",
+        "link": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       },
+       {
+        "date": "2026-12-01",
+        "text": "Nvidia shares recovered slightly with a 4% gain today, attempting to stabilize after a 22% drop over the last month.",
+        "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "Investor sentiment has soured further due to concerns that major AI firms are struggling to generate returns on their significant capital investments.",
+        "link": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-06",
+        "text": "Market performance diverged on December 4, with NVIDIA stock dropping while Anthropic saw growth, highlighting ongoing sector volatility.",
+        "link": "https://www.livemint.com/market/stock-market-news/anthropic-vs-nvidia-which-stock-to-buy-amid-ai-warnings-experts-views-target-price-stoploss-11796544252978.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Nvidia shares have now fallen nearly 48% from their October peak amid regulatory concerns, export restrictions, and reporting delays.",
+        "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-selloff-deepens-falls-5-as-nasdaq-drops-3-micron-amd-nebius-drop-up-to-10-why-are-ai-stocks-down-11796958086270.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
     },
     {
-     "id": "dcbc97b1a198",
-     "title": "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
-     "link": "https://www.livemint.com/market/sebi-plans-standalone-rules-for-esg-rating-providers-eases-eligibility-norms-11796910821469.html",
+     "id": "12981b2c7208",
+     "title": "SAIL OFS for retail investors opens today, should you subscribe? Experts answer",
+     "link": "https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html",
      "source": "mint - markets",
-     "published": "2026-12-10T15:21:02+00:00",
-     "summary": "Sebi has proposed replacing the existing framework under the Credit Rating Agencies Regulations with a standalone regulatory regime for ESG rating providers",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "2da02cf9f3e1",
-     "title": "Zee Entertainment shares in focus tom after Zee5's big Magnite deal: What investors should know; check stock returns",
-     "link": "https://www.livemint.com/market/stock-market-news/zee-entertainment-shares-in-focus-tom-after-zee5s-big-magnite-deal-what-investors-should-know-check-stock-returns-11796911526247.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T14:35:27+00:00",
-     "summary": "Shares of Zee Entertainment Enterprises (ZEEL) will remain in focus on Friday, December 11, after its digital streaming platform, ZEE5, announced a strategic partnership with Magnite",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "3b42571b6f5e",
-     "title": "Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders?",
-     "link": "https://www.livemint.com/market/stock-market-news/why-reliance-industries-shares-plunged-3-64-800-crore-wiped-out-in-a-day-what-s-next-for-ril-shareholders-11796908211121.html",
-     "source": "mint - markets",
-     "published": "2026-12-10T13:53:24+00:00",
-     "summary": "Reliance Industries shares are witnessing selling pressure amid a combination of global macroeconomic concerns and company-specific factors.",
-     "explain": null,
+     "published": "2026-12-11T03:17:00+00:00",
+     "summary": "Retail subscription for the Steel Authority of India (SAIL) Offer for Sale (OFS) has opened.",
+     "explain": "When a company offers shares through an OFS, it allows the public to buy a stake directly from the existing owners. The fact that institutional investors subscribed 6.74 times suggests high confidence from large firms, which usually serves as a signal to retail investors about the value of the shares being offered.",
      "related": [
       {
-       "date": "2026-10-31",
-       "title": "Mukesh Ambani stocks: Reliance Industries vs Jio Platforms shares compared - RIL or JPL? What to buy? Experts' views",
-       "link": "https://www.livemint.com/market/stock-market-news/mukesh-ambani-stocks-reliance-industries-vs-jio-platforms-shares-compared-ril-or-jpl-what-to-buy-experts-views-11793435085388.html",
+       "date": "2026-11-09",
+       "title": "Robinhood opens access to US IPOs for UK retail investors",
+       "link": "https://cointelegraph.com/news/robinhood-us-ipo-access-uk-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+       "source": "Cointelegraph.com News"
+      }
+     ],
+     "story": {
+      "id": "markets-sail-offer-for-sale",
+      "title": "SAIL Offer for Sale",
+      "so_far": "An Offer for Sale (OFS) is a method used by companies to sell shares to the public to reduce promoter holdings. It is often used by government-owned companies to meet minimum public shareholding requirements. Retail investors are invited to bid at a specific floor price set by the seller.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "The OFS is priced at ₹148, following a successful institutional subscription rate of 6.74 times.",
+        "link": "https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "7e12d7cab7d5",
+     "title": "Negative breakout: These 5 stocks closed below their 200-DMAs",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-5-stocks-close-below-their-200-day-moving-averages/slideshow/136641422.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-11T03:05:08+00:00",
+     "summary": "Multiple Nifty 200 stocks, including Reliance Industries and SBI Life, have dropped below their 200-day moving averages.",
+     "explain": "The 200-day moving average is a technical metric used by traders to determine the long-term trend of a stock. If a stock falls below this line, it implies that the current price is lower than the average price over the last 200 days, which many analysts view as a 'negative breakout' or a signal that the stock is losing momentum.",
+     "related": [
+      {
+       "date": "2026-11-05",
+       "title": "Positive Breakout: These 8 stocks cross above their 200 DMAs",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-8-stocks-cross-above-their-200-dmas/slideshow/135555821.cms",
+       "source": "Markets-Economic Times"
+      }
+     ],
+     "story": {
+      "id": "markets-indian-market-technical-recommendations",
+      "title": "Indian Market Technical Recommendations",
+      "so_far": "Technical analysis is the study of price charts and volume data to forecast future moves, distinct from evaluating a company's business health. Foreign Institutional Investors (FIIs) are large global funds whose buying or selling can move the entire Indian market.",
+      "timeline": [
+       {
+        "date": "2026-11-17",
+        "text": "New investment insights and stock picks have been provided by MarketSmith India for today's trading session.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-17-november-from-marketsmith-india-11794834560676.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "New stock recommendations were issued for November 19, focusing on technical analysis strategies for traders.",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-19-november-11795049041614.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Market participants are being advised to watch the 25,800–26,000 zone as a critical support level for the current Nifty rally.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-01",
+        "text": "Experts recommend buying Signature Global, Castrol India, GE Shipping, and Piramal Pharma based on positive technical indicators.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-12-02",
+        "text": "New price targets and stop-loss levels have been set for Jio Platforms, Infosys, and NTPC amid a broader market downturn.",
+        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "New stock picks have been provided based on current price action and technical analysis charts.",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-4-december-11796344975311.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Market experts are warning investors to exercise caution and avoid aggressive buying due to a bearish bias in the current market.",
+        "link": "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "Technical indicators suggest improved investor sentiment due to recent value-picking activity in large-cap stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-06",
+        "text": "Analyst Ganesh Dongre provided specific stock recommendations for Havells India, DLF, and HDFC Bank, citing a positive market trend.",
+        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-06",
+        "text": "Kkunal Parar of Choice Broking released new buy recommendations based on technical analysis for the Indian market.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "MarketSmith India updated its list of stock recommendations on December 10.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Five major stocks closed below their 200-day moving average (DMA) on December 10, a technical indicator often interpreted as a sign of long-term bearishness.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-5-stocks-close-below-their-200-day-moving-averages/slideshow/136641422.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "4a8b51d43697",
+     "title": "Hindware Home Innovation demerger, amalgamation: Record date today, are you eligible? Trading suspended - here's why",
+     "link": "https://www.livemint.com/market/stock-market-news/hindware-home-innovation-demerger-amalgamation-record-date-today-are-you-eligible-trading-suspended-heres-why-11796956924751.html",
+     "source": "mint - markets",
+     "published": "2026-12-11T02:49:40+00:00",
+     "summary": "Hindware Home Innovation has suspended trading to facilitate its demerger into two separate listed entities.",
+     "explain": "When a company demerges, it separates its operations to improve management efficiency or focus. Shareholders usually receive shares in the new entities proportionate to their original holdings. The temporary suspension of trading is a standard procedure to process these changes in the company's capital structure.",
+     "related": [],
+     "story": {
+      "id": "markets-hindware-home-innovation-demerger",
+      "title": "Hindware Home Innovation Demerger",
+      "so_far": "A demerger is a corporate strategy where a company splits into two or more independent, publicly traded firms. This is typically done to allow different parts of the business to focus on their specific niche markets, potentially unlocking value for shareholders who may prefer one business segment over the other.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Trading is suspended as of December 11 for a corporate restructuring that splits the company into HHIL Limited and Hindware Limited.",
+        "link": "https://www.livemint.com/market/stock-market-news/hindware-home-innovation-demerger-amalgamation-record-date-today-are-you-eligible-trading-suspended-heres-why-11796956924751.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "f272d6e27dc2",
+     "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+     "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph.com News",
+     "published": "2026-12-11T02:43:27+00:00",
+     "summary": "Tezos is preparing a technical upgrade to defend against potential future threats from quantum computing.",
+     "explain": "Post-quantum security refers to new encryption methods designed to be resistant to the immense processing power of quantum computers, which could theoretically break traditional blockchain security. 'Rescue keys' act as an emergency mechanism for network validators to protect assets in the event of an exploit.",
+     "related": [],
+     "story": {
+      "id": "markets-tezos-quantum-security-upgrade",
+      "title": "Tezos Quantum Security Upgrade",
+      "so_far": "Tezos is a blockchain network that uses a self-amending mechanism to upgrade its own code. As quantum computing advances, existing cryptographic standards that secure digital assets could become vulnerable, prompting proactive updates by developers to ensure long-term network integrity.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Contributors plan to introduce 'rescue keys' for validators to handle security risks in a post-quantum environment by late 2026.",
+        "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ca882712fc53",
+     "title": "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesho, and 10 others in focus",
+     "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html",
+     "source": "mint - markets",
+     "published": "2026-12-11T02:33:28+00:00",
+     "summary": "Indian markets are bracing for a lower opening following broad selling pressure and significant corporate news.",
+     "explain": "The Indian market's opening is often influenced by global sentiment, specifically the performance of Asian indices and the 'GIFT Nifty' (an offshore derivative index). When many high-profile stocks face internal corporate developments simultaneously with broader market fear, it leads to increased volatility and potential 'gap-down' openings, where the market starts the day at a price lower than the previous day's close.",
+     "related": [
+      {
+       "date": "2026-10-22",
+       "title": "Top stocks to watch today: Swiggy, Adani Green, Eternal, GMDC, BEL shares in focus on Thurs, 22 Oct | Full list",
+       "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-swiggy-adani-green-eternal-gmdc-bel-shares-in-focus-on-thurs-22-oct-full-list-11792632766011.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-03",
+       "title": "Top stocks to watch today: SBI, NSE, ITC, Sun Pharma, IDBI Bank shares in focus on Tuesday, 3 Nov | Full list",
+       "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-sbi-nse-itc-sun-pharma-idbi-bank-shares-in-focus-on-tuesday-3-nov-full-list-11793668822019.html",
        "source": "mint - markets"
       }
      ],
-     "story": null
+     "story": {
+      "id": "markets-indian-stock-market-volatility",
+      "title": "Indian Stock Market Volatility",
+      "so_far": "The Nifty and Sensex are the two primary benchmarks for the Indian stock market. They track the performance of the largest companies across various sectors. Investors monitor global indices like the Dow Jones Industrial Average (DJIA) and the GIFT Nifty—an offshore derivative index—to predict how the Indian market might behave when it opens locally.",
+      "timeline": [
+       {
+        "date": "2026-11-25",
+        "text": "Indices pulled back significantly from daily highs as traders reacted to negative cues from Asian and US markets, ending the day with caution.",
+        "link": "https://www.livemint.com/market/stock-market-news/rollercoaster-ride-in-stock-market-today-nifty-pares-gains-by-270-points-sensex-crashes-over-900-from-days-high-11795593625240.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "J.P. Morgan raised its outlook for the Nifty 50, suggesting Indian equities offer stability for investors moving away from volatile AI stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-j-p-morgan-calls-indian-stocks-a-safe-haven-from-ai-trades-sees-12-upside-key-reasons-11795710323279.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-28",
+        "text": "The Nifty index snapped its four-week winning streak, falling 0.75% as analysts issue cautious buy recommendations.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Nifty 50 faces key resistance at 25,900–26,100 as traders weigh rising crude prices and upcoming policy decisions.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Investors are utilizing derivatives to hedge against potential losses, signaling skepticism despite the recent positive monthly performance.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Indian market experienced its first weekly decline after four weeks of gains, driven by profit booking.",
+        "link": "https://www.livemint.com/market/stock-market-news/topperforming-stocks-these-5-shares-delivered-up-to-69-returns-this-week-despite-market-volatility-do-you-own-11795954807380.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Options traders are increasing defensive positions, signaling caution despite the recent surge in benchmark indices.",
+        "link": "https://www.livemint.com/market/options-show-skepticism-in-world-s-best-stock-market-this-month-11796003791902.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Indian benchmarks experienced a major rally, with the Sensex gaining over 1,700 points in a single session.",
+        "link": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "The Nifty is facing technical resistance at 25,800 as market participants wait for the central bank's interest rate announcement.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-06",
+        "text": "The market finished a volatile week with gains, setting the stage for developments related to upcoming US Fed decisions and FII flow.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Anticipated weak opening on Friday follows a sharp decline in the Sensex and Nifty on Thursday, with several companies like Adani Green and AU Small Finance Bank in the spotlight.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "GIFT Nifty signals are pointing to a gap-down start, mirroring the broader negative trend seen across Asian markets.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "b597def371ec",
-     "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
+     "id": "1c3cb0934d14",
+     "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+     "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
      "source": "Markets-Economic Times",
-     "published": "2026-12-10T13:34:35+00:00",
-     "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leaders",
-     "explain": null,
+     "published": "2026-12-11T02:30:57+00:00",
+     "summary": "Gold prices are declining toward a weekly loss due to ongoing interest rate hikes by the Federal Reserve.",
+     "explain": "The Federal Reserve is the US central bank. When they raise rates, it increases the return on cash and bonds, making gold less attractive because it doesn't pay interest or dividends. As a result, when investors expect more rate hikes, they move capital out of gold and into interest-bearing assets.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-precious-metals-market-correction",
+      "title": "Precious Metals Market Correction",
+      "so_far": "Precious metals like gold and silver are often treated as hedges against economic instability. Their prices are inversely related to interest rates; when central banks like the US Federal Reserve raise rates to fight inflation, the opportunity cost of holding non-yielding assets like gold increases, typically leading to price declines.",
+      "timeline": [
+       {
+        "date": "2026-11-27",
+        "text": "In November, gold futures dropped 13% and silver fell 20% on the domestic market.",
+        "link": "https://www.livemint.com/market/commodities/gold-vs-silver-precious-metals-prices-crashed-and-rebounded-which-of-them-could-deliver-better-returns-in-2027-11795767982019.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Gold and silver-backed assets are retreating, with market experts recommending gradual accumulation over impulsive trading.",
+        "link": "https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "MCX gold prices fell by over ₹2000 and silver by nearly ₹5000 on December 11, reflecting global downward pressure.",
+        "link": "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Spot gold dropped to $3,650.79 per ounce, its lowest point this month, as the Fed's latest 0.25% rate hike keeps downward pressure on the metal.",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     },
     {
-     "id": "78f7a83e386d",
-     "title": "Here’s what happened in crypto today",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-10T13:30:36+00:00",
-     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "c997399c7538",
-     "title": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
-     "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html",
+     "id": "97c73707e9f7",
+     "title": "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Morgan Stanley",
+     "link": "https://www.livemint.com/market/mark-to-market/kshaped-recovery-continues-urban-rural-consumption-gap-may-widen-says-upasana-chachra-of-morgan-stanley-11796895214413.html",
      "source": "mint - markets",
-     "published": "2026-12-10T13:28:31+00:00",
-     "summary": "Nifty prediction for tomorrow, December 11: Experts have warned of more profit-booking in the coming sessions. Nifty has immediate support in the range of 25,600 to 25,500, and resistance is seen in 25,900 to 26,000 zone",
-     "explain": null,
+     "published": "2026-12-11T02:30:46+00:00",
+     "summary": "Morgan Stanley economist warns that the gap between urban and rural consumption in India may continue to widen.",
+     "explain": "El Niño is a weather pattern that causes extreme changes in rainfall, often leading to droughts in India. Since a large portion of the rural economy depends on farming, poor rainfall results in lower income for farmers. This matters because lower rural spending limits overall national growth and harms companies that sell goods specifically to rural consumers.",
      "related": [],
-     "story": null
+     "story": {
+      "id": "markets-indian-economic-consumption-trends",
+      "title": "Indian Economic Consumption Trends",
+      "so_far": "In economics, a 'K-shaped recovery' describes a situation where different parts of an economy recover at vastly different rates. In India, this often refers to wealthy urban areas performing well while rural areas, dependent on agriculture, struggle with inflation, fluctuating crop yields, and stagnant wages.",
+      "timeline": [
+       {
+        "date": "2026-12-11",
+        "text": "Upasana Chachra notes that a potential El Niño could hurt agricultural output, further straining rural spending capacity.",
+        "link": "https://www.livemint.com/market/mark-to-market/kshaped-recovery-continues-urban-rural-consumption-gap-may-widen-says-upasana-chachra-of-morgan-stanley-11796895214413.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
     },
     {
-     "id": "003d250efbf9",
-     "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-     "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-10T13:20:33+00:00",
-     "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-     "explain": null,
-     "related": [],
-     "story": null
-    },
-    {
-     "id": "62f8438a8fd1",
-     "title": "Dow plunges 850 pts, S&amp;P falls 1% after Fed signals more aggressive stance on rates: Stock Market Live Update",
-     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
+     "id": "b329adf32b4d",
+     "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a gap-down start; Asian shares trade lower",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms",
      "source": "Markets-Economic Times",
-     "published": "2026-12-10T13:19:09+00:00",
-     "summary": "",
-     "explain": null,
-     "related": [],
-     "story": null
+     "published": "2026-12-11T01:47:01+00:00",
+     "summary": "Stock markets in Asia are trading lower, with GIFT Nifty indicating a negative start for India.",
+     "explain": "GIFT Nifty is a derivative contract traded on the GIFT City exchange in Gujarat, which tracks the performance of the Nifty 50 index. Because it trades even when the main Indian stock market is closed, it acts as a leading indicator, showing how global investors feel about Indian stocks before the local market officially rings the opening bell.",
+     "related": [
+      {
+       "date": "2026-10-28",
+       "title": "Stock market outlook for 28 Oct: Sensex, Nifty prediction - Jio Platforms IPO listing, GIFT Nifty, US and Asian markets",
+       "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-28-oct-sensex-nifty-prediction-jio-platforms-ipo-listing-gift-nifty-us-and-asian-markets-11793149578444.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-09",
+       "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-mm-bhel-share-price-09-november-2026/liveblog/135667960.cms",
+       "source": "Markets-Economic Times"
+      },
+      {
+       "date": "2026-11-19",
+       "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade mixed",
+       "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-green-share-price-19-november-2026/liveblog/135975324.cms",
+       "source": "Markets-Economic Times"
+      },
+      {
+       "date": "2026-12-04",
+       "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+       "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": {
+      "id": "markets-indian-stock-market-volatility",
+      "title": "Indian Stock Market Volatility",
+      "so_far": "The Nifty and Sensex are the two primary benchmarks for the Indian stock market. They track the performance of the largest companies across various sectors. Investors monitor global indices like the Dow Jones Industrial Average (DJIA) and the GIFT Nifty—an offshore derivative index—to predict how the Indian market might behave when it opens locally.",
+      "timeline": [
+       {
+        "date": "2026-11-25",
+        "text": "Indices pulled back significantly from daily highs as traders reacted to negative cues from Asian and US markets, ending the day with caution.",
+        "link": "https://www.livemint.com/market/stock-market-news/rollercoaster-ride-in-stock-market-today-nifty-pares-gains-by-270-points-sensex-crashes-over-900-from-days-high-11795593625240.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "J.P. Morgan raised its outlook for the Nifty 50, suggesting Indian equities offer stability for investors moving away from volatile AI stocks.",
+        "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-j-p-morgan-calls-indian-stocks-a-safe-haven-from-ai-trades-sees-12-upside-key-reasons-11795710323279.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-28",
+        "text": "The Nifty index snapped its four-week winning streak, falling 0.75% as analysts issue cautious buy recommendations.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Nifty 50 faces key resistance at 25,900–26,100 as traders weigh rising crude prices and upcoming policy decisions.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "Investors are utilizing derivatives to hedge against potential losses, signaling skepticism despite the recent positive monthly performance.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+        "source": "Markets-Economic Times"
+       },
+       {
+        "date": "2026-11-29",
+        "text": "The Indian market experienced its first weekly decline after four weeks of gains, driven by profit booking.",
+        "link": "https://www.livemint.com/market/stock-market-news/topperforming-stocks-these-5-shares-delivered-up-to-69-returns-this-week-despite-market-volatility-do-you-own-11795954807380.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Options traders are increasing defensive positions, signaling caution despite the recent surge in benchmark indices.",
+        "link": "https://www.livemint.com/market/options-show-skepticism-in-world-s-best-stock-market-this-month-11796003791902.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-11-30",
+        "text": "Indian benchmarks experienced a major rally, with the Sensex gaining over 1,700 points in a single session.",
+        "link": "https://www.livemint.com/market/stock-market-news/bull-trend-on-dalal-street-sensex-rises-1200-points-nifty-near-26k-why-is-market-rising-today-3-reasons-to-explain-11796028241277.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-04",
+        "text": "The Nifty is facing technical resistance at 25,800 as market participants wait for the central bank's interest rate announcement.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-06",
+        "text": "The market finished a volatile week with gains, setting the stage for developments related to upcoming US Fed decisions and FII flow.",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Anticipated weak opening on Friday follows a sharp decline in the Sensex and Nifty on Thursday, with several companies like Adani Green and AU Small Finance Bank in the spotlight.",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "GIFT Nifty signals are pointing to a gap-down start, mirroring the broader negative trend seen across Asian markets.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
     }
    ]
   }
