@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T07:38:31.774485+00:00",
- "prices_generated": "2026-12-17T16:12:28.737283+00:00",
+ "generated": "2026-12-17T16:46:57.284345+00:00",
+ "prices_generated": "2026-12-17T16:46:57.284345+00:00",
  "ai": "gemini",
- "pulse": "Indian markets showed mixed performance today, with the Nifty dipping slightly while the Sensex saw a modest gain as investors weighed specific company updates like HDFC Bank’s ESG rating against broader regional trends. U.S. indices moved significantly higher, likely driven by positive investor sentiment that outweighed political headlines. Meanwhile, major cryptocurrencies, gold, and silver saw strong rallies, possibly reflecting a shift in market appetite for high-growth digital assets and traditional safe-haven commodities.",
+ "pulse": null,
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -52,39 +52,6 @@
   "MSFT"
  ],
  "quotes": {
-  "^NSEI": {
-   "symbol": "^NSEI",
-   "name": "Nifty 50",
-   "price": 25660.25,
-   "change": -6.4492,
-   "pct": -0.03,
-   "pct_1m": 1.07,
-   "spark": [
-    25387.4004,
-    25227.9492,
-    25514.3008,
-    25800.5996,
-    25349.6504,
-    25819.25,
-    25884.5,
-    25607.1992,
-    26150.5508,
-    25893.25,
-    25670.0,
-    25648.5,
-    25698.9004,
-    25921.1992,
-    25935.3496,
-    25963.3496,
-    25719.4492,
-    25921.8008,
-    25931.5,
-    25900.5996,
-    25666.6992,
-    25660.25
-   ],
-   "asof": "2026-12-17"
-  },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
@@ -154,10 +121,10 @@
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7139.9399,
-   "change": 165.8599,
-   "pct": 2.38,
-   "pct_1m": -2.73,
+   "price": 7165.3701,
+   "change": 191.29,
+   "pct": 2.74,
+   "pct_1m": -2.39,
    "spark": [
     7340.5298,
     7323.6299,
@@ -180,17 +147,17 @@
     6984.5801,
     6893.46,
     6974.0801,
-    7139.9399
+    7165.3701
    ],
    "asof": "2026-12-17"
   },
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 24188.3984,
-   "change": 739.8984,
-   "pct": 3.16,
-   "pct_1m": -0.58,
+   "price": 24295.4961,
+   "change": 846.9961,
+   "pct": 3.61,
+   "pct_1m": -0.14,
    "spark": [
     24328.3809,
     24429.8809,
@@ -213,17 +180,17 @@
     23308.75,
     23106.4297,
     23448.5,
-    24188.3984
+    24295.4961
    ],
    "asof": "2026-12-17"
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 48687.0781,
-   "change": 770.6562,
-   "pct": 1.61,
-   "pct_1m": -4.08,
+   "price": 48821.8711,
+   "change": 905.4492,
+   "pct": 1.89,
+   "pct_1m": -3.82,
    "spark": [
     50759.4219,
     50198.1719,
@@ -246,17 +213,17 @@
     48499.5508,
     47713.5117,
     47916.4219,
-    48687.0781
+    48821.8711
    ],
    "asof": "2026-12-17"
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 45463.3594,
-   "change": 1474.8203,
-   "pct": 3.35,
-   "pct_1m": -29.94,
+   "price": 45695.5781,
+   "change": 1707.0391,
+   "pct": 3.88,
+   "pct_1m": -29.58,
    "spark": [
     64893.9453,
     62987.2656,
@@ -288,17 +255,17 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45463.3594
+    45695.5781
    ],
    "asof": "2026-12-17"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1466.15,
-   "change": 107.3107,
-   "pct": 7.9,
-   "pct_1m": -19.57,
+   "price": 1474.42,
+   "change": 115.5807,
+   "pct": 8.51,
+   "pct_1m": -19.12,
    "spark": [
     1822.9613,
     1774.7491,
@@ -330,17 +297,17 @@
     1383.4368,
     1379.5851,
     1358.8394,
-    1466.15
+    1474.42
    ],
    "asof": "2026-12-17"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 57.13,
-   "change": 2.9759,
-   "pct": 5.5,
-   "pct_1m": -23.93,
+   "price": 57.57,
+   "change": 3.4159,
+   "pct": 6.31,
+   "pct_1m": -23.35,
    "spark": [
     75.1052,
     73.6228,
@@ -372,7 +339,7 @@
     55.7936,
     54.8685,
     54.1541,
-    57.13
+    57.57
    ],
    "asof": "2026-12-17"
   },
@@ -413,10 +380,10 @@
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 98.7955,
-   "change": -0.1215,
-   "pct": -0.12,
-   "pct_1m": -4.3,
+   "price": 98.8504,
+   "change": -0.0666,
+   "pct": -0.07,
+   "pct_1m": -4.24,
    "spark": [
     103.23,
     102.673,
@@ -440,17 +407,17 @@
     96.699,
     98.958,
     98.917,
-    98.7955
+    98.8504
    ],
    "asof": "2026-12-17"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0707,
-   "change": -0.0053,
-   "pct": -0.49,
-   "pct_1m": -2.65,
+   "price": 1.0716,
+   "change": -0.0044,
+   "pct": -0.41,
+   "pct_1m": -2.57,
    "spark": [
     1.0998,
     1.0993,
@@ -474,17 +441,17 @@
     1.0785,
     1.0743,
     1.076,
-    1.0707
+    1.0716
    ],
    "asof": "2026-12-17"
   },
   "GBPINR=X": {
    "symbol": "GBPINR=X",
    "name": "GBP/INR",
-   "price": 117.7044,
-   "change": -0.4579,
-   "pct": -0.39,
-   "pct_1m": -4.99,
+   "price": 117.8641,
+   "change": -0.2982,
+   "pct": -0.25,
+   "pct_1m": -4.86,
    "spark": [
     123.8842,
     123.4515,
@@ -508,17 +475,17 @@
     119.4155,
     118.4285,
     118.1623,
-    117.7044
+    117.8641
    ],
    "asof": "2026-12-17"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3692.5,
-   "change": 53.7,
-   "pct": 1.48,
-   "pct_1m": -4.44,
+   "price": 3696.3999,
+   "change": 57.5999,
+   "pct": 1.58,
+   "pct_1m": -4.34,
    "spark": [
     3864.2,
     3741.8999,
@@ -541,17 +508,17 @@
     3689.6001,
     3738.1001,
     3638.8,
-    3692.5
+    3696.3999
    ],
    "asof": "2026-12-17"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 43.36,
-   "change": 1.979,
-   "pct": 4.78,
-   "pct_1m": -8.31,
+   "price": 43.25,
+   "change": 1.869,
+   "pct": 4.52,
+   "pct_1m": -8.54,
    "spark": [
     47.288,
     44.999,
@@ -574,17 +541,17 @@
     41.73,
     42.938,
     41.381,
-    43.36
+    43.25
    ],
    "asof": "2026-12-17"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 80.78,
-   "change": 2.44,
-   "pct": 3.11,
-   "pct_1m": -6.08,
+   "price": 81.26,
+   "change": 2.92,
+   "pct": 3.73,
+   "pct_1m": -5.52,
    "spark": [
     86.01,
     83.26,
@@ -607,17 +574,17 @@
     77.52,
     76.08,
     78.34,
-    80.78
+    81.26
    ],
    "asof": "2026-12-17"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 87.09,
-   "change": 0.91,
-   "pct": 1.06,
-   "pct_1m": -6.5,
+   "price": 87.65,
+   "change": 1.47,
+   "pct": 1.71,
+   "pct_1m": -5.89,
    "spark": [
     93.14,
     91.95,
@@ -640,7 +607,7 @@
     84.78,
     83.17,
     86.18,
-    87.09
+    87.65
    ],
    "asof": "2026-12-17"
   },
@@ -779,10 +746,10 @@
   "AAPL": {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 327.98,
-   "change": 1.41,
-   "pct": 0.43,
-   "pct_1m": -6.8,
+   "price": 328.54,
+   "change": 1.97,
+   "pct": 0.6,
+   "pct_1m": -6.64,
    "spark": [
     351.91,
     352.45,
@@ -805,17 +772,17 @@
     332.67,
     327.68,
     326.57,
-    327.98
+    328.54
    ],
    "asof": "2026-12-17"
   },
   "NVDA": {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 134.52,
-   "change": 11.24,
-   "pct": 9.12,
-   "pct_1m": -13.33,
+   "price": 136.17,
+   "change": 12.89,
+   "pct": 10.46,
+   "pct_1m": -12.27,
    "spark": [
     155.2119,
     150.7191,
@@ -838,17 +805,17 @@
     123.62,
     119.22,
     123.28,
-    134.52
+    136.17
    ],
    "asof": "2026-12-17"
   },
   "MSFT": {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 438.83,
-   "change": 16.54,
-   "pct": 3.92,
-   "pct_1m": -13.15,
+   "price": 441.44,
+   "change": 19.15,
+   "pct": 4.53,
+   "pct_1m": -12.63,
    "spark": [
     505.2639,
     507.31,
@@ -871,7 +838,7 @@
     428.19,
     422.28,
     422.29,
-    438.83
+    441.44
    ],
    "asof": "2026-12-17"
   }
@@ -965,377 +932,339 @@
    "label": "India",
    "articles": [
     {
-     "id": "c42bf956268d",
-     "title": "Fire At Building Housing Bengal Poll Body Chief's Office, Many Feared Trapped",
-     "link": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-17T06:48:39+00:00",
-     "summary": "A fire broke out in a building housing the West Bengal Chief Electoral Officer's office in Kolkata, prompting a search and rescue operation for people feared trapped inside.",
-     "explain": "A major fire has occurred at a government building in Kolkata that houses the state's top election official. This is significant because the office manages voter databases and election logistics, and the incident highlights ongoing concerns about fire safety and emergency response equipment, such as ladder reach, in major Indian cities.",
-     "related": [],
-     "story": {
-      "id": "india-fire-at-west-bengal-electoral-office",
-      "title": "Fire at West Bengal Electoral Office",
-      "so_far": "The Chief Electoral Officer (CEO) of West Bengal is the official responsible for overseeing fair and transparent election processes within the state. The office is located in a high-density area of Kolkata, where fire safety standards for older commercial and administrative buildings are a periodic subject of public concern.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "A fire broke out in a building housing the West Bengal Chief Electoral Officer's office in Kolkata, prompting a search and rescue operation for people feared trapped inside.",
-        "link": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "Three people have been rescued while fire services continue to search for others still trapped on higher floors.",
-        "link": "https://www.thehindu.com/news/cities/kolkata/major-fire-breaks-out-at-building-housing-bengal-ceo-office/article71825756.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "e51a8df781f5",
-     "title": "Mayawati's BSP Releases 2nd List Of 25 Candidates For UP Assembly Polls",
-     "link": "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-17T06:37:20+00:00",
-     "summary": "The Bahujan Samaj Party (BSP) released its second list of 25 candidates for the upcoming 2027 Uttar Pradesh Assembly elections, reiterating its strategy to run independently.",
-     "explain": "The BSP is a prominent regional political party. By announcing candidates early and choosing to run alone, the party is attempting to position itself as a viable alternative to the dominant national parties, signaling their commitment to a specific voter base ahead of the 2027 state elections.",
-     "related": [
-      {
-       "date": "2026-10-31",
-       "title": "AAP Names Candidates For 40 Seats In 2027 Punjab Assembly Polls: Full List",
-       "link": "https://www.ndtv.com/india-news/aap-bhagwant-mann-sanjeev-arora-punjab-assembly-polls-candidates-list-12262639#publisher=newsstand",
-       "source": "NDTV News Search Records Found 1000"
-      },
-      {
-       "date": "2026-10-31",
-       "title": "AAP announces first list of 40 candidates for 2027 Punjab Assembly elections",
-       "link": "https://www.thehindu.com/news/national/punjab/aap-announces-list-of-40-candidates-for-punjab-polls/article71648551.ece",
-       "source": "India Latest News: Top National Headline"
-      },
-      {
-       "date": "2026-11-25",
-       "title": "‘Should have avoided’: Congress on SP declaring list of five candidates for U.P. polls",
-       "link": "https://www.thehindu.com/news/national/uttar-pradesh/should-have-avoided-congress-on-sp-declaring-list-of-five-candidates-for-up-polls/article71741782.ece",
-       "source": "India Latest News: Top National Headline"
-      }
-     ],
-     "story": {
-      "id": "india-up-2027-assembly-election-preparations",
-      "title": "UP 2027 Assembly Election Preparations",
-      "so_far": "Uttar Pradesh, India's most populous state, is a crucial political battleground. The BSP, led by former CM Mayawati, traditionally focuses on the Dalit vote bank and has recently emphasized a 'standalone' electoral strategy to differentiate itself from the major BJP and INDIA bloc coalitions.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The Bahujan Samaj Party (BSP) released its second list of 25 candidates for the upcoming 2027 Uttar Pradesh Assembly elections, reiterating its strategy to run independently.",
-        "link": "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The party added 25 more candidates to its roster, specifically highlighting names for reserved constituencies like Ramnagar Maniharan.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7f8c3246f3b7",
-     "title": "2 Indians Among 4 Missing After Chinese Bulk Carrier Sinks In Gulf Of Aden",
-     "link": "https://www.ndtv.com/india-news/2-indians-among-4-missing-after-chinese-bulk-carrier-sinks-in-gulf-of-aden-12476216#publisher=newsstand",
-     "source": "NDTV News Search Records Found 1000",
-     "published": "2026-12-17T06:35:17+00:00",
-     "summary": "Two Indian nationals are among four crew members missing after a Chinese cargo ship, MV Lilac, sank off the coast of Djibouti in the Gulf of Aden.",
-     "explain": "A cargo ship sank due to an unspecified maritime emergency, leaving two Indians missing. This matter involves international maritime law and coordination between the Indian government and foreign authorities to track and rescue sailors caught in accidents while working on international vessels.",
-     "related": [],
-     "story": {
-      "id": "india-search-for-missing-indian-sailors",
-      "title": "Search for Missing Indian Sailors",
-      "so_far": "The Gulf of Aden is a major international shipping lane where many Indian merchant mariners work for global shipping companies. Maritime accidents in this region often involve international rescue coordination and direct involvement from the Indian Ministry of Ports, Shipping, and Waterways.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Two Indian nationals are among four crew members missing after a Chinese cargo ship, MV Lilac, sank off the coast of Djibouti in the Gulf of Aden.",
-        "link": "https://www.ndtv.com/india-news/2-indians-among-4-missing-after-chinese-bulk-carrier-sinks-in-gulf-of-aden-12476216#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "19 of the 23 total crew members have been confirmed safe, narrowing the search to the four missing individuals, including two Indians.",
-        "link": "https://www.thehindu.com/news/national/two-indians-among-four-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti/article71825786.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "db40429a47ad",
-     "title": "2027 Uttar Pradesh Assembly polls: BSP releases second list of 25 candidates",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece",
+     "id": "b1442ac0ef8c",
+     "title": "Welcome ceremony for PM Modi at IGI Airport cancelled due to Bengal mine tragedy",
+     "link": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T06:19:15+00:00",
-     "summary": "The BSP announced further candidate nominations for the 2027 UP Assembly elections, including specific selections for reserved seats.",
-     "explain": "In India, 'reserved seats' are constituencies where candidates must belong to Scheduled Castes or Scheduled Tribes to ensure representation of historically marginalized communities in the state legislature.",
-     "related": [
-      {
-       "date": "2026-10-31",
-       "title": "AAP Names Candidates For 40 Seats In 2027 Punjab Assembly Polls: Full List",
-       "link": "https://www.ndtv.com/india-news/aap-bhagwant-mann-sanjeev-arora-punjab-assembly-polls-candidates-list-12262639#publisher=newsstand",
-       "source": "NDTV News Search Records Found 1000"
-      },
-      {
-       "date": "2026-10-31",
-       "title": "AAP announces first list of 40 candidates for 2027 Punjab Assembly elections",
-       "link": "https://www.thehindu.com/news/national/punjab/aap-announces-list-of-40-candidates-for-punjab-polls/article71648551.ece",
-       "source": "India Latest News: Top National Headline"
-      }
-     ],
-     "story": {
-      "id": "india-up-2027-assembly-election-preparations",
-      "title": "UP 2027 Assembly Election Preparations",
-      "so_far": "Uttar Pradesh, India's most populous state, is a crucial political battleground. The BSP, led by former CM Mayawati, traditionally focuses on the Dalit vote bank and has recently emphasized a 'standalone' electoral strategy to differentiate itself from the major BJP and INDIA bloc coalitions.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The Bahujan Samaj Party (BSP) released its second list of 25 candidates for the upcoming 2027 Uttar Pradesh Assembly elections, reiterating its strategy to run independently.",
-        "link": "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The party added 25 more candidates to its roster, specifically highlighting names for reserved constituencies like Ramnagar Maniharan.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "895f9c08bbf4",
-     "title": "Major fire breaks out at building housing Bengal CEO office, several feared trapped",
-     "link": "https://www.thehindu.com/news/cities/kolkata/major-fire-breaks-out-at-building-housing-bengal-ceo-office/article71825756.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T05:40:42+00:00",
-     "summary": "Emergency personnel have evacuated three people from the building housing the West Bengal CEO's office as fire containment efforts continue.",
-     "explain": "This update confirms that the fire situation remains active and life-threatening, requiring ongoing intervention from the fire brigade to reach people stranded in a multistory government structure.",
+     "published": "2026-12-17T16:43:00+00:00",
+     "summary": "Prime Minister Modi's return from a four-nation diplomatic tour has been altered, with the planned welcome ceremony at IGI Airport cancelled.",
+     "explain": "When a national tragedy occurs, Indian political leaders often cancel ceremonial events to express solidarity and respect for the victims. In this case, the cancellation reflects the gravity of the coal mine explosion in West Bengal.",
      "related": [],
      "story": {
-      "id": "india-fire-at-west-bengal-electoral-office",
-      "title": "Fire at West Bengal Electoral Office",
-      "so_far": "The Chief Electoral Officer (CEO) of West Bengal is the official responsible for overseeing fair and transparent election processes within the state. The office is located in a high-density area of Kolkata, where fire safety standards for older commercial and administrative buildings are a periodic subject of public concern.",
+      "id": "india-international-diplomatic-visit-to-india",
+      "title": "International Diplomatic Visit to India",
+      "so_far": "India and Canada have experienced a period of diplomatic friction over the past year, primarily due to disputes over allegations regarding internal security concerns and political activities in the diaspora. Both nations are now taking steps to normalize economic and security ties through structured dialogue.",
       "timeline": [
        {
-        "date": "2026-12-17",
-        "text": "A fire broke out in a building housing the West Bengal Chief Electoral Officer's office in Kolkata, prompting a search and rescue operation for people feared trapped inside.",
-        "link": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "Three people have been rescued while fire services continue to search for others still trapped on higher floors.",
-        "link": "https://www.thehindu.com/news/cities/kolkata/major-fire-breaks-out-at-building-housing-bengal-ceo-office/article71825756.ece",
+        "date": "2026-12-08",
+        "text": "Trade negotiations between India and Canada are nearing a conclusion, with high expectations for a deal to be signed during the Prime Minister's visit.",
+        "link": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
         "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "56777bb1d21a",
-     "title": "Two Indians among four missing after Chinese-flagged cargo ship sinks off Djibouti",
-     "link": "https://www.thehindu.com/news/national/two-indians-among-four-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti/article71825786.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T05:40:27+00:00",
-     "summary": "Nineteen crew members have been rescued after the MV Lilac sank, but the search continues for the four remaining missing individuals.",
-     "explain": "This update clarifies the scale of the rescue operation, confirming that the vast majority of the crew has survived while efforts to locate the remaining four continue in the Gulf of Aden.",
-     "related": [],
-     "story": {
-      "id": "india-search-for-missing-indian-sailors",
-      "title": "Search for Missing Indian Sailors",
-      "so_far": "The Gulf of Aden is a major international shipping lane where many Indian merchant mariners work for global shipping companies. Maritime accidents in this region often involve international rescue coordination and direct involvement from the Indian Ministry of Ports, Shipping, and Waterways.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Two Indian nationals are among four crew members missing after a Chinese cargo ship, MV Lilac, sank off the coast of Djibouti in the Gulf of Aden.",
-        "link": "https://www.ndtv.com/india-news/2-indians-among-4-missing-after-chinese-bulk-carrier-sinks-in-gulf-of-aden-12476216#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "19 of the 23 total crew members have been confirmed safe, narrowing the search to the four missing individuals, including two Indians.",
-        "link": "https://www.thehindu.com/news/national/two-indians-among-four-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti/article71825786.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "327a9cf04fe2",
-     "title": "Punjab Congress leader murder: Shooters' Alto car spotted in Nayagaon area, search on",
-     "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-shooters-alto-car-spotted-in-nayagaon-area-search-on/article71826094.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T07:33:36+00:00",
-     "summary": "Police are searching for the suspects involved in the murder of a Punjab Congress leader after their getaway vehicle was spotted.",
-     "explain": "The murder of a political figure creates significant tension. Police use forensic and surveillance data, such as tracking vehicles, to apprehend suspects and ensure that political violence is addressed through legal proceedings rather than vigilantism.",
-     "related": [],
-     "story": {
-      "id": "india-crime-and-investigation-reports",
-      "title": "Crime and Investigation Reports",
-      "so_far": "Ragging, or the harassment and humiliation of junior students by seniors, remains a severe issue in Indian educational institutions despite strict anti-ragging laws. Cases often involve complex internal investigations and police intervention when physical or mental harm is reported.",
-      "timeline": [
-       {
-        "date": "2026-12-05",
-        "text": "An FIR has been filed against a legislator following allegations of sexual harassment and attempted bribery.",
-        "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Police in Kozhikode dismantled a vehicle theft ring, recovering 30 stolen bikes.",
-        "link": "https://www.thehindu.com/news/national/kerala/inter-state-vehicle-theft-two-held-in-kozhikode-30-motorcycles-recovered/article71784099.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "Authorities are investigating the authenticity of the weapons and the suspect's potential involvement in a broader criminal forgery network.",
-        "link": "https://www.thehindu.com/news/cities/mumbai/woman-working-in-entertainment-industry-arrested-with-four-pistols-in-mumbai-forgery-angle-under-probe/article71787351.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "A suspect has been arrested following the death, which occurred amid an altercation.",
-        "link": "https://www.thehindu.com/news/cities/bangalore/man-killed-during-altercation-between-two-women-in-chickballapur/article71786902.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-07",
-        "text": "The court has permitted temporary release from custody for personal family reasons.",
-        "link": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-grants-interim-bail-to-pavithra-gowda-to-attend-brothers-wedding/article71787676.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "The suspect revealed the illegal consignment was sourced from Mandsaur, Madhya Pradesh.",
-        "link": "https://www.ndtv.com/india-news/drugs-worth-rs-4-86-crore-seized-at-kolkatas-howrah-station-1-arrested-12442237#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
        },
        {
         "date": "2026-12-12",
-        "text": "Dr. Amit Bansal was arrested for laundering proceeds of crime generated through the illegal sale of controlled medicinal tablets.",
-        "link": "https://www.thehindu.com/news/national/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-crore-drug-racket/article71806787.ece",
+        "text": "Modi spoke at a rally in Toronto and praised the leadership of Canadian PM Mark Carney, signaling a new phase of economic cooperation.",
+        "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-12",
+        "text": "External Affairs Minister Jaishankar and NSA Ajit Doval accompanied the PM, underscoring the strategic importance of the visit.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "India and Canada have finalized a new trade deal expected to be operational within five months.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "Modi confirmed that India and Canada will collaborate on countering extremism and radicalization alongside their economic agreements.",
+        "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "The diplomatic engagement highlights India's ongoing security concerns regarding pro-Khalistani elements within Canada.",
+        "link": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "The Prime Minister held discussions with the German Chancellor on the sidelines of the G20.",
+        "link": "https://www.thehindu.com/news/international/pm-modi-meets-german-chancellor-merz-in-miami/article71811969.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "The Prime Minister is attending the G20 Summit in Miami, where he is scheduled to hold multiple high-level meetings.",
+        "link": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-14",
-        "text": "Police arrested two suspects following the rescue of a retired doctor who was held captive for months in a multi-crore extortion scheme.",
-        "link": "https://www.thehindu.com/news/national/telangana/retired-doctor-rescued-after-months-in-captivity-two-arrested-in-9-crore-extortion-case/article71814638.ece",
+        "text": "The Indian Prime Minister held a bilateral meeting with the U.K. Prime Minister on the sidelines of the G20 meeting in Miami.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-meets-his-uk-counterpart-burnham-in-miami-ahead-of-g20-meeting/article71812621.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-14",
+        "text": "Opposition leaders are questioning the government about potential concessions made during the Prime Minister's Canadian diplomatic visit.",
+        "link": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-15",
-        "text": "Police have filed a cross-complaint of sexual harassment against an alleged ragging victim, while the original accused ragging students have been released on bail.",
-        "link": "https://www.thehindu.com/news/national/kerala/twist-in-kochi-ragging-case-as-police-book-victim-in-sexual-harassment-case-accused-in-ragging-case-granted-bail/article71814511.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-15",
-        "text": "The Lawrence Bishnoi gang claimed responsibility for a shooting outside a prominent media production office in Mumbai.",
-        "link": "https://www.ndtv.com/india-news/bullets-fired-outside-producer-ekta-kapoors-balaji-telefilms-office-in-mumbai-lawrence-bishnoi-gang-takes-responsibility-12468721#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-15",
-        "text": "The death toll has climbed to five as the military joins the search and rescue efforts at the collapsed mine.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+        "text": "India and Canada have formed a new Joint Security Task Force to formalize cooperation on security and migration issues.",
+        "link": "https://www.thehindu.com/news/national/india-and-canada-move-from-bickering-to-cooperation-on-security-issues/article71815120.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-17",
-        "text": "The investigation into a political leader's murder has progressed with the identification of a suspect vehicle in the Nayagaon area.",
-        "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-shooters-alto-car-spotted-in-nayagaon-area-search-on/article71826094.ece",
+        "text": "The PM's scheduled welcome ceremony at IGI Airport on December 18 has been cancelled to mourn the victims of the West Bengal mine tragedy.",
+        "link": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "24987e0d8f15",
-     "title": "Telangana sets up charitable trust to mobilise donations for strengthening govt schools",
-     "link": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-charitable-trust-to-mobilise-donations-for-strengthening-govt-schools/article71822730.ece",
+     "id": "886823714258",
+     "title": "Jharkhand Police detain hundreds of students heading to Ranchi for protests",
+     "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-police-detain-hundreds-of-students-heading-to-ranchi-for-protests/article71827207.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T07:32:37+00:00",
-     "summary": "Telangana has established a charitable trust to accept CSR contributions for the improvement of government schools.",
-     "explain": "Telangana is creating a formal mechanism to encourage private companies to fund public schools. By qualifying these donations as CSR, the government makes it financially attractive for businesses to contribute to improving facilities in state-run schools.",
+     "published": "2026-12-17T16:43:05+00:00",
+     "summary": "Jharkhand police detained hundreds of students traveling to Ranchi for protests, sparking backlash from the opposition BJP.",
+     "explain": "The detention of protesters is a common administrative tactic used by police in India to prevent large-scale public gatherings or potential violence. The opposition's reaction in the Legislative Assembly highlights the ongoing struggle for political influence in the state.",
      "related": [],
      "story": {
-      "id": "india-telangana-government-school-support",
-      "title": "Telangana Government School Support",
-      "so_far": "In India, Corporate Social Responsibility (CSR) is a mandate requiring profitable companies to spend a portion of their profits on social welfare projects. Education is a common focus for these investments to bridge the infrastructure gap in public institutions.",
+      "id": "india-jharkhand-student-protests-and-political",
+      "title": "Jharkhand Student Protests and Political Unrest",
+      "so_far": "Protests in Jharkhand often emerge from youth dissatisfaction regarding employment, education, and recruitment policies. The state's political climate is marked by intense friction between the ruling JMM-led coalition and the opposition BJP, with both sides frequently utilizing street protests and legislative sessions to advance their narratives.",
       "timeline": [
        {
         "date": "2026-12-17",
-        "text": "Telangana has established a charitable trust to accept CSR contributions for the improvement of government schools.",
-        "link": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-charitable-trust-to-mobilise-donations-for-strengthening-govt-schools/article71822730.ece",
+        "text": "Hundreds of students heading to Ranchi for demonstrations were detained by police, prompting BJP legislators to accuse the Hemant Soren-led government of harassment.",
+        "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-police-detain-hundreds-of-students-heading-to-ranchi-for-protests/article71827207.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "c83e050d233a",
-     "title": "Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight",
-     "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+     "id": "8515477a139f",
+     "title": "B-SMILE invites tenders for white-topping 158 km of roads across Bengaluru",
+     "link": "https://www.thehindu.com/news/cities/bangalore/b-smile-invites-tenders-for-white-topping-158-km-of-roads-across-bengaluru/article71828204.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T07:32:29+00:00",
-     "summary": "Mohali District Congress Committee president Kamal Kishore was shot dead by assailants in Chandigarh.",
-     "explain": "This refers to the targeted killing of a high-ranking political figure. Such events are significant because they heighten security concerns and provoke sharp political debate regarding the state administration's ability to maintain public safety and suppress criminal activity.",
+     "published": "2026-12-17T16:42:27+00:00",
+     "summary": "Bengaluru authorities have opened tenders to white-top 158 kilometers of city roads to improve durability.",
+     "explain": "White-topping is a method of road construction aimed at making surfaces more resilient to heavy traffic and monsoon-related wear and tear. It is a key strategy for municipal authorities to reduce the frequency of potholes that plague the city.",
+     "related": [],
+     "story": {
+      "id": "india-bengaluru-infrastructure-development",
+      "title": "Bengaluru Infrastructure Development",
+      "so_far": "Bengaluru, India's tech capital, frequently struggles with traffic congestion and road quality issues due to rapid urban expansion. 'White-topping' refers to the process of covering asphalt roads with a layer of concrete, which is significantly more durable and requires less maintenance during the rainy season.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "The city has invited tenders for a major road infrastructure project covering 158 kilometers.",
+        "link": "https://www.thehindu.com/news/cities/bangalore/b-smile-invites-tenders-for-white-topping-158-km-of-roads-across-bengaluru/article71828204.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "31af1761ebad",
+     "title": "SRM School of Law announces 400 scholarships worth ₹3 crore",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/srm-school-of-law-announces-400-scholarships-worth-3-crore/article71827828.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-17T16:40:32+00:00",
+     "summary": "SRM School of Law has launched a scholarship program providing ₹3 crore to 400 students to promote educational diversity.",
+     "explain": "Scholarships are essential tools for private universities to attract a wider range of students, including those from other states, which helps build a diverse campus culture. The allocation of ₹3 crore for these scholarships signifies a major commitment to institutional expansion.",
+     "related": [],
+     "story": {
+      "id": "india-higher-education-scholarships",
+      "title": "Higher Education Scholarships",
+      "so_far": "Educational institutions in India frequently offer merit or need-based scholarships to attract talent from across the country. Such initiatives aim to broaden student demographics and ensure equitable access to professional degrees like law.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "SRM School of Law announced a significant financial aid package focused on geographic diversity among its student body.",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/srm-school-of-law-announces-400-scholarships-worth-3-crore/article71827828.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e5f49888c743",
+     "title": "Bengal mine explosion LIVE: Officials say three more bodies recovered, death toll rises to 36",
+     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-17T16:37:27+00:00",
+     "summary": "The death toll from the coal mine explosion in West Bengal has risen to 36, with police issuing lookout notices for two directors of the operating company.",
+     "explain": "A 'lookout notice' is a legal document issued by police to ensure that specific individuals, such as suspects in a crime, do not flee the country. It signals an active criminal investigation into the management responsible for the safety of the mine.",
      "related": [
       {
+       "date": "2026-12-15",
+       "title": "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+       "source": "India Latest News: Top National Headline"
+      },
+      {
        "date": "2026-12-16",
-       "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
-       "link": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
-       "source": "NDTV News Search Records Found 1000"
+       "title": "Bengal mine explosion LIVE updates: Death toll rises to 18 as rescuers find 10 more bodies",
+       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+       "source": "India Latest News: Top National Headline"
       }
      ],
      "story": {
-      "id": "india-political-violence-in-punjab",
-      "title": "Political Violence in Punjab",
-      "so_far": "Political tensions in Punjab often involve clashes between major parties and concerns over regional security. The state has previously faced periods of instability marked by threats to public officials and political activists.",
+      "id": "india-west-bengal-mine-tragedy",
+      "title": "West Bengal Mine Tragedy",
+      "so_far": "Mining accidents in India, particularly in coal-rich belts like Asansol, often involve questions of regulatory oversight, safety compliance, and corporate accountability. Authorities must determine if illegal mining or safety negligence contributed to such fatal disasters.",
       "timeline": [
        {
-        "date": "2026-12-16",
-        "text": "A senior Congress party leader was assassinated, leading to opposition accusations of a total breakdown in law and order.",
-        "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+        "date": "2026-12-17",
+        "text": "The official death toll has reached 36 as recovery efforts continue at the Chinakuri mine site.",
+        "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-16",
-        "text": "Investigators have recovered specific forensic evidence from the scene of the Congress leader's murder.",
-        "link": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
+        "date": "2026-12-17",
+        "text": "Experts have warned that methane gas accumulation in the mine could trigger further explosions as recovery teams search for more victims.",
+        "link": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
         "source": "NDTV News Search Records Found 1000"
        }
       ]
      }
     },
     {
-     "id": "fa82e16c49d6",
-     "title": "T.N. Minister Rajmohan flags off The Hindu Lit for Life mobile library in Chennai",
-     "link": "https://www.thehindu.com/lit-for-life/tn-minister-rajmohan-flags-off-the-hindu-lit-for-life-mobile-library-in-chennai/article71825944.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-17T07:27:36+00:00",
-     "summary": "A mobile library initiative has been launched in Chennai to promote literacy ahead of an upcoming literature festival.",
-     "explain": "The 'The Hindu Lit for Life' is a well-known literary event in India. Using a mobile library to tour the city is an outreach strategy to encourage reading and build public awareness for the main festival, which will be held at a local school in January.",
+     "id": "c82dca71e84c",
+     "title": "Sanjay Jha's Real Job As JDU Chief: Preparing The Ground For Nishant Kumar",
+     "link": "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-17T16:36:08+00:00",
+     "summary": "Reports suggest JDU leader Sanjay Jha is positioning Nishant Kumar, son of Bihar CM Nitish Kumar, for a significant political role.",
+     "explain": "In Indian politics, 'preparing the ground' often refers to strategic political positioning, such as increasing a leader's public profile or influence within party committees, to eventually facilitate a transition of power.",
      "related": [],
      "story": {
-      "id": "india-chennai-literary-and-cultural-initiative",
-      "title": "Chennai Literary and Cultural Initiatives",
-      "so_far": "Cultural festivals and literature events in major Indian cities like Chennai serve as platforms for civic engagement and public interest in arts and education. These events often feature collaborations between private cultural organizations and state officials.",
+      "id": "india-bihar-political-leadership-shifts",
+      "title": "Bihar Political Leadership Shifts",
+      "so_far": "The Janata Dal (United) is a central player in Bihar politics, historically led by Nitish Kumar. Succession planning and the influence of senior party lieutenants are constant subjects of media speculation and internal political analysis.",
       "timeline": [
        {
         "date": "2026-12-17",
-        "text": "A mobile library initiative has been launched in Chennai to promote literacy ahead of an upcoming literature festival.",
-        "link": "https://www.thehindu.com/lit-for-life/tn-minister-rajmohan-flags-off-the-hindu-lit-for-life-mobile-library-in-chennai/article71825944.ece",
+        "text": "Sanjay Jha's current activities are being interpreted as groundwork for the political future of Nishant Kumar within the JDU framework.",
+        "link": "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       }
+      ]
+     }
+    },
+    {
+     "id": "70a3b0b71fca",
+     "title": "5 More Bodies Found, Second Blast Possible At Asansol Mine, Warn Experts",
+     "link": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
+     "source": "NDTV News Search Records Found 1000",
+     "published": "2026-12-17T16:34:39+00:00",
+     "summary": "Rescue efforts at the Asansol coal mine continue as experts warn of potential secondary explosions due to trapped methane gas.",
+     "explain": "Methane is a naturally occurring gas in coal mines that is highly flammable. If not properly ventilated, it can accumulate in underground shafts, posing a lethal risk of secondary explosions long after an initial blast.",
+     "related": [],
+     "story": {
+      "id": "india-west-bengal-mine-tragedy",
+      "title": "West Bengal Mine Tragedy",
+      "so_far": "Mining accidents in India, particularly in coal-rich belts like Asansol, often involve questions of regulatory oversight, safety compliance, and corporate accountability. Authorities must determine if illegal mining or safety negligence contributed to such fatal disasters.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "The official death toll has reached 36 as recovery efforts continue at the Chinakuri mine site.",
+        "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "Experts have warned that methane gas accumulation in the mine could trigger further explosions as recovery teams search for more victims.",
+        "link": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       }
+      ]
+     }
+    },
+    {
+     "id": "2caa492c8629",
+     "title": "Quarrying, stone crusher operations to stop across Karnataka over OTS notices",
+     "link": "https://www.thehindu.com/news/cities/bangalore/quarrying-stone-crusher-operations-to-stop-across-karnataka-over-ots-notices/article71828198.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-17T16:34:28+00:00",
+     "summary": "Karnataka authorities have ordered a temporary shutdown of all stone crushing and quarrying operations following the issuance of OTS notices.",
+     "explain": "An OTS, or 'One Time Settlement,' notice is typically issued to clear pending dues, tax liabilities, or regulatory hurdles. Shutting down operations ensures that companies comply with financial or environmental regulations before resuming work.",
+     "related": [],
+     "story": {
+      "id": "india-karnataka-industrial-policy-updates",
+      "title": "Karnataka Industrial Policy Updates",
+      "so_far": "Quarrying and stone crushing are important but environmentally sensitive industries in Karnataka, frequently facing strict scrutiny from environmental departments and state regulators to prevent illegal operations and resource exploitation.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Quarrying operations across the state have been halted to ensure compliance with recent administrative notices.",
+        "link": "https://www.thehindu.com/news/cities/bangalore/quarrying-stone-crusher-operations-to-stop-across-karnataka-over-ots-notices/article71828198.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "8bf909f1cb75",
+     "title": "Hyderabad police seize liquor, gutka and vehicles in searches across three localities",
+     "link": "https://www.thehindu.com/news/national/telangana/hyderabad-police-seize-liquor-gutka-and-vehicles-in-searches-across-three-localities/article71828041.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-17T16:33:14+00:00",
+     "summary": "Hyderabad police conducted major crackdowns in three localities, seizing illegal items including contraband and hazardous kite string.",
+     "explain": "Chinese manja is a popular kite-flying string reinforced with metal or glass shards, making it dangerously sharp. The police seizures are intended to remove hazardous items from local neighborhoods to enhance public safety.",
+     "related": [],
+     "story": {
+      "id": "india-hyderabad-policing-and-community-drives",
+      "title": "Hyderabad Policing and Community Drives",
+      "so_far": "Police in Hyderabad conduct regular 'community contact programs' to build relations with residents while enforcing local laws regarding illegal sales and public safety. These operations often target items like Chinese manja, which is banned because it causes severe injury to birds and humans.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Police seized liquor, gutka, and Chinese manja (glass-coated kite string) during community contact and enforcement drives.",
+        "link": "https://www.thehindu.com/news/national/telangana/hyderabad-police-seize-liquor-gutka-and-vehicles-in-searches-across-three-localities/article71828041.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "c11dba597d70",
+     "title": "Karnataka: BJP to launch three agitations against Congress government in January",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-bjp-to-take-up-three-agitations-against-congress-government-in-january/article71828289.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2026-12-17T16:33:08+00:00",
+     "summary": "The BJP in Karnataka plans to launch three distinct statewide protests against the ruling Congress government starting in January.",
+     "explain": "An 'agitation' in the Indian political context refers to a planned series of demonstrations, public rallies, or sit-ins aimed at forcing a government to address specific grievances or to change its political trajectory.",
+     "related": [],
+     "story": {
+      "id": "india-haryana-political-opposition-critique",
+      "title": "Haryana Political Opposition Critique",
+      "so_far": "Political opposition in India frequently organizes state-level agitations to challenge the ruling party's policies, often focusing on issues like corruption, governance, or electoral promises. Such campaigns are core strategies used to mobilize voter support ahead of future elections.",
+      "timeline": [
+       {
+        "date": "2026-10-21",
+        "text": "Opposition leaders targeted the BJP on the two-year anniversary of its third term in Haryana.",
+        "link": "https://www.thehindu.com/news/national/haryana/haryana-congress-flays-bjp-government-over-its-failure-to-keep-poll-promises/article71607864.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-21",
+        "text": "The Telangana Congress president publicly emphasized past BRS corruption as a primary political narrative.",
+        "link": "https://www.thehindu.com/news/national/telangana/people-will-never-forget-brs-corruption-telangana-congress-president-mahesh-kumar-goud/article71727728.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "Home Minister Amit Shah used a Rajya Sabha debate to engage in a historical critique of the Congress party's approach to federalism.",
+        "link": "https://www.ndtv.com/india-news/amit-shahs-one-nation-one-person-swipe-at-congress-in-rajya-sabha-12411637#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The Karnataka BJP unit announced plans to hold three separate agitations in January to protest against the current state government.",
+        "link": "https://www.thehindu.com/news/national/karnataka/karnataka-bjp-to-take-up-three-agitations-against-congress-government-in-january/article71828289.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
@@ -1347,37 +1276,119 @@
    "label": "World",
    "articles": [
     {
-     "id": "c519b688bd7a",
-     "title": "Trump vetoes Epstein files bill minutes before deadline",
-     "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-17T07:32:21+00:00",
-     "summary": "President Donald Trump has vetoed a bill that would have required his administration to release additional files related to late sex offender Jeffrey Epstein.",
-     "explain": "A presidential veto is a tool used by the executive branch to prevent a bill passed by the legislature from becoming law. This action forces Congress to decide whether they have enough votes to override the veto. Jeffrey Epstein was a wealthy financier who pleaded guilty to procuring underage girls for prostitution, and his death sparked numerous conspiracy theories and ongoing demands for the full disclosure of his records.",
+     "id": "f4389c7eabd2",
+     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-17T16:27:32+00:00",
+     "summary": "Democratic lawmakers are attempting to override President Trump's veto of the Epstein Files Transparency Act, which mandates the release of government records concerning Jeffrey Epstein.",
+     "explain": "The Epstein Files Transparency Act aims to force the government to reveal all remaining documents related to Jeffrey Epstein's criminal network. A veto occurs when the President refuses to sign a bill into law, but Congress can override this with a two-thirds majority vote in both the House and Senate. This story matters because it addresses public pressure for accountability regarding one of the most high-profile sex trafficking cases in modern history.",
      "related": [
       {
        "date": "2026-12-02",
        "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
        "link": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
        "source": "World News: Latest International News & "
+      },
+      {
+       "date": "2026-12-02",
+       "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+       "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
       }
      ],
      "story": {
-      "id": "world-trump-vetoes-epstein-files-bill",
-      "title": "Trump Vetoes Epstein Files Bill",
-      "so_far": "The bill aimed to compel the federal government to declassify and release more information regarding Jeffrey Epstein, a convicted sex offender who died in prison in 2019. The move for transparency has been a point of contention between Congress and the executive branch, with proponents arguing it is necessary for public accountability and critics echoing the President's concerns about victim privacy.",
+      "id": "world-trump-vetoes-epstein-files-act",
+      "title": "Trump Vetoes Epstein Files Act",
+      "so_far": "Jeffrey Epstein was a wealthy financier convicted of sex trafficking who died in prison in 2019. The 'Epstein Files' refers to the continued public and political demand for the release of sealed documents, flight logs, and government investigative records that could identify his associates. The Epstein Files Transparency Act is a piece of legislation aimed at compelling federal agencies to declassify these records.",
       "timeline": [
        {
         "date": "2026-12-17",
-        "text": "President Trump officially vetoed the legislation shortly before the deadline, citing privacy concerns for victims and the potential redirection of law enforcement resources.",
-        "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "text": "Democratic lawmakers are attempting to override President Trump's veto of the Epstein Files Transparency Act, which mandates the release of government records concerning Jeffrey Epstein.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
        },
        {
         "date": "2026-12-17",
-        "text": "Trump defended the veto by stating the Justice Department has already released all permissible documents and argued the bill is an unnecessary drain on crime-fighting resources.",
-        "link": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
-        "source": "World News: Latest International News & "
+        "text": "The U.S. House successfully voted to override the President's veto with an overwhelming bipartisan majority.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The veto was officially communicated to the House shortly before the deadline for the bill to take effect without presidential action.",
+        "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "4d25d4471d34",
+     "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-17T14:00:16+00:00",
+     "summary": "The U.S. House of Representatives voted 415-5 to override President Trump's veto of the Epstein transparency bill.",
+     "explain": "The House of Representatives has signaled strong bipartisan support for declassifying Epstein-related documents. By voting 415-5 to override the veto, the House has cleared its part of the hurdle needed to turn the bill into law despite the President's opposition. The bill now heads to the Senate, where it also requires a two-thirds majority vote to pass.",
+     "related": [],
+     "story": {
+      "id": "world-trump-vetoes-epstein-files-act",
+      "title": "Trump Vetoes Epstein Files Act",
+      "so_far": "Jeffrey Epstein was a wealthy financier convicted of sex trafficking who died in prison in 2019. The 'Epstein Files' refers to the continued public and political demand for the release of sealed documents, flight logs, and government investigative records that could identify his associates. The Epstein Files Transparency Act is a piece of legislation aimed at compelling federal agencies to declassify these records.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Democratic lawmakers are attempting to override President Trump's veto of the Epstein Files Transparency Act, which mandates the release of government records concerning Jeffrey Epstein.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The U.S. House successfully voted to override the President's veto with an overwhelming bipartisan majority.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The veto was officially communicated to the House shortly before the deadline for the bill to take effect without presidential action.",
+        "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "0010fc7bd2b2",
+     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-17T07:52:54+00:00",
+     "summary": "President Trump issued a formal veto of the Epstein transparency bill just 20 minutes before it would have automatically become law.",
+     "explain": "A president has a set window of time to sign or veto a bill passed by Congress. By submitting a last-minute veto, the President forced the legislative branch to take a formal stand on the issue. This maneuver highlights the tension between the executive branch and the legislative effort to increase transparency regarding Epstein's activities.",
+     "related": [],
+     "story": {
+      "id": "world-trump-vetoes-epstein-files-act",
+      "title": "Trump Vetoes Epstein Files Act",
+      "so_far": "Jeffrey Epstein was a wealthy financier convicted of sex trafficking who died in prison in 2019. The 'Epstein Files' refers to the continued public and political demand for the release of sealed documents, flight logs, and government investigative records that could identify his associates. The Epstein Files Transparency Act is a piece of legislation aimed at compelling federal agencies to declassify these records.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Democratic lawmakers are attempting to override President Trump's veto of the Epstein Files Transparency Act, which mandates the release of government records concerning Jeffrey Epstein.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The U.S. House successfully voted to override the President's veto with an overwhelming bipartisan majority.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The veto was officially communicated to the House shortly before the deadline for the bill to take effect without presidential action.",
+        "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
        }
       ]
      }
@@ -1425,289 +1436,284 @@
      }
     },
     {
-     "id": "8da0b5ded291",
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-16T14:22:58+00:00",
-     "summary": "U.S. envoys Jared Kushner and Steve Witkoff are participating in the second day of a significant prisoner swap between Russia and Ukraine.",
-     "explain": "A prisoner swap involves two nations trading captured individuals to resolve geopolitical tensions or recover their own citizens. This process often serves as a diplomatic signal of de-escalation or back-channel negotiation between opposing sides in a war.",
-     "related": [
-      {
-       "date": "2026-12-15",
-       "title": "Russia and Ukraine conduct largest prisoner swap of war",
-       "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-12-15",
-       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-       "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      },
-      {
-       "date": "2026-12-15",
-       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-       "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      }
-     ],
-     "story": {
-      "id": "world-release-of-u-s-citizen-from-russia",
-      "title": "Release of U.S. Citizen from Russia",
-      "so_far": "Russia has historically held various U.S. citizens in detention, often using them as bargaining chips in broader geopolitical disputes. The process for their release typically involves complex diplomatic negotiations or prisoner swaps between Washington and Moscow.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "Stephen Hubbard, a U.S. citizen, was released by Russia without the need for a prisoner exchange.",
-        "link": "https://www.bbc.co.uk/news/articles/c6m24l9v3745o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-16",
-        "text": "The prisoner exchange, involving over 1,000 individuals from each side, entered its second day with high-level U.S. diplomatic oversight.",
-        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-16",
-        "text": "Trump envoys are facilitating the transfer of 1,002 prisoners per side in Belarus as part of a major exchange operation.",
-        "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "010003bf3b9c",
-     "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
-     "link": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
+     "id": "b1442ac0ef8c",
+     "title": "Welcome ceremony for PM Modi at IGI Airport cancelled due to Bengal mine tragedy",
+     "link": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
      "source": "World News: Latest International News & ",
-     "published": "2026-12-16T09:41:49+00:00",
-     "summary": "Five people have died and 23 have been hospitalized in Kenya after consuming meat from a hippo infected with anthrax. Authorities are investigating the incident and advising residents against consuming wild animal carcasses.",
-     "explain": "Anthrax is a severe infection caused by bacteria that can live in soil and animal remains for long periods. Eating contaminated meat can lead to gastrointestinal, respiratory, or skin infections in humans. This event highlights the public health risks associated with the consumption of unregulated, uninspected meat from wild animals.",
+     "published": "2026-12-17T16:43:00+00:00",
+     "summary": "Prime Minister Modi's return from a four-nation diplomatic tour has been altered, with the planned welcome ceremony at IGI Airport cancelled.",
+     "explain": "When a national tragedy occurs, Indian political leaders often cancel ceremonial events to express solidarity and respect for the victims. In this case, the cancellation reflects the gravity of the coal mine explosion in West Bengal.",
      "related": [],
      "story": {
-      "id": "world-anthrax-outbreak-from-hippo-meat",
-      "title": "Anthrax Outbreak from Hippo Meat",
-      "so_far": "Anthrax is a serious bacterial disease that can be transmitted to humans through contact with infected animal products. In rural parts of Kenya, food insecurity occasionally leads individuals to scavenge meat from deceased wild animals, creating risks for outbreaks of zoonotic diseases.",
+      "id": "india-international-diplomatic-visit-to-india",
+      "title": "International Diplomatic Visit to India",
+      "so_far": "India and Canada have experienced a period of diplomatic friction over the past year, primarily due to disputes over allegations regarding internal security concerns and political activities in the diaspora. Both nations are now taking steps to normalize economic and security ties through structured dialogue.",
       "timeline": [
        {
-        "date": "2026-12-16",
-        "text": "Five people have died and 23 have been hospitalized in Kenya after consuming meat from a hippo infected with anthrax. Authorities are investigating the incident and advising residents against consuming wild animal carcasses.",
-        "link": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
-        "source": "World News: Latest International News & "
+        "date": "2026-12-08",
+        "text": "Trade negotiations between India and Canada are nearing a conclusion, with high expectations for a deal to be signed during the Prime Minister's visit.",
+        "link": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-16",
-        "text": "Government officials have implemented quarantine measures and issued warnings against home slaughtering of livestock following the deaths.",
-        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "333a6fe6f959",
-     "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
-     "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-16T08:34:08+00:00",
-     "summary": "A massive prisoner exchange between Russia and Ukraine is underway in Belarus, involving 1,002 individuals from each side.",
-     "explain": "This exchange is an exceptionally large-scale diplomatic effort during the ongoing conflict between Russia and Ukraine. By conducting the transfer in Belarus, a nation closely allied with Russia, the parties involved are using a neutral or friendly venue to manage the logistics of returning thousands of captured individuals home.",
-     "related": [
-      {
-       "date": "2026-12-15",
-       "title": "Russia and Ukraine conduct largest prisoner swap of war",
-       "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-12-15",
-       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-       "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      },
-      {
-       "date": "2026-12-15",
-       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-       "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News"
-      }
-     ],
-     "story": {
-      "id": "world-release-of-u-s-citizen-from-russia",
-      "title": "Release of U.S. Citizen from Russia",
-      "so_far": "Russia has historically held various U.S. citizens in detention, often using them as bargaining chips in broader geopolitical disputes. The process for their release typically involves complex diplomatic negotiations or prisoner swaps between Washington and Moscow.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "Stephen Hubbard, a U.S. citizen, was released by Russia without the need for a prisoner exchange.",
-        "link": "https://www.bbc.co.uk/news/articles/c6m24l9v3745o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "date": "2026-12-12",
+        "text": "Modi spoke at a rally in Toronto and praised the leadership of Canadian PM Mark Carney, signaling a new phase of economic cooperation.",
+        "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-16",
-        "text": "The prisoner exchange, involving over 1,000 individuals from each side, entered its second day with high-level U.S. diplomatic oversight.",
-        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "date": "2026-12-12",
+        "text": "External Affairs Minister Jaishankar and NSA Ajit Doval accompanied the PM, underscoring the strategic importance of the visit.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-16",
-        "text": "Trump envoys are facilitating the transfer of 1,002 prisoners per side in Belarus as part of a major exchange operation.",
-        "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "ca65460d54f2",
-     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-     "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-16T05:41:11+00:00",
-     "summary": "Five people have died and 23 have been hospitalized in Kenya after consuming meat from a hippo infected with anthrax. Authorities are investigating the incident and advising residents against consuming wild animal carcasses.",
-     "explain": "Anthrax is a severe infection caused by bacteria that can live in soil and animal remains for long periods. Eating contaminated meat can lead to gastrointestinal, respiratory, or skin infections in humans. This event highlights the public health risks associated with the consumption of unregulated, uninspected meat from wild animals.",
-     "related": [],
-     "story": {
-      "id": "world-anthrax-outbreak-from-hippo-meat",
-      "title": "Anthrax Outbreak from Hippo Meat",
-      "so_far": "Anthrax is a serious bacterial disease that can be transmitted to humans through contact with infected animal products. In rural parts of Kenya, food insecurity occasionally leads individuals to scavenge meat from deceased wild animals, creating risks for outbreaks of zoonotic diseases.",
-      "timeline": [
-       {
-        "date": "2026-12-16",
-        "text": "Five people have died and 23 have been hospitalized in Kenya after consuming meat from a hippo infected with anthrax. Authorities are investigating the incident and advising residents against consuming wild animal carcasses.",
-        "link": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
-        "source": "World News: Latest International News & "
+        "date": "2026-12-13",
+        "text": "India and Canada have finalized a new trade deal expected to be operational within five months.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-16",
-        "text": "Government officials have implemented quarantine measures and issued warnings against home slaughtering of livestock following the deaths.",
-        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "948b25191afa",
-     "title": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
-     "link": "https://www.thehindu.com/news/international/indian-origin-man-kills-wife-and-daughter-before-shooting-self-in-california-home-reports/article71826071.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-17T07:30:03+00:00",
-     "summary": "An Indian-origin man reportedly killed his wife and daughter before taking his own life at their home in California.",
-     "explain": "A murder-suicide is a violent event where a person kills others before killing themselves. In this context, reporting on financial troubles like pre-foreclosure—a legal process where a lender notifies a borrower they are behind on mortgage payments—is common, as investigators look for motives behind such acts of domestic violence.",
-     "related": [],
-     "story": {
-      "id": "world-california-domestic-murder-suicide",
-      "title": "California Domestic Murder-Suicide",
-      "so_far": "Domestic violence and murder-suicide cases remain a persistent issue in the U.S., often exacerbated by underlying stresses such as sudden financial ruin or mental health crises. Authorities are currently investigating the specific circumstances leading to this event.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The tragedy has surfaced reports that the family was facing significant financial distress, with their home in pre-foreclosure status as of October.",
-        "link": "https://www.thehindu.com/news/international/indian-origin-man-kills-wife-and-daughter-before-shooting-self-in-california-home-reports/article71826071.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "764a27330760",
-     "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
-     "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-17T07:16:52+00:00",
-     "summary": "The G-20 summit in Miami concluded with the announcement of the 'Doral Declaration,' though it failed to achieve unanimous support.",
-     "explain": "The G-20 (Group of Twenty) consists of the world's largest economies, including both developed and developing nations. A 'declaration' is a formal statement of intent or policy agreed upon by leaders. By excluding topics like climate change and AI, the Doral Declaration signals a focus on economic pragmatism over broader global social or security agendas.",
-     "related": [],
-     "story": {
-      "id": "world-g-20-miami-summit-outcomes",
-      "title": "G-20 Miami Summit Outcomes",
-      "so_far": "The G-20 is an international forum for the world's major economies to coordinate on global financial and policy issues. Summits typically aim to produce joint statements reflecting collective priorities; failing to reach a consensus indicates significant diplomatic friction among member nations.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Brazil refused to endorse the final declaration, which focuses on market forces and energy but notably omits language regarding climate change, AI regulation, and ongoing international conflicts.",
-        "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "6241b84b5bf6",
-     "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
-     "link": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-17T07:13:23+00:00",
-     "summary": "India has reportedly secured trade agreements with both the U.S. and the EU that protect its interests against potential future policy and tariff shifts.",
-     "explain": "Tariffs are taxes on imported goods used by governments to protect domestic industries or adjust trade balances. By securing 'safeguards' or protections, India is trying to ensure that its businesses won't face sudden, unexpected costs if the U.S. or EU changes their trade or environmental policies later.",
-     "related": [],
-     "story": {
-      "id": "world-u-s-india-trade-negotiations",
-      "title": "U.S.-India Trade Negotiations",
-      "so_far": "The U.S. and India have been strengthening their strategic partnership for years to counter China's regional influence. Previous negotiations have focused on lowering tariffs and streamlining economic ties, marking a shift toward closer integration between the world's two largest democracies.",
-      "timeline": [
-       {
-        "date": "2026-10-21",
-        "text": "The Indian Ministry of External Affairs confirmed significant progress in recent negotiations.",
-        "link": "https://www.thehindu.com/news/international/india-us-talks-push-energy-defence-cooperation/article71606041.ece",
-        "source": "World News: Latest International News & "
+        "date": "2026-12-13",
+        "text": "Modi confirmed that India and Canada will collaborate on countering extremism and radicalization alongside their economic agreements.",
+        "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-11-20",
-        "text": "India is strengthening its regional diplomatic influence by coordinating high-level visits with neighbors like Nepal after providing flood relief.",
-        "link": "https://www.thehindu.com/news/national/foreign-secretary-misri-sets-stage-for-nepal-pms-upcoming-india-visit/article71671036.ece",
-        "source": "World News: Latest International News & "
+        "date": "2026-12-13",
+        "text": "The diplomatic engagement highlights India's ongoing security concerns regarding pro-Khalistani elements within Canada.",
+        "link": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "The Prime Minister held discussions with the German Chancellor on the sidelines of the G20.",
+        "link": "https://www.thehindu.com/news/international/pm-modi-meets-german-chancellor-merz-in-miami/article71811969.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-13",
+        "text": "The Prime Minister is attending the G20 Summit in Miami, where he is scheduled to hold multiple high-level meetings.",
+        "link": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-14",
-        "text": "President Trump and Prime Minister Modi met in Miami during the G20 summit to finalize a potential trade deal.",
-        "link": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
-        "source": "World News: Latest International News & "
+        "text": "The Indian Prime Minister held a bilateral meeting with the U.K. Prime Minister on the sidelines of the G20 meeting in Miami.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-meets-his-uk-counterpart-burnham-in-miami-ahead-of-g20-meeting/article71812621.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-14",
+        "text": "Opposition leaders are questioning the government about potential concessions made during the Prime Minister's Canadian diplomatic visit.",
+        "link": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-15",
-        "text": "The two nations have finalized a massive $500 billion trade agreement during the G20 summit.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-16",
-        "text": "The U.S. and India have reached a major trade agreement resulting in a $500 billion commitment to purchase American goods.",
-        "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
-        "source": "World News: Latest International News & "
+        "text": "India and Canada have formed a new Joint Security Task Force to formalize cooperation on security and migration issues.",
+        "link": "https://www.thehindu.com/news/national/india-and-canada-move-from-bickering-to-cooperation-on-security-issues/article71815120.ece",
+        "source": "India Latest News: Top National Headline"
        },
        {
         "date": "2026-12-17",
-        "text": "India has successfully negotiated safeguards to insulate itself from upcoming environmental regulations in the EU and pending baseline tariff adjustments in the U.S.",
-        "link": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
+        "text": "The PM's scheduled welcome ceremony at IGI Airport on December 18 has been cancelled to mourn the victims of the West Bengal mine tragedy.",
+        "link": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "220011978aa1",
+     "title": "First ever climate loss and damage funds handed to five countries",
+     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-17T16:38:34+00:00",
+     "summary": "The UN has awarded initial 'loss and damage' climate funding to Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu.",
+     "explain": "This fund acts as a form of financial compensation for nations already experiencing irreversible damage from climate change. The UN selected these five countries from a list of over 100 applicants to receive the first disbursements. It is a major test of international climate policy, shifting the focus from simply preventing future damage to helping nations recover from current, climate-driven catastrophes.",
+     "related": [],
+     "story": {
+      "id": "world-un-climate-loss-and-damage-fund",
+      "title": "UN Climate Loss and Damage Fund",
+      "so_far": "The 'Loss and Damage' fund was established at UN climate summits (COP) to provide financial assistance to developing nations that are disproportionately affected by climate-related disasters like floods, droughts, and rising sea levels. It recognizes that many countries contributing the least to global carbon emissions suffer the most severe physical and economic consequences of climate change.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "The UN has awarded initial 'loss and damage' climate funding to Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu.",
+        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "155ff5718795",
+     "title": "Zelenskyy meets PM Modi in Brussels, says ‘ready for de-escalation and appropriate reciprocal steps’",
+     "link": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-17T16:17:13+00:00",
+     "summary": "Ukrainian President Zelenskyy met with Indian PM Modi in Brussels, confirming that the EU has agreed to advance Ukraine's membership negotiations.",
+     "explain": "Negotiating clusters represent key benchmarks in the process of becoming an EU member state. By opening these, the EU is signaling that Ukraine is making sufficient progress in aligning its government, economy, and legal system with European standards. The meeting with PM Modi indicates Ukraine’s ongoing efforts to maintain global support for its security and economic stability during the war.",
+     "related": [],
+     "story": {
+      "id": "world-diplomatic-talks-on-ukraine",
+      "title": "Diplomatic Talks on Ukraine",
+      "so_far": "The war in Ukraine has persisted since 2022, characterized by a mix of frontline ground combat and frequent Russian aerial bombardments targeting both infrastructure and urban centers. These attacks are intended to degrade Ukrainian logistics and weaken civilian morale while Western nations attempt to negotiate a diplomatic resolution.",
+      "timeline": [
+       {
+        "date": "2026-11-24",
+        "text": "Russia retaliated against Ukrainian territory following a maritime engagement in Libya, marking a geographic expansion of the conflict.",
+        "link": "https://www.aljazeera.com/news/2026/11/24/russian-attack-kills-two-people-in-ukraines-zaporizhzhia?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-27",
+        "text": "Civilians and soldiers are preparing for another punishing winter of conflict, fueling international discussions about the sustainability of the war.",
+        "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "The intensity of the latest Russian aerial assault has overwhelmed Ukrainian air defenses.",
+        "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-03",
+        "text": "The Kremlin is using a fake transcript of a call between Andy Burnham and Emmanuel Macron to accuse the UK and France of inciting a nuclear conflict.",
+        "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-03",
+        "text": "European leaders are publicly denouncing Russian propaganda efforts after the Kremlin treated a fake audio transcript as legitimate diplomatic evidence.",
+        "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-11",
+        "text": "High-profile violence has intensified with a targeted car bomb killing senior Ukrainian military officials in Kyiv and a deadly bus attack occurring in Russia.",
+        "link": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-11",
+        "text": "Brigadier General Serhiy Sirchenko was confirmed as the highest-ranking Ukrainian officer killed in over a decade following a car bomb attack.",
+        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-15",
+        "text": "The largest prisoner exchange of the war took place in Belarus, with 500 prisoners released by each side following mediation by the U.S. and UAE.",
+        "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-15",
+        "text": "The exchange was finalized in Belarus following earlier agreements reached during diplomatic talks in Abu Dhabi.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-15",
+        "text": "The swap involved 500 prisoners from each side and was mediated by the U.S. and the United Arab Emirates.",
+        "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-15",
+        "text": "A total of 1,000 prisoners of war were released in Belarus following international mediation.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "Zelenskyy confirmed that EU member states have agreed to open specific 'negotiating clusters'—the chapters of law and policy that a country must adopt to join the EU.",
+        "link": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
         "source": "World News: Latest International News & "
        }
       ]
      }
     },
     {
-     "id": "bd06a5d4a177",
-     "title": "With time running out, UN fails to agree on successor to Antonio Guterres for the 11th time",
-     "link": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-17T07:00:00+00:00",
-     "summary": "The UN Security Council has failed for the 11th time to reach a consensus on who should succeed Antonio Guterres as Secretary-General.",
-     "explain": "A stalemate occurs when no progress can be made because parties cannot agree on a path forward. The failure to choose a successor reflects deep-seated geopolitical divisions among the permanent members of the Security Council. If a successor is not chosen promptly, it could lead to an administrative vacuum or an emergency extension of the current term.",
-     "related": [],
+     "id": "2243fed276fd",
+     "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2026-12-17T16:16:57+00:00",
+     "summary": "Former Kosovo Prime Minister Ramush Haradinaj physically struck a ruling party lawmaker during a parliamentary session.",
+     "explain": "A former head of state physically attacking a current lawmaker is a rare breach of parliamentary decorum. This event highlights the deep-seated tensions within Kosovo's political landscape, where legislative debates often devolve into personal and party-based hostility. It illustrates the instability that can occur when political rivals are deeply divided on the country's future.",
+     "related": [
+      {
+       "date": "2026-12-11",
+       "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+       "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+       "source": "World News: Latest International News & "
+      },
+      {
+       "date": "2026-12-14",
+       "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+       "link": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+       "source": "World News: Latest International News & "
+      }
+     ],
      "story": {
-      "id": "world-un-secretary-general-succession-stalemat",
-      "title": "UN Secretary-General Succession Stalemate",
-      "so_far": "The UN Secretary-General is the head of the United Nations Secretariat, serving as its chief administrative officer and a prominent diplomatic figure. The selection process requires the recommendation of the Security Council, where the five permanent members (U.S., China, Russia, UK, France) have veto power, often leading to protracted stalemates.",
+      "id": "world-physical-altercation-in-kosovo-parliamen",
+      "title": "Physical Altercation in Kosovo Parliament",
+      "so_far": "Kosovo has experienced significant political volatility since declaring independence from Serbia in 2008. The nation’s parliamentary politics are frequently characterized by intense polarization and occasional displays of aggression as rival parties contest policy directions and leadership legitimacy.",
       "timeline": [
        {
         "date": "2026-12-17",
-        "text": "With only days remaining before the end of the council's working year, members remain deadlocked, creating uncertainty over the leadership of the international body.",
-        "link": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
-        "source": "World News: Latest International News & "
+        "text": "Former Kosovo Prime Minister Ramush Haradinaj physically struck a ruling party lawmaker during a parliamentary session.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b44c8fe7b0f0",
+     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+     "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-17T15:55:52+00:00",
+     "summary": "Israel’s new government is facing international and domestic criticism for approving the construction of 3,000 new settler homes.",
+     "explain": "The approval of new settler housing is a direct policy move by the new Israeli government that reinforces their control in the West Bank. This matters because each new settlement project makes it harder to negotiate a territorial solution between Israelis and Palestinians. 'Settlers' are Israeli citizens living in these contested areas, often motivated by religious or nationalist claims to the land.",
+     "related": [],
+     "story": {
+      "id": "world-expansion-of-israeli-settlements",
+      "title": "Expansion of Israeli Settlements",
+      "so_far": "Israeli settlements are communities built by Israel in the West Bank, a territory captured during the 1967 Six-Day War. Most of the international community considers these settlements illegal under international law, as the West Bank is considered occupied territory. Their expansion is a primary point of contention in the ongoing Israeli-Palestinian conflict, as they complicate the prospect of a future independent Palestinian state.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Israel’s new government is facing international and domestic criticism for approving the construction of 3,000 new settler homes.",
+        "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       }
+      ]
+     }
+    },
+    {
+     "id": "27658e9a24af",
+     "title": "Sicily to offer €500 a month to stop young people leaving",
+     "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2026-12-17T15:54:00+00:00",
+     "summary": "The region of Sicily is launching a monthly payment incentive of €500 to curb the high rate of youth emigration.",
+     "explain": "Emigration, in this context, refers to people leaving their home country to live elsewhere. Sicily is attempting to combat this by providing a direct subsidy to help young people stay. The goal is to stimulate the local economy by keeping the workforce at home, addressing a demographic crisis where an aging population is left behind as the youth abandon the region for better jobs.",
+     "related": [],
+     "story": {
+      "id": "world-sicily-youth-emigration-incentives",
+      "title": "Sicily Youth Emigration Incentives",
+      "so_far": "Southern Italy, including Sicily, has long struggled with economic underdevelopment, high unemployment, and a lack of infrastructure compared to the north. This has triggered a generational 'brain drain' where thousands of young professionals and workers leave the region annually to find better economic opportunities in Northern Europe or Northern Italy.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "The region of Sicily is launching a monthly payment incentive of €500 to curb the high rate of youth emigration.",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
        }
       ]
      }
@@ -1718,328 +1724,293 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "7b16830d6cfb",
-     "title": "Trump vetoes bill to compel the release of more Epstein files",
-     "link": "https://www.thehindubusinessline.com/news/world/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files/article71825757.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T05:56:47+00:00",
-     "summary": "President Trump has vetoed the Epstein Files Transparency Act II, preventing the bill from becoming law.",
-     "explain": "A veto is the power of a president to refuse to sign a bill passed by the legislature, effectively blocking it from becoming law. This bill aimed to make public more records related to Jeffrey Epstein, a convicted sex offender with extensive ties to elite circles. The act of vetoing it signals a direct executive intervention in the legislative branch's effort to increase transparency regarding these historical files.",
+     "id": "db8582b349a9",
+     "title": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for ₹430 crore",
+     "link": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html",
+     "source": "mint - companies",
+     "published": "2026-12-16T19:15:07+00:00",
+     "summary": "Kwality Wall’s India is acquiring a majority stake in Go Zero, a wellness-focused ice cream brand, for ₹430 crore.",
+     "explain": "This acquisition represents a strategic pivot for Kwality Wall's toward 'wellness' products, which are items marketed as having fewer calories, higher protein, or fewer artificial additives. By buying an established brand like Go Zero, the company can quickly enter the health-oriented dessert sector without starting from scratch.",
      "related": [],
      "story": {
-      "id": "business-trump-vetoes-epstein-files-act",
-      "title": "Trump Vetoes Epstein Files Act",
-      "so_far": "The Epstein case involves the exposure of high-profile associates linked to the late financier Jeffrey Epstein. Calls for transparency have persisted for years, leading to various legislative attempts to force the release of court records and internal files. Recent efforts in the US Congress sought to compel a more comprehensive disclosure of these documents.",
+      "id": "business-kwality-wall-s-acquisition-of-go-zero",
+      "title": "Kwality Wall's Acquisition of Go Zero",
+      "so_far": "The Indian consumer goods market is seeing a shift toward 'health-conscious' snacking options. Following its spin-off from Hindustan Unilever (HUL) in late 2025, Kwality Wall’s is looking to capture a broader share of this growing niche market.",
       "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "President Trump has vetoed the Epstein Files Transparency Act II, preventing the bill from becoming law.",
-        "link": "https://www.thehindubusinessline.com/news/world/trump-vetoes-bill-to-compel-the-release-of-more-epstein-files/article71825757.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "fbefe91c3dbf",
-     "title": "Sensex today | Stock Market Live Updates: Sensex down 158 pts, Nifty down 70 pts in early trade",
-     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:35:05+00:00",
-     "summary": "India's benchmark indices, the Sensex and Nifty, declined in early trading, continuing the downward trend from the previous session.",
-     "explain": "Sensex and Nifty are the two main stock market indices in India that track the performance of the largest companies. When these indices fall, it generally means investor confidence is low and overall stock prices across major sectors are trending downward. This performance is sometimes disconnected from global markets, depending on local economic factors like inflation, corporate earnings, or interest rates.",
-     "related": [
-      {
-       "date": "2026-12-02",
-       "title": "Sensex today | Stock Market Live: Sensex plunges over 950 points, Nifty slips to 25,625 as selling pressure intensifies",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-2nd-december-2026/article71765417.ece",
-       "source": "Business News Today: Latest Business New"
-      },
-      {
-       "date": "2026-12-04",
-       "title": "Sensex today | Stock Market Live: Stock to buy today: Adani Ports and SEZ (₹1,914.60)",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-4th-december-2026/article71773937.ece",
-       "source": "Business News Today: Latest Business New"
-      },
-      {
-       "date": "2026-12-07",
-       "title": "Sensex today | Stock Market Closing Bell: Sensex settled at 84,478.13; Nifty 50 rose to 25,921.20",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece",
-       "source": "Business News Today: Latest Business New"
-      },
-      {
-       "date": "2026-12-14",
-       "title": "Sensex today | Stock Market Live Updates: Stock to buy today: ITC (₹305)",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-14-december-2026/article71810419.ece",
-       "source": "Business News Today: Latest Business New"
-      },
-      {
-       "date": "2026-12-15",
-       "title": "Sensex today | Stock Market Live Updates: Sensex falls over 230 points; Nifty falls below 26,000",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-       "source": "Business News Today: Latest Business New"
-      },
-      {
-       "date": "2026-12-16",
-       "title": "Sensex today | Stock Market Live Updates: Sensex trades below 84,000 as global selloff rattles investor sentiment",
-       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-indian-stock-market-volatility",
-      "title": "Indian Stock Market Volatility",
-      "so_far": "The Indian stock market often reacts to global economic shifts, including performance in the US and Asian markets. Investors monitor these benchmark indices—Sensex and Nifty—as barometers for the overall health of the Indian economy and corporate sector performance.",
-      "timeline": [
-       {
-        "date": "2026-10-23",
-        "text": "The stock market extended losses as global crude oil prices surged to $114 per barrel.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-23rd-october-2026/article71611889.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-10-28",
-        "text": "Benchmark indices declined on October 28, 2026, due to sector-specific pressure and global macroeconomic uncertainty.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-28-october-2026/article71631075.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-06",
-        "text": "Market indicators like the Gift Nifty are signaling a negative start for the trading session.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-6-november-2026/article71669668.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-06",
-        "text": "Infosys shares traded in the US showed resilience despite the wider sell-off in the Nasdaq.",
-        "link": "https://www.thehindubusinessline.com/markets/nifty-may-lose-around-170-points-at-open-after-sharp-rally/article71672643.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-06",
-        "text": "A list of specific companies has been identified as being in focus for market participants during today's session.",
-        "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-nov-6-adani-ports-rajesh-power-hexaware-tech-blue-cloud-hcc-stl-networks-knowledge-marine-ashoka-buildcon-lokesh-machines-anondita/article71672628.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-11-26",
-        "text": "On November 26, 2026, the Sensex and Nifty showed gains, though the Nifty stopped just shy of the 26,000-point mark amid daily fluctuations.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-26-november-2026/article71742218.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "The Sensex plummeted over 950 points as investors reacted to global economic uncertainties and rising costs.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-2nd-december-2026/article71765417.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-03",
-        "text": "Banking stocks led the decline, causing the Sensex to close at 83,367 points as the market braced for potential central bank interest rate decisions.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-for-third-day-as-banks-drag-ahead-of-rbi-verdict/article71772949.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-15",
-        "text": "Market benchmarks Sensex and Nifty recorded losses amid broader concerns over retail inflation and global economic trends.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
-        "source": "Business News Today: Latest Business New"
-       },
        {
         "date": "2026-12-16",
-        "text": "Market benchmarks experienced a decline in early trade due to global economic pressures.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "India's benchmark indices, the Sensex and Nifty, declined in early trading, continuing the downward trend from the previous session.",
-        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "ae04c63fe7b6",
-     "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
-     "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:33:18+00:00",
-     "summary": "HDFC Bank shares fell following the public disclosure of an ESG rating of 73 from the NSE.",
-     "explain": "ESG stands for Environmental, Social, and Governance—a framework used to evaluate a company's sustainability and ethical impact. A rating of '73' from the National Stock Exchange (NSE) provides an objective score, but investors often react negatively if they feel the score is lower than anticipated or if transparency requirements trigger market anxiety. Companies with high ESG scores are often prioritized by 'green' or socially responsible investment funds.",
-     "related": [],
-     "story": {
-      "id": "business-hdfc-bank-esg-rating-disclosure",
-      "title": "HDFC Bank ESG Rating Disclosure",
-      "so_far": "HDFC Bank is one of India's largest private sector banks, subject to frequent monitoring by investors and regulators. ESG ratings are increasingly used by institutional investors to assess a company's commitment to Environmental, Social, and Governance standards.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "HDFC Bank shares fell following the public disclosure of an ESG rating of 73 from the NSE.",
-        "link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "430bb22ff5dc",
-     "title": "TVS ILP to develop Uttarakhand’s first Grade A industrial and logistics park in Haridwar",
-     "link": "https://www.thehindubusinessline.com/economy/logistics/tvs-ilp-to-develop-uttarakhands-first-grade-a-industrial-and-logistics-park-in-haridwar/article71826132.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:31:53+00:00",
-     "summary": "TVS ILP is planning to build an industrial and logistics park in Haridwar, marking its first major project in North India.",
-     "explain": "An industrial and logistics park is a specialized area designed for companies to house warehouses, distribution centers, and manufacturing units. 'Grade A' status means the facility meets international building standards, including high ceilings, proper floor loading capacity, and modern fire safety systems. This development signals a push to improve the efficiency of moving goods in the North Indian region.",
-     "related": [],
-     "story": {
-      "id": "business-tvs-ilp-logistics-expansion",
-      "title": "TVS ILP Logistics Expansion",
-      "so_far": "India’s logistics sector is undergoing significant modernization, with companies building 'Grade A' facilities to support the growth of e-commerce and manufacturing supply chains. Grade A facilities are high-quality, tech-enabled warehouses that allow for efficient storage and distribution.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "TVS ILP is planning to build an industrial and logistics park in Haridwar, marking its first major project in North India.",
-        "link": "https://www.thehindubusinessline.com/economy/logistics/tvs-ilp-to-develop-uttarakhands-first-grade-a-industrial-and-logistics-park-in-haridwar/article71826132.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "f61e6ac130ce",
-     "title": "Centre’s revised industrial norms put focus on long-term investment and job retention in J&K",
-     "link": "https://www.thehindubusinessline.com/news/national/centres-revised-industrial-norms-put-focus-on-long-term-investment-and-job-retention-in-jk/article71826152.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:31:52+00:00",
-     "summary": "The government has revised industrial norms in Jammu & Kashmir to encourage long-term investment and job creation.",
-     "explain": "These revised industrial norms are rules set by the government to decide who gets subsidies or tax breaks when setting up a factory. The government is shifting its focus to companies that stay long-term and create jobs, rather than those that might start a business just to get short-term financial help (subsidies) and then shut down. This encourages companies to be 'accountable' for the taxpayer money they receive.",
-     "related": [],
-     "story": {
-      "id": "business-j-k-industrial-policy-reform",
-      "title": "J&K Industrial Policy Reform",
-      "so_far": "The Indian government has been actively seeking to promote industrialization in Jammu and Kashmir (J&K) to integrate its economy more closely with the rest of the country and curb regional unemployment.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The government has revised industrial norms in Jammu & Kashmir to encourage long-term investment and job creation.",
-        "link": "https://www.thehindubusinessline.com/news/national/centres-revised-industrial-norms-put-focus-on-long-term-investment-and-job-retention-in-jk/article71826152.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "91e338fe81b4",
-     "title": "Zydus Lifesciences receives USFDA EIR for Ahmedabad plant",
-     "link": "https://www.thehindubusinessline.com/companies/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-plant/article71826114.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:31:52+00:00",
-     "summary": "Zydus Lifesciences received an Establishment Inspection Report (EIR) from the USFDA for its Ahmedabad plant, indicating a resolution to past inspection concerns.",
-     "explain": "An EIR is a report written by the USFDA after inspecting a factory, documenting what they found and whether the site meets regulations. 'VAI' (Voluntary Action Indicated) means the inspector found some minor problems that needed fixing, but the government does not need to force the company to act legally—the company fixed the issues on its own. This is generally considered a positive sign for the company's ability to continue exporting to the US.",
-     "related": [],
-     "story": {
-      "id": "business-zydus-lifesciences-regulatory-update",
-      "title": "Zydus Lifesciences Regulatory Update",
-      "so_far": "Pharmaceutical companies operating in India frequently undergo inspections by the US Food and Drug Administration (USFDA) to ensure drugs exported to the US meet rigorous safety and quality standards.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Zydus Lifesciences received an Establishment Inspection Report (EIR) from the USFDA for its Ahmedabad plant, indicating a resolution to past inspection concerns.",
-        "link": "https://www.thehindubusinessline.com/companies/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-plant/article71826114.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "01559b19b804",
-     "title": "IPOs Today Live Updates: Silverton Industries, APPL Containers subscribed; Carlsberg India IPO at 0.37x",
-     "link": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:29:17+00:00",
-     "summary": "Several companies are in the middle of IPO processes, including Carlsberg India, which has seen low initial subscription rates.",
-     "explain": "An IPO is the first time a company sells its stock to the public. Subscription rates measure interest: if a company is 'oversubscribed,' there is more demand than shares available, whereas '0.37x' means that for every share offered, only 37% of that demand was met by investors, signaling lukewarm interest. 'Offer for Sale' (OFS) means the money from the IPO goes to existing shareholders selling their stakes, not necessarily to the company itself for expansion.",
-     "related": [],
-     "story": {
-      "id": "business-active-ipo-market-updates",
-      "title": "Active IPO Market Updates",
-      "so_far": "An Initial Public Offering (IPO) is the process by which a private company offers shares to the public to raise capital. Subscription levels indicate how much demand there is among investors for those shares.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Several companies are in the middle of IPO processes, including Carlsberg India, which has seen low initial subscription rates.",
-        "link": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a574408c683d",
-     "title": "India-EU FTA: European luxury cars set to get cheaper, auto component exports to gain",
-     "link": "https://www.thehindubusinessline.com/economy/india-eu-fta-european-luxury-cars-set-to-get-cheaper-auto-component-exports-to-gain/article71825970.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-17T07:11:56+00:00",
-     "summary": "Potential India-EU Free Trade Agreement (FTA) talks suggest lower costs for European luxury cars and increased exports for Indian auto components.",
-     "explain": "An FTA is an agreement between countries to lower or remove taxes (tariffs) on goods moved between them. In this case, removing taxes would make luxury European cars cheaper for Indians to buy, while simultaneously helping Indian companies that make parts (like gears or tires) sell more easily to European manufacturers. This integration helps both sides specialize in what they do best.",
-     "related": [],
-     "story": {
-      "id": "business-india-eu-trade-relations",
-      "title": "India-EU Trade Relations",
-      "so_far": "India has been negotiating Free Trade Agreements (FTAs) with several global partners to reduce trade barriers like import duties, which make foreign goods more expensive. The EU is one of India's largest trade partners.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Potential India-EU Free Trade Agreement (FTA) talks suggest lower costs for European luxury cars and increased exports for Indian auto components.",
-        "link": "https://www.thehindubusinessline.com/economy/india-eu-fta-european-luxury-cars-set-to-get-cheaper-auto-component-exports-to-gain/article71825970.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "69393eeac33b",
-     "title": "A $2 billion trail of unfulfilled deals. Now, a €3 billion SpiceJet promise",
-     "link": "https://www.livemint.com/companies/news/spicejet-investor-laxmi-prasad-palaypu-3-billion-euro-takeover-plan-11797441211268.html",
-     "source": "mint - companies",
-     "published": "2026-12-17T07:11:31+00:00",
-     "summary": "SpiceJet is facing skepticism regarding a new €3 billion funding pledge from an investor known for past failed deals.",
-     "explain": "SpiceJet is a budget airline that has faced significant financial pressure. A 'funding promise' is a commitment from an investor to provide cash. The article highlights that this specific investor has a history of promising large sums that never actually materialized, leading analysts and observers to question whether this €3 billion injection will ever actually happen or if it is just another empty promise.",
-     "related": [],
-     "story": {
-      "id": "business-spicejet-funding-skepticism",
-      "title": "SpiceJet Funding Skepticism",
-      "so_far": "SpiceJet is an Indian low-cost carrier that has been struggling with financial instability, debt, and operational challenges for several years, frequently requiring new capital to remain solvent.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "SpiceJet is facing skepticism regarding a new €3 billion funding pledge from an investor known for past failed deals.",
-        "link": "https://www.livemint.com/companies/news/spicejet-investor-laxmi-prasad-palaypu-3-billion-euro-takeover-plan-11797441211268.html",
+        "text": "Kwality Wall’s India will acquire 63.67% of SKKY Desserts, the parent company of the 'wellness' ice-cream brand Go Zero.",
+        "link": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html",
         "source": "mint - companies"
        }
       ]
      }
     },
     {
-     "id": "750502ecd1d1",
-     "title": "3 Ahmedabad students catch Anand Mahindra's eye",
-     "link": "https://economictimes.indiatimes.com/news/new-updates/three-ahmedabad-school-students-win-gold-catch-anand-mahindras-attention-as-future-recruits-their-self-driving-car-built-for-world-robot-olympiad-can-navigate-and-park-on-its-own/articleshow/136811849.cms",
-     "source": "Economic Times",
-     "published": "2026-12-17T07:09:13+00:00",
-     "summary": "Three students from Ahmedabad have gained the attention of industrialist Anand Mahindra.",
-     "explain": "Anand Mahindra is a prominent Indian business leader. When he highlights students or startups on his public platforms, it provides them with immense visibility, potential networking opportunities, and validation. Such attention from a major industry figure often serves as a signal that the students have developed a project or idea with significant practical potential.",
-     "related": [],
+     "id": "b43c0091de01",
+     "title": "Kwality Wall’s to buy Go Zero stake, build wellness ice cream scale",
+     "link": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T14:12:13+00:00",
+     "summary": "Kwality Wall’s is acquiring a stake in Go Zero, a wellness-focused ice cream brand, to expand its presence in the healthy dessert segment.",
+     "explain": "This acquisition represents a strategic move by the established brand Kwality Wall's to enter the 'wellness ice cream' market, which appeals to health-conscious consumers. By buying into Go Zero, a startup, they gain access to a specialized product line and digital expertise while leveraging their own massive retail supply chain.",
+     "related": [
+      {
+       "date": "2026-12-16",
+       "title": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for ₹430 crore",
+       "link": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html",
+       "source": "mint - companies"
+      }
+     ],
      "story": {
-      "id": "business-anand-mahindra-s-youth-engagement",
-      "title": "Anand Mahindra's Youth Engagement",
-      "so_far": "Anand Mahindra, the chairman of Mahindra Group, is well-known for using social media to highlight and support innovative ideas, startups, and promising students across India, often providing them with mentorship or publicity.",
+      "id": "business-kwality-wall-s-go-zero-acquisition",
+      "title": "Kwality Wall's Go Zero Acquisition",
+      "so_far": "In late 2026, major consumer goods companies in India are actively seeking partnerships with niche, digital-first health brands. This trend reflects a broader move by established food giants to diversify portfolios toward 'wellness' products to meet shifting consumer health preferences.",
       "timeline": [
        {
         "date": "2026-12-17",
-        "text": "Three students from Ahmedabad have gained the attention of industrialist Anand Mahindra.",
-        "link": "https://economictimes.indiatimes.com/news/new-updates/three-ahmedabad-school-students-win-gold-catch-anand-mahindras-attention-as-future-recruits-their-self-driving-car-built-for-world-robot-olympiad-can-navigate-and-park-on-its-own/articleshow/136811849.cms",
+        "text": "Kwality Wall's has entered into an agreement to acquire a stake in the wellness ice cream brand Go Zero to scale retail distribution.",
+        "link": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The deal is valued at ₹430 crore, highlighting the significant capital investment Kwality Wall's is committing to its health-focused expansion.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/kwality-wall-shares-jump-4-as-it-acquires-majority-stake-in-go-zero-for-rs-430-crore/articleshow/136811577.cms",
         "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e0a852c9427f",
+     "title": "Kwality Wall's adds a ₹430 crore Go Zero scoop",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/kwality-wall-shares-jump-4-as-it-acquires-majority-stake-in-go-zero-for-rs-430-crore/articleshow/136811577.cms",
+     "source": "Economic Times",
+     "published": "2026-12-17T06:24:37+00:00",
+     "summary": "Kwality Wall's is investing ₹430 crore to acquire a significant stake in Go Zero, aiming to bolster its wellness-focused ice cream business.",
+     "explain": "This move allows a large company to quickly gain market share in the growing health food category without having to develop a new brand from scratch. For the consumer, it typically means these niche products will soon become available in many more grocery stores and outlets.",
+     "related": [
+      {
+       "date": "2026-12-16",
+       "title": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for ₹430 crore",
+       "link": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html",
+       "source": "mint - companies"
+      }
+     ],
+     "story": {
+      "id": "business-kwality-wall-s-go-zero-acquisition",
+      "title": "Kwality Wall's Go Zero Acquisition",
+      "so_far": "In late 2026, major consumer goods companies in India are actively seeking partnerships with niche, digital-first health brands. This trend reflects a broader move by established food giants to diversify portfolios toward 'wellness' products to meet shifting consumer health preferences.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Kwality Wall's has entered into an agreement to acquire a stake in the wellness ice cream brand Go Zero to scale retail distribution.",
+        "link": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "The deal is valued at ₹430 crore, highlighting the significant capital investment Kwality Wall's is committing to its health-focused expansion.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/kwality-wall-shares-jump-4-as-it-acquires-majority-stake-in-go-zero-for-rs-430-crore/articleshow/136811577.cms",
+        "source": "Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "75dd3c1c36ff",
+     "title": "Fading hopes",
+     "link": "https://www.thehindubusinessline.com/economy/agri-business/fading-hopes/article71828342.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:38:35+00:00",
+     "summary": "Water storage levels in India's 178 major reservoirs have dropped to 55% of capacity, raising concerns about resource management.",
+     "explain": "Reservoirs are man-made lakes used to store water for irrigation, power generation, and public use. When levels drop significantly, it can lead to water shortages for farmers during the growing season and may increase food prices due to lower agricultural output.",
+     "related": [],
+     "story": {
+      "id": "business-india-s-reservoir-storage-levels",
+      "title": "India's Reservoir Storage Levels",
+      "so_far": "India relies heavily on monsoon rains and reservoir storage for agriculture and drinking water. Fluctuations in these levels are frequently tracked to predict potential drought conditions, impacts on crop yields, and water rationing measures.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Data from December 2026 shows a decline in national reservoir storage to 55% of total capacity.",
+        "link": "https://www.thehindubusinessline.com/economy/agri-business/fading-hopes/article71828342.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "64673f85461b",
+     "title": "Rupee may hit ₹100 by December 2027 on shrinking core BoP: Axis Bank",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/rupee-may-hit-100-by-december-2027-on-shrinking-core-bop-axis-bank/article71827528.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:35:38+00:00",
+     "summary": "Axis Bank analysts project the Indian Rupee could decline to ₹100 against the US Dollar by the end of 2027.",
+     "explain": "The 'balance of payments' (BoP) is a record of all economic transactions between India and the rest of the world. When a country's currency value falls (depreciates), imported goods like oil and electronics become more expensive for the country, which can fuel domestic inflation.",
+     "related": [],
+     "story": {
+      "id": "business-imf-advice-on-rupee-stability",
+      "title": "IMF Advice on Rupee Stability",
+      "so_far": "The RBI maintains active oversight of the Rupee's value to protect against excessive volatility that could harm import costs for essentials like oil. International bodies continue to provide guidance on managing these currency fluctuations in a changing global economic climate.",
+      "timeline": [
+       {
+        "date": "2026-10-21",
+        "text": "The IMF recommended that the RBI prioritize currency flexibility over market intervention during oil-related economic stress.",
+        "link": "https://www.thehindubusinessline.com/economy/imf-advises-india-to-let-rupee-move-as-first-defence-amid-oil-shock/article71607130.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-10-28",
+        "text": "The rupee depreciated further as global economic pressures persisted.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-21-paise-to-close-at-9528-against-us-dollar/article71635467.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-10-30",
+        "text": "The IMF clarified that while market intervention is permissible, maintaining a flexible exchange rate is preferred for India's economy.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-should-be-indias-first-line-of-defence-against-energy-shocks-imf/article71643376.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-06",
+        "text": "The currency showed strong recovery in recent trading sessions, closing at 93.89 per dollar.",
+        "link": "https://www.thehindubusinessline.com/markets/forex/rupee-surges-52-points-to-close-at-9389-against-us-dollar/article71673987.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-05",
+        "text": "The Rupee has bucked the trend of a strong Dollar for the second time this year, marking a rare historical anomaly.",
+        "link": "https://www.thehindubusinessline.com/portfolio/can-the-dollar-index-rupee-tango-continue/article71781778.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-08",
+        "text": "After hitting a peak of 91.56 against the dollar last week, the rupee saw a dip but found support at its 21-day moving average.",
+        "link": "https://www.thehindubusinessline.com/portfolio/technical-analysis/weekly-rupee-viewoutlook-hinges-on-fed/article71791270.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-12-17",
+        "text": "Market analysts at Axis Bank now forecast the Rupee reaching ₹100 per dollar by late 2027 due to balance of payments (BoP) pressures.",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/rupee-may-hit-100-by-december-2027-on-shrinking-core-bop-axis-bank/article71827528.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "81e972592e58",
+     "title": "India leads major markets in energy job growth, rising 7.7% in 2025: IEA",
+     "link": "https://www.thehindubusinessline.com/companies/india-leads-major-markets-in-energy-job-growth-rising-77-in-2025-iea/article71825989.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:34:03+00:00",
+     "summary": "The International Energy Agency (IEA) reports that energy jobs in India grew by 7.7% in 2025, leading global market growth.",
+     "explain": "The energy sector includes traditional fuel production, renewable energy, and power distribution. Growth in this area is a key indicator of economic health, as it reflects massive investment in the infrastructure required to power homes and factories.",
+     "related": [],
+     "story": {
+      "id": "business-india-s-energy-sector-growth",
+      "title": "India's Energy Sector Growth",
+      "so_far": "As India industrializes and urbanizes, its energy needs are expanding rapidly. The government has prioritized infrastructure projects and renewable energy to meet these goals, which directly correlates with job creation in the sector.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "India recorded a 7.7% increase in energy-related jobs in 2025, driven by surging investment and infrastructure demand.",
+        "link": "https://www.thehindubusinessline.com/companies/india-leads-major-markets-in-energy-job-growth-rising-77-in-2025-iea/article71825989.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "8bedf82472ec",
+     "title": "Indian cardamom traders call for boycott of auctions over payment directive",
+     "link": "https://www.thehindubusinessline.com/economy/agri-business/indian-cardamom-traders-call-for-boycott-of-auctions-over-payment-directive/article71827823.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:32:21+00:00",
+     "summary": "Cardamom traders in India are boycotting auctions in protest of a new government payment directive.",
+     "explain": "Auctions are the primary venue where farmers sell their crops to large buyers. A boycott stops this flow of goods, which can cause supply chain bottlenecks and leave farmers unable to sell their produce, potentially leading to financial losses for the entire industry.",
+     "related": [],
+     "story": {
+      "id": "business-cardamom-traders-auction-boycott",
+      "title": "Cardamom Traders' Auction Boycott",
+      "so_far": "India is a major producer and exporter of spices like cardamom. The trade of these commodities is highly sensitive to government regulations regarding pricing and payment systems, which often impact small-scale farmers and large trading houses differently.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Traders are refusing to participate in auctions, citing concerns over the timing of a new government-mandated payment directive.",
+        "link": "https://www.thehindubusinessline.com/economy/agri-business/indian-cardamom-traders-call-for-boycott-of-auctions-over-payment-directive/article71827823.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "4e7553b84310",
+     "title": "Noida startup spends ₹1.5 lakh on Delhi Comic Con stall, clocks ₹2.5 lakh sales — founder’s blunt tip for Indian brands",
+     "link": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html",
+     "source": "mint - companies",
+     "published": "2026-12-17T16:31:32+00:00",
+     "summary": "A startup founder noted significant success after testing products at a two-day offline stall at Delhi Comic Con.",
+     "explain": "Direct-to-consumer (D2C) brands often rely on social media and websites. By setting up physical stalls at events, they can see customers interacting with products in real-time, which helps them refine their products and build brand loyalty.",
+     "related": [],
+     "story": {
+      "id": "business-startup-retail-strategy-trends",
+      "title": "Startup Retail Strategy Trends",
+      "so_far": "Many Indian startups are shifting from purely digital sales to 'omnichannel' models. By attending offline pop-up events, they can better understand customer preferences and test brand appeal in physical settings.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "A startup reported ₹2.5 lakh in sales from a ₹1.5 lakh investment at a recent event, highlighting the value of direct-to-consumer feedback.",
+        "link": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html",
+        "source": "mint - companies"
+       }
+      ]
+     }
+    },
+    {
+     "id": "04065efbf64e",
+     "title": "Indian govt asks industry to import as much sugar as possible to check price surge",
+     "link": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-asks-industry-to-import-as-much-sugar-as-possible-to-check-price-surge/article71827504.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:28:45+00:00",
+     "summary": "The Indian government has advised the industry to import sugar to stabilize domestic prices as production is expected to fall short.",
+     "explain": "When domestic sugar production isn't enough to meet the demand of consumers and food manufacturers, the government imports sugar from other countries. Increasing supply through imports helps lower prices by ensuring there is enough product on the market.",
+     "related": [],
+     "story": {
+      "id": "business-sugar-supply-and-price-management",
+      "title": "Sugar Supply and Price Management",
+      "so_far": "Sugar is a staple commodity in India, and its price is a major political concern. The government manages supply through import duties, export restrictions, and buffer stocks to prevent price spikes during festive or high-demand periods.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "The government is encouraging raw sugar imports and may soon allow refined sugar imports to mitigate a supply-demand gap in the 2027-28 season.",
+        "link": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-asks-industry-to-import-as-much-sugar-as-possible-to-check-price-surge/article71827504.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "bdfe82ff364f",
+     "title": "Tata cars to get dearer by up to ₹35,000, its fifth price hike",
+     "link": "https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2026-12-17T16:26:58+00:00",
+     "summary": "Tata Motors has announced its fifth price hike this year, raising vehicle prices by up to ₹35,000.",
+     "explain": "Price hikes by car manufacturers are usually driven by inflation in materials like steel, aluminum, and semiconductors. These adjustments are intended to protect the company's profit margins as it continues to navigate the competitive Indian automotive market.",
+     "related": [],
+     "story": {
+      "id": "business-tata-motors-price-increases",
+      "title": "Tata Motors Price Increases",
+      "so_far": "Automotive manufacturers have been facing rising costs for raw materials, logistics, and compliance with stricter emission standards. Passing these costs on to consumers has become a regular occurrence for major players like Tata Motors.",
+      "timeline": [
+       {
+        "date": "2026-12-17",
+        "text": "Tata Motors implemented a new round of price hikes effective immediately, marking the fifth increase for the year.",
+        "link": "https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece",
+        "source": "Business News Today: Latest Business New"
        }
       ]
      }
@@ -2050,303 +2021,196 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "2f7449a1cbb2",
-     "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-17T02:56:03+00:00",
-     "summary": "Indian IT stocks have significantly outperformed regional Asian peers this quarter. Investors are now watching global IT bellwether Accenture's earnings to gauge global tech spending trends.",
-     "explain": "The Indian IT sector relies on international contracts. When global clients (like those served by Accenture) reduce spending, Indian firms face lower revenue. 'Outperformance' means these stocks have grown in price faster than those in other Asian markets, suggesting investor confidence in the sector's ability to navigate current economic conditions.",
+     "id": "41b3eef6baf7",
+     "title": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
+     "link": "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html",
+     "source": "mint - markets",
+     "published": "2026-12-17T16:25:58+00:00",
+     "summary": "Hyundai Motor India faces intensifying competition and lost market share, but Motilal Oswal expects future launches to help turn performance around. The brokerage forecasts robust FY27–29 financial growth, with improving",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-indian-it-sector-performance-drivers",
-      "title": "Indian IT Sector Performance Drivers",
-      "so_far": "The Indian IT services industry is a core pillar of the nation's economy, heavily reliant on export revenue from Western markets. Companies are currently pivoting toward AI-driven service models while managing varying demand for digital transformation projects. These firms often look to global giants like Accenture as proxies for international client spending patterns.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Indian IT stocks have achieved their largest quarterly lead over Asian peers since 2000, with market focus shifting to Accenture's results for future guidance.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The sector has reached its widest performance gap against Asian peers since 2000 ahead of global earnings cues.",
-        "link": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "Accenture stock fell 3% as analysts adjust expectations before the Q1 earnings announcement.",
-        "link": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "414095f01469",
-     "title": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
-     "link": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
+     "id": "fc48fbd14150",
+     "title": "This smallcap textile stock rallies 75% in 2026 so far, PL Capital sees 23% upside - Should you buy? Check target price",
+     "link": "https://www.livemint.com/market/stock-market-news/this-smallcap-textile-stock-rallies-75-in-2026-so-far-pl-capital-sees-23-upside-should-you-buy-check-target-price-11797522992883.html",
      "source": "mint - markets",
-     "published": "2026-12-17T01:27:49+00:00",
-     "summary": "Indian tech stocks are reaching historic performance levels against Asian peers as the market awaits Accenture's earnings report.",
-     "explain": "This article mirrors the context provided in index 0, emphasizing the historic nature of the current rally. Investors monitor these reports to see if the growth in Indian tech stocks is sustainable or if global economic headwinds will dampen future demand for outsourced IT services.",
-     "related": [],
-     "story": {
-      "id": "markets-indian-it-sector-performance-drivers",
-      "title": "Indian IT Sector Performance Drivers",
-      "so_far": "The Indian IT services industry is a core pillar of the nation's economy, heavily reliant on export revenue from Western markets. Companies are currently pivoting toward AI-driven service models while managing varying demand for digital transformation projects. These firms often look to global giants like Accenture as proxies for international client spending patterns.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Indian IT stocks have achieved their largest quarterly lead over Asian peers since 2000, with market focus shifting to Accenture's results for future guidance.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The sector has reached its widest performance gap against Asian peers since 2000 ahead of global earnings cues.",
-        "link": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "Accenture stock fell 3% as analysts adjust expectations before the Q1 earnings announcement.",
-        "link": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a3f17790c0ad",
-     "title": "Multibagger stock INOX India share price jumps 13%, hits 52-week high; will rally continue after 140% gains in 2026?",
-     "link": "https://www.livemint.com/market/stock-market-news/multibagger-stock-inox-india-share-price-jumps-13-hits-52-week-high-will-rally-continue-after-140-gains-in-2026-11797490728570.html",
-     "source": "mint - markets",
-     "published": "2026-12-17T07:32:44+00:00",
-     "summary": "INOX India shares reached a 52-week high following a credit rating upgrade and planned manufacturing expansion in Gujarat.",
-     "explain": "A '52-week high' is the highest price a stock has reached in the last year, often seen by traders as a signal of strong momentum. A 'credit rating upgrade' makes it easier and cheaper for a company to borrow money, which investors typically view as a positive indicator of financial stability.",
+     "published": "2026-12-17T15:59:02+00:00",
+     "summary": "Arvind Limited shares rose 1.64% to ₹558.05 on Thursday, extending recent gains. PL Capital initiated coverage with a Buy rating and a ₹678 target, implying 23% upside, citing garmenting-led growth, expansion in Advanced",
+     "explain": null,
      "related": [
       {
-       "date": "2026-12-07",
-       "title": "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?",
-       "link": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-220-in-2026-defence-share-raymond-hits-52-week-high-on-6-intraday-rally-buy-or-sell-11796628313711.html",
-       "source": "mint - markets"
-      }
-     ],
-     "story": {
-      "id": "markets-inox-india-strategic-expansion",
-      "title": "INOX India Strategic Expansion",
-      "so_far": "INOX India is a specialized engineering firm involved in cryogenic technology and advanced manufacturing. Investors have been tracking the company's growth as it seeks to scale its capabilities in high-growth industrial and space-related sectors, often looking at order books to validate the stock's valuation.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The company announced a ₹500-crore investment for space-sector and engineering manufacturing.",
-        "link": "https://www.livemint.com/market/stock-market-news/multibagger-stock-inox-india-share-price-jumps-13-hits-52-week-high-will-rally-continue-after-140-gains-in-2026-11797490728570.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7f64d417ac54",
-     "title": "CUPID shares: Multibagger rally or valuation trap? 5 things investors should check before buying this mid-cap stock",
-     "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-rally-or-valuation-trap-5-things-investors-should-check-before-buying-this-mid-cap-stock-11797484806550.html",
-     "source": "mint - markets",
-     "published": "2026-12-17T07:09:17+00:00",
-     "summary": "Analysts are reviewing the valuation of CUPID shares following a period of significant growth.",
-     "explain": "A 'valuation trap' occurs when a stock looks cheap or attractive, but is actually priced high relative to its real earning capacity. Investors analyze 'mid-cap' stocks—mid-sized companies—for the balance they offer between the growth potential of small companies and the stability of large corporations.",
-     "related": [],
-     "story": {
-      "id": "markets-cupid-stock-valuation-analysis",
-      "title": "CUPID Stock Valuation Analysis",
-      "so_far": "CUPID is a mid-cap company that has gained attention due to its recent stock performance. Investors often label such stocks 'multibaggers' when they provide exponential returns over a short period, though this usually leads to increased scrutiny regarding whether the current share price is justified by fundamental earnings.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The stock is being re-evaluated to determine if its price reflects sustainable growth or speculative inflation.",
-        "link": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-rally-or-valuation-trap-5-things-investors-should-check-before-buying-this-mid-cap-stock-11797484806550.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "44b618886147",
-     "title": "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
-     "link": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
-     "source": "mint - markets",
-     "published": "2026-12-17T07:05:34+00:00",
-     "summary": "Himatsingka Seide shares saw a sharp rebound after a significant decline earlier in 2026.",
-     "explain": "A 'small-cap' stock refers to a company with a smaller total market value. These are often more volatile than large established firms because they have less capital to buffer against economic shocks, meaning their prices can drop or rise very quickly based on company-specific news.",
-     "related": [
-      {
-       "date": "2026-12-07",
-       "title": "Small-cap stock under ₹50 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
-       "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+       "date": "2026-11-09",
+       "title": "Top PSU stock to buy: Brokerage sees 50% upside! Gujarat Energy shares gain 2% as profit surges 26% - Check target price",
+       "link": "https://www.livemint.com/market/stock-market-news/top-psu-stock-to-buy-brokerage-sees-50-upside-gujarat-energy-shares-gain-2-as-profit-surges-26-check-target-price-11794218975640.html",
        "source": "mint - markets"
       },
       {
-       "date": "2026-12-15",
-       "title": "Down 31% in 2026! This small-cap stock skyrockets 12% on India-US trade deal, fall in gold prices | Target, stop-loss",
-       "link": "https://www.livemint.com/market/stock-market-news/down-31-in-2026-small-cap-stock-vaibhav-global-skyrockets-12-on-india-us-trade-deal-fall-in-gold-prices-11797311305794.html",
+       "date": "2026-11-14",
+       "title": "Dividend king PSU stock: Down 23% in 6 months! Nuvama sees 42% upside; target price, rationale",
+       "link": "https://www.livemint.com/market/stock-market-news/dividend-king-psu-stock-down-23-in-6-months-nuvama-sees-42-upside-target-price-rationale-11794660044292.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-14",
+       "title": "Small-cap stock rallies 70% in a year: Motilal Oswal sees another 47% upside | Should you buy? Check target price",
+       "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-rallies-70-in-a-year-motilal-oswal-sees-another-47-upside-should-you-buy-check-target-price-11794666328017.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-16",
+       "title": "13% rally in 2 weeks, but 67% upside still left? InCred bullish on this small cap stock - Do you own? Check target price",
+       "link": "https://www.livemint.com/market/stock-market-news/13-rally-in-2-weeks-but-67-upside-still-left-incred-bullish-on-this-small-cap-stock-do-you-own-check-target-price-11794826457836.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-12",
+       "title": "Motilal Oswal sees 56% upside on this technical textile stock- up 13% from its IPO price - Do you own? Check target",
+       "link": "https://www.livemint.com/market/stock-market-news/motilal-oswal-sees-56-upside-on-this-technical-textile-stock-up-13-from-its-ipo-price-do-you-own-check-target-11797086403311.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-13",
+       "title": "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
+       "link": "https://www.livemint.com/market/stock-market-news/psu-stock-to-buy-icici-securities-sees-27-upside-potential-in-this-energy-stock-do-you-own-it-check-target-price-11797164951639.html",
        "source": "mint - markets"
       }
      ],
-     "story": {
-      "id": "markets-himatsingka-seide-market-recovery",
-      "title": "Himatsingka Seide Market Recovery",
-      "so_far": "Himatsingka Seide is a textile manufacturer that has faced significant downward pressure in 2026. Such stocks are often subject to high volatility, where sudden positive news or market sentiment shifts can cause rapid, significant price swings following long periods of underperformance.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "The stock gained 14% in a single session after a year-to-date decline of 34%.",
-        "link": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "828a8bcb84eb",
-     "title": "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
-     "link": "https://www.livemint.com/market/stock-market-news/biggest-stock-market-crash-in-history-rich-dad-poor-dad-author-robert-kiyosaki-says-his-warning-is-coming-true-11797489335267.html",
-     "source": "mint - markets",
-     "published": "2026-12-17T06:59:19+00:00",
-     "summary": "Author Robert Kiyosaki has reiterated his forecast for a major market crash, citing risks in the AI sector and interest rate sensitivity.",
-     "explain": "This is a commentary piece rather than a company-specific event. Market commentators like Kiyosaki often use 'crash' terminology to capture attention regarding macro-risks like high interest rates, which make borrowing expensive for companies and can lead to lower stock prices.",
-     "related": [],
-     "story": {
-      "id": "markets-market-crash-forecasts",
-      "title": "Market Crash Forecasts",
-      "so_far": "Robert Kiyosaki, known for the book 'Rich Dad Poor Dad,' frequently provides commentary on macroeconomic trends. His predictions often focus on the fragility of the US financial system, gold, and real estate as hedges against what he describes as an inevitable correction in traditional stock and bond markets.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Kiyosaki warned of a potential depression and suggested investors prepare for extreme volatility.",
-        "link": "https://www.livemint.com/market/stock-market-news/biggest-stock-market-crash-in-history-rich-dad-poor-dad-author-robert-kiyosaki-says-his-warning-is-coming-true-11797489335267.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "ea2b599ea45f",
-     "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+     "id": "25cfbd26cbdd",
+     "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
      "source": "Markets-Economic Times",
-     "published": "2026-12-17T06:37:09+00:00",
-     "summary": "SanDisk shares rose as memory chip stocks rebounded ahead of Micron's upcoming quarterly earnings report.",
-     "explain": "NAND pricing refers to the market value of flash memory storage chips. When these prices are stable or rising, manufacturers like SanDisk typically report higher profit margins. Investors watch these trends closely to determine if the demand for AI hardware is actually converting into profit.",
+     "published": "2026-12-17T15:48:47+00:00",
+     "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was s",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-memory-sector-market-trends",
-      "title": "Memory Sector Market Trends",
-      "so_far": "The semiconductor industry is currently undergoing a period of intense focus on AI infrastructure. Companies like SanDisk and Micron are key suppliers of memory chips (NAND), which are essential for AI data processing, making their stocks highly sensitive to industry-wide demand forecasts.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Shares gained nearly 12% on optimism regarding AI-driven demand for memory components.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "fb4ecfcae84d",
-     "title": "Siemens share price extends rally for fourth session, gains 12%; what's driving the stock? Key levels to watch, targets",
-     "link": "https://www.livemint.com/market/stock-market-news/siemens-share-price-extends-rally-for-fourth-session-gains-12-whats-driving-the-stock-key-levels-to-watch-targets-11797487261690.html",
+     "id": "f31286b1dfd9",
+     "title": "639% return in 2 years! This smallcap stock offers 10 bonus shares for every 1 held, record date ahead - Do you own it?",
+     "link": "https://www.livemint.com/market/stock-market-news/639-return-in-3-years-this-smallcap-stock-offers-10-bonus-shares-for-every-1-held-record-date-ahead-do-you-own-it-11797520789307.html",
      "source": "mint - markets",
-     "published": "2026-12-17T06:28:04+00:00",
-     "summary": "Siemens shares maintained momentum with a four-day rally fueled by technical breakouts and strong trading volumes.",
-     "explain": "A 'technical breakout' happens when a stock price moves above a established resistance level, suggesting to traders that the upward trend will likely continue. Traders use 'support levels'—a price point where a stock has historically stopped falling—to decide when it is safe to buy.",
+     "published": "2026-12-17T15:45:25+00:00",
+     "summary": "Sobhagya Mercantile shares will remain in focus on December 18, the record date for its 10:1 bonus issue. The stock closed 5% higher at ₹1,949.75 on Thursday after hitting upper circuits for three straight sessions.",
+     "explain": null,
      "related": [
       {
-       "date": "2026-11-23",
-       "title": "Thomas Cook share price surges 15%, extends three-session rally to 19% | More upside ahead? Key levels to watch",
-       "link": "https://www.livemint.com/market/stock-market-news/thomas-cook-share-price-surges-15-extends-three-session-rally-to-19-more-upside-ahead-key-levels-to-watch-11795417866319.html",
+       "date": "2026-10-24",
+       "title": "413% returns in 1 year: Gold jewellery stock offers bonus shares - Do you own? Check Ratio, record date",
+       "link": "https://www.livemint.com/market/stock-market-news/413-returns-in-1-year-gold-jewellery-stock-offers-bonus-shares-do-you-own-check-ratio-record-date-11792858197650.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-11-14",
+       "title": "Dividend stock to buy: TD Power shares rally 369% in 3 years, more upside ahead? Check target price before record date",
+       "link": "https://www.livemint.com/market/stock-market-news/dividend-stock-to-buy-td-power-shares-rally-369-in-3-years-more-upside-ahead-check-target-price-before-record-date-11794648803654.html",
        "source": "mint - markets"
       }
      ],
-     "story": {
-      "id": "markets-siemens-energy-market-outlook",
-      "title": "Siemens Energy Market Outlook",
-      "so_far": "Siemens Energy India operates within the power transmission and renewable integration sectors. As India modernizes its electrical grid, firms providing hardware and software for energy stability have become central to industrial investment strategies.",
-      "timeline": [
-       {
-        "date": "2026-10-24",
-        "text": "Despite recent price dips, research analysts see long-term value driven by India's infrastructure and green energy transition.",
-        "link": "https://www.livemint.com/market/stock-market-news/power-stock-to-buy-despite-almost-20-fall-in-1-month-deven-choksey-research-sees-72-returns-ahead-do-you-own-11792833005751.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The stock saw a four-day rally with analysts identifying specific support levels at ₹3,790–3,800.",
-        "link": "https://www.livemint.com/market/stock-market-news/siemens-share-price-extends-rally-for-fourth-session-gains-12-whats-driving-the-stock-key-levels-to-watch-targets-11797487261690.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
     },
     {
-     "id": "bd6fe2584362",
-     "title": "Accenture Q1 results FY 2027 expectations: Why shares fell 3% ahead of earnings; revenue and things to watch",
-     "link": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html",
+     "id": "5611eb981f88",
+     "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+     "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
      "source": "mint - markets",
-     "published": "2026-12-17T06:23:41+00:00",
-     "summary": "Accenture shares declined ahead of its Q1 fiscal 2027 results, with the market looking for signals regarding future global tech spending.",
-     "explain": "Accenture's earnings are viewed as a 'canary in the coal mine' for the Indian IT sector. If Accenture reports reduced client spending, Indian firms, which act as subcontractors or service partners for many of the same global clients, are expected to see their own growth prospects downgraded.",
-     "related": [],
-     "story": {
-      "id": "markets-indian-it-sector-performance-drivers",
-      "title": "Indian IT Sector Performance Drivers",
-      "so_far": "The Indian IT services industry is a core pillar of the nation's economy, heavily reliant on export revenue from Western markets. Companies are currently pivoting toward AI-driven service models while managing varying demand for digital transformation projects. These firms often look to global giants like Accenture as proxies for international client spending patterns.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "Indian IT stocks have achieved their largest quarterly lead over Asian peers since 2000, with market focus shifting to Accenture's results for future guidance.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "The sector has reached its widest performance gap against Asian peers since 2000 ahead of global earnings cues.",
-        "link": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-17",
-        "text": "Accenture stock fell 3% as analysts adjust expectations before the Q1 earnings announcement.",
-        "link": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "published": "2026-12-17T15:45:18+00:00",
+     "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;amp;P 500 remains about 9% below its record hig",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-11-17",
+       "title": "Global Market Today: Asian stocks fall as Wall Street selloff deepens ahead of Nvidia earnings",
+       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-as-wall-street-selloff-deepens-ahead-of-nvidia-earnings/articleshow/135906533.cms",
+       "source": "Markets-Economic Times"
+      },
+      {
+       "date": "2026-12-16",
+       "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
+       "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": null
     },
     {
-     "id": "66ae41c721d0",
-     "title": "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
-     "link": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
-     "source": "mint - markets",
-     "published": "2026-12-17T06:06:22+00:00",
-     "summary": "JPMorgan warned that Indian gold-loan lenders face their worst quarter in 20 years due to gold price fluctuations.",
-     "explain": "Asset quality refers to the health of the loans a bank or lender has issued. If many borrowers default, the 'asset quality' is said to be poor. In gold-lending, this quality is tied directly to the price of gold: if gold prices drop sharply, the loans become riskier for the lender.",
+     "id": "e36a52cd0b8c",
+     "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-17T15:38:11+00:00",
+     "summary": "Brokerages recommend Shalimar Paints, forecasting roughly 18–20% upside and citing company developments, market signals and merger potential. Anand Rathi, Centrum, SafeInvex and Lakshmishree feature in the assessments, w",
+     "explain": null,
      "related": [],
-     "story": {
-      "id": "markets-indian-gold-loan-lenders-outlook",
-      "title": "Indian Gold-Loan Lenders Outlook",
-      "so_far": "Gold-loan companies in India provide loans to individuals by holding their gold jewelry as collateral. When gold prices fall, the value of the collateral decreases, which can force lenders to demand more security from borrowers or face losses on defaulted loans.",
-      "timeline": [
-       {
-        "date": "2026-12-17",
-        "text": "JPMorgan analysts flagged risks to margins and asset quality but suggested the recent price drop for lenders like IIFL and Muthoot presents a buying opportunity.",
-        "link": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
+     "story": null
+    },
+    {
+     "id": "dac6b9edac90",
+     "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-17T15:33:25+00:00",
+     "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitt",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "beb5c70ab250",
+     "title": "PVR Inox shares: Up 81% in 6 months - Can Avengers: Doomsday, Dune: Part Three, King fuel next rally? Experts decode",
+     "link": "https://www.livemint.com/market/stock-market-news/pvr-inox-shares-up-81-in-6-months-can-avengers-doomsday-dune-part-three-king-fuel-next-rally-experts-decode-11797516339276.html",
+     "source": "mint - markets",
+     "published": "2026-12-17T14:45:01+00:00",
+     "summary": "PVR Inox shares have risen sharply as major December releases, including Avengers: Doomsday, Dune: Part Three and Shah Rukh Khan’s King, are expected to lift box-office revenue.",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "9d3535a3a1ae",
+     "title": "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
+     "source": "Markets-Economic Times",
+     "published": "2026-12-17T14:39:21+00:00",
+     "summary": "US stocks rallied on Thursday, with the S&amp;P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard Lutnick's Senate testi",
+     "explain": null,
+     "related": [],
+     "story": null
+    },
+    {
+     "id": "84e24f40798f",
+     "title": "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
+     "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-18-december-experts-eye-recovery-above-25-800-check-support-resistance-levels-11797517098932.html",
+     "source": "mint - markets",
+     "published": "2026-12-17T14:27:12+00:00",
+     "summary": "Nifty prediction for tomorrow: Experts said that Nifty 50 index is likely to remain in consolidation phase in the near-term. A sustain move above 25,800 will turn the outlook bullish and the recovery could continue till ",
+     "explain": null,
+     "related": [
+      {
+       "date": "2026-12-10",
+       "title": "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-experts-warn-of-more-profit-booking-rsi-below-60-check-support-resistance-levels-11796908591465.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-11",
+       "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-14",
+       "title": "Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?",
+       "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-15-26-000-a-stiff-resistance-can-bulls-trigger-a-breakout-11797256241933.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": null
     }
    ]
   }
