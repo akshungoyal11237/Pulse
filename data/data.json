@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-23T07:41:32.864613+00:00",
- "prices_generated": "2026-12-23T09:28:50.166491+00:00",
+ "prices_generated": "2026-12-23T16:59:12.017595+00:00",
  "ai": "gemini",
  "pulse": "Indian markets saw modest declines today as investors reacted to mixed sector performances and broader consolidation. Meanwhile, U.S. indices rose, likely driven by positive investor sentiment despite ongoing concerns regarding AI transparency and governance. Crude oil prices dropped significantly following reports that there are no immediate plans for strikes on Iran, while Bitcoin and other major cryptocurrencies pulled back as capital possibly shifted toward safer assets like gold and silver.",
  "ticker_strip": [
@@ -55,10 +55,10 @@
   "^NSEI": {
    "symbol": "^NSEI",
    "name": "Nifty 50",
-   "price": 25442.3008,
-   "change": -120.25,
-   "pct": -0.47,
-   "pct_1m": 0.37,
+   "price": 25526.0,
+   "change": -36.5508,
+   "pct": -0.14,
+   "pct_1m": 0.7,
    "spark": [
     25349.6504,
     25819.25,
@@ -80,17 +80,17 @@
     25660.25,
     25728.5508,
     25562.5508,
-    25442.3008
+    25526.0
    ],
    "asof": "2026-12-23"
   },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
-   "price": 82912.7734,
-   "change": -365.0469,
-   "pct": -0.44,
-   "pct_1m": 0.58,
+   "price": 82815.0469,
+   "change": -462.7734,
+   "pct": -0.56,
+   "pct_1m": 0.46,
    "spark": [
     82435.9922,
     83938.2812,
@@ -112,17 +112,17 @@
     83586.5469,
     83654.3984,
     83277.8203,
-    82912.7734
+    82815.0469
    ],
    "asof": "2026-12-23"
   },
   "^NSEBANK": {
    "symbol": "^NSEBANK",
    "name": "Bank Nifty",
-   "price": 62816.5,
-   "change": -90.4492,
-   "pct": -0.14,
-   "pct_1m": 0.37,
+   "price": 62990.5,
+   "change": 83.5508,
+   "pct": 0.13,
+   "pct_1m": 0.65,
    "spark": [
     62585.3516,
     63703.25,
@@ -144,17 +144,17 @@
     63579.75,
     63909.6016,
     62906.9492,
-    62816.5
+    62990.5
    ],
    "asof": "2026-12-23"
   },
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7349.1602,
-   "change": 47.8301,
-   "pct": 0.66,
-   "pct_1m": 1.55,
+   "price": 7329.0801,
+   "change": -20.0801,
+   "pct": -0.27,
+   "pct_1m": 1.27,
    "spark": [
     7237.1699,
     7201.0898,
@@ -175,17 +175,18 @@
     6974.0801,
     7196.6001,
     7301.3301,
-    7349.1602
+    7349.1602,
+    7329.0801
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   },
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 25017.2793,
-   "change": 129.0996,
-   "pct": 0.52,
-   "pct_1m": 3.85,
+   "price": 24813.5352,
+   "change": -203.7441,
+   "pct": -0.81,
+   "pct_1m": 3.01,
    "spark": [
     24089.5605,
     23733.5391,
@@ -206,17 +207,18 @@
     23448.5,
     24420.1797,
     24888.1797,
-    25017.2793
+    25017.2793,
+    24813.5352
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 49799.8281,
-   "change": 225.1992,
-   "pct": 0.45,
-   "pct_1m": 0.41,
+   "price": 49866.7812,
+   "change": 66.9531,
+   "pct": 0.13,
+   "pct_1m": 0.55,
    "spark": [
     49595.3086,
     50018.6992,
@@ -237,17 +239,18 @@
     47916.4219,
     48973.7891,
     49574.6289,
-    49799.8281
+    49799.8281,
+    49866.7812
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 47100.0,
-   "change": -883.5195,
-   "pct": -1.84,
-   "pct_1m": -23.05,
+   "price": 46715.2188,
+   "change": -1268.3008,
+   "pct": -2.64,
+   "pct_1m": -23.68,
    "spark": [
     61210.9844,
     59747.7656,
@@ -279,17 +282,17 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47100.0
+    46715.2188
    ],
    "asof": "2026-12-23"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1518.04,
-   "change": -26.9702,
-   "pct": -1.75,
-   "pct_1m": -11.17,
+   "price": 1500.48,
+   "change": -44.5303,
+   "pct": -2.88,
+   "pct_1m": -12.19,
    "spark": [
     1708.8513,
     1677.6948,
@@ -321,17 +324,17 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1518.04
+    1500.48
    ],
    "asof": "2026-12-23"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 58.77,
-   "change": -1.6373,
-   "pct": -2.71,
-   "pct_1m": -18.35,
+   "price": 58.57,
+   "change": -1.8373,
+   "pct": -3.04,
+   "pct_1m": -18.63,
    "spark": [
     71.9818,
     69.6358,
@@ -363,17 +366,17 @@
     59.4429,
     58.0067,
     60.4073,
-    58.77
+    58.57
    ],
    "asof": "2026-12-23"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
    "name": "USD/INR",
-   "price": 92.85,
-   "change": 0.4736,
-   "pct": 0.51,
-   "pct_1m": 0.19,
+   "price": 92.835,
+   "change": 0.4586,
+   "pct": 0.5,
+   "pct_1m": 0.17,
    "spark": [
     92.673,
     92.9152,
@@ -397,17 +400,17 @@
     92.2951,
     92.303,
     92.3764,
-    92.85
+    92.835
    ],
    "asof": "2026-12-23"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 99.2381,
-   "change": 0.4911,
-   "pct": 0.5,
-   "pct_1m": -2.04,
+   "price": 99.0994,
+   "change": 0.3524,
+   "pct": 0.36,
+   "pct_1m": -2.18,
    "spark": [
     101.308,
     101.268,
@@ -431,17 +434,17 @@
     98.953,
     98.379,
     98.747,
-    99.2381
+    99.0994
    ],
    "asof": "2026-12-23"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0692,
-   "change": -0.0015,
-   "pct": -0.14,
-   "pct_1m": -2.55,
+   "price": 1.0676,
+   "change": -0.0031,
+   "pct": -0.29,
+   "pct_1m": -2.7,
    "spark": [
     1.0972,
     1.0908,
@@ -465,17 +468,17 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0692
+    1.0676
    ],
    "asof": "2026-12-23"
   },
   "GBPINR=X": {
    "symbol": "GBPINR=X",
    "name": "GBP/INR",
-   "price": 118.6437,
-   "change": 0.6084,
-   "pct": 0.52,
-   "pct_1m": -2.11,
+   "price": 118.3084,
+   "change": 0.2731,
+   "pct": 0.23,
+   "pct_1m": -2.38,
    "spark": [
     121.1972,
     121.0932,
@@ -499,17 +502,17 @@
     118.072,
     117.9256,
     118.0353,
-    118.6437
+    118.3084
    ],
    "asof": "2026-12-23"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3620.7,
-   "change": 13.3999,
-   "pct": 0.37,
-   "pct_1m": -0.84,
+   "price": 3602.3,
+   "change": -5.0,
+   "pct": -0.14,
+   "pct_1m": -1.34,
    "spark": [
     3651.3999,
     3561.8999,
@@ -532,17 +535,17 @@
     3677.8999,
     3635.8999,
     3607.3,
-    3620.7
+    3602.3
    ],
    "asof": "2026-12-23"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 41.535,
-   "change": 0.558,
-   "pct": 1.36,
-   "pct_1m": -3.74,
+   "price": 41.49,
+   "change": 0.513,
+   "pct": 1.25,
+   "pct_1m": -3.84,
    "spark": [
     43.147,
     40.76,
@@ -565,17 +568,17 @@
     42.746,
     41.925,
     40.977,
-    41.535
+    41.49
    ],
    "asof": "2026-12-23"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 82.22,
-   "change": -2.12,
-   "pct": -2.51,
-   "pct_1m": 2.56,
+   "price": 81.36,
+   "change": -2.98,
+   "pct": -3.53,
+   "pct_1m": 1.48,
    "spark": [
     80.17,
     82.05,
@@ -598,17 +601,17 @@
     81.25,
     81.94,
     84.34,
-    82.22
+    81.36
    ],
    "asof": "2026-12-23"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 88.9,
-   "change": -5.0,
-   "pct": -5.32,
-   "pct_1m": -0.53,
+   "price": 88.55,
+   "change": -5.35,
+   "pct": -5.7,
+   "pct_1m": -0.92,
    "spark": [
     89.37,
     91.4,
@@ -631,17 +634,17 @@
     90.02,
     90.61,
     93.9,
-    88.9
+    88.55
    ],
    "asof": "2026-12-23"
   },
   "RELIANCE.NS": {
    "symbol": "RELIANCE.NS",
    "name": "Reliance",
-   "price": 1225.7,
-   "change": -9.3,
-   "pct": -0.75,
-   "pct_1m": -9.27,
+   "price": 1235.0,
+   "change": 0.0,
+   "pct": 0.0,
+   "pct_1m": -8.59,
    "spark": [
     1351.0,
     1373.9,
@@ -664,17 +667,17 @@
     1246.0,
     1235.5,
     1235.0,
-    1225.7
+    1235.0
    ],
    "asof": "2026-12-23"
   },
   "TCS.NS": {
    "symbol": "TCS.NS",
    "name": "TCS",
-   "price": 2497.7,
-   "change": -35.3,
-   "pct": -1.39,
-   "pct_1m": 1.53,
+   "price": 2500.0,
+   "change": -33.0,
+   "pct": -1.3,
+   "pct_1m": 1.63,
    "spark": [
     2460.0,
     2517.3,
@@ -697,17 +700,17 @@
     2540.0,
     2513.7,
     2533.0,
-    2497.7
+    2500.0
    ],
    "asof": "2026-12-23"
   },
   "HDFCBANK.NS": {
    "symbol": "HDFCBANK.NS",
    "name": "HDFC Bank",
-   "price": 863.25,
-   "change": -1.45,
-   "pct": -0.17,
-   "pct_1m": 5.56,
+   "price": 865.0,
+   "change": 0.3,
+   "pct": 0.03,
+   "pct_1m": 5.77,
    "spark": [
     817.8,
     846.2,
@@ -730,17 +733,17 @@
     876.45,
     868.45,
     864.7,
-    863.25
+    865.0
    ],
    "asof": "2026-12-23"
   },
   "INFY.NS": {
    "symbol": "INFY.NS",
    "name": "Infosys",
-   "price": 1103.3,
-   "change": -14.7999,
-   "pct": -1.32,
-   "pct_1m": -0.01,
+   "price": 1106.0,
+   "change": -12.1,
+   "pct": -1.08,
+   "pct_1m": 0.24,
    "spark": [
     1103.4,
     1130.0,
@@ -763,17 +766,17 @@
     1098.9,
     1115.0,
     1118.1,
-    1103.3
+    1106.0
    ],
    "asof": "2026-12-23"
   },
   "AAPL": {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 342.01,
-   "change": 4.25,
-   "pct": 1.26,
-   "pct_1m": -2.03,
+   "price": 341.54,
+   "change": -0.47,
+   "pct": -0.14,
+   "pct_1m": -2.16,
    "spark": [
     349.08,
     354.07,
@@ -794,17 +797,18 @@
     326.57,
     328.73,
     337.76,
-    342.01
+    342.01,
+    341.54
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   },
   "NVDA": {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.44,
-   "change": 0.22,
-   "pct": 0.16,
-   "pct_1m": -14.17,
+   "price": 135.515,
+   "change": -5.925,
+   "pct": -4.19,
+   "pct_1m": -17.76,
    "spark": [
     164.7866,
     155.1321,
@@ -825,17 +829,18 @@
     123.28,
     137.77,
     141.22,
-    141.44
+    141.44,
+    135.515
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   },
   "MSFT": {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 458.76,
-   "change": 6.61,
-   "pct": 1.46,
-   "pct_1m": -6.85,
+   "price": 457.015,
+   "change": -1.745,
+   "pct": -0.38,
+   "pct_1m": -7.21,
    "spark": [
     492.5,
     496.13,
@@ -856,9 +861,10 @@
     422.29,
     439.2,
     452.15,
-    458.76
+    458.76,
+    457.015
    ],
-   "asof": "2026-12-21"
+   "asof": "2026-12-23"
   }
  },
  "mutual_funds": [
