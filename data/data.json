@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T17:59:59.401663+00:00",
- "prices_generated": "2026-12-31T18:21:37.582691+00:00",
+ "generated": "2027-01-01T08:47:50.466549+00:00",
+ "prices_generated": "2027-01-01T08:47:50.466549+00:00",
  "ai": "gemini",
- "pulse": "Indian markets closed on a positive note today, likely driven by renewed investor optimism and sector-specific policy updates like the extension of cotton import exemptions. In contrast, US indices faced a sharp decline in their final trading session of 2026, possibly due to year-end profit-taking and investor caution ahead of the new year. Meanwhile, commodities saw significant volatility, with gold and crude oil prices surging as investors likely sought out safer assets and reacted to global supply uncertainties, while cryptocurrencies remained under pressure.",
+ "pulse": "Indian markets saw a modest decline today, though auto stocks showed resilience supported by strong December sales figures from major manufacturers. Meanwhile, U.S. markets retreated across the board as investors likely reacted to broader economic uncertainty. Commodities saw significant movement, with gold, silver, and crude oil prices surging, possibly due to a flight to safety and concerns regarding geopolitical stability.",
  "ticker_strip": [
   "^NSEI",
   "^BSESN",
@@ -55,12 +55,11 @@
   "^NSEI": {
    "symbol": "^NSEI",
    "name": "Nifty 50",
-   "price": 25309.9004,
-   "change": 231.25,
-   "pct": 0.92,
-   "pct_1m": -3.21,
+   "price": 25269.75,
+   "change": -40.1504,
+   "pct": -0.16,
+   "pct_1m": -2.41,
    "spark": [
-    26150.5508,
     25893.25,
     25670.0,
     25648.5,
@@ -82,19 +81,19 @@
     25390.6504,
     25274.8496,
     25078.6504,
-    25309.9004
+    25309.9004,
+    25269.75
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "^BSESN": {
    "symbol": "^BSESN",
    "name": "Sensex",
-   "price": 82115.2422,
-   "change": 568.8203,
-   "pct": 0.7,
-   "pct_1m": -3.42,
+   "price": 82104.8281,
+   "change": -144.3594,
+   "pct": -0.18,
+   "pct_1m": -2.82,
    "spark": [
-    85021.0234,
     84483.0781,
     83630.6875,
     83367.3672,
@@ -116,19 +115,19 @@
     82519.0781,
     82181.9766,
     81546.4219,
-    82115.2422
+    82249.1875,
+    82104.8281
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "^NSEBANK": {
    "symbol": "^NSEBANK",
    "name": "Bank Nifty",
-   "price": 62959.5508,
-   "change": 306.1016,
-   "pct": 0.49,
-   "pct_1m": -2.82,
+   "price": 62759.6016,
+   "change": -199.9492,
+   "pct": -0.32,
+   "pct_1m": -2.19,
    "spark": [
-    64787.1484,
     64168.0508,
     63785.5508,
     63275.6992,
@@ -150,19 +149,19 @@
     63391.75,
     62849.75,
     62653.4492,
-    62959.5508
+    62959.5508,
+    62759.6016
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7230.6802,
-   "change": -100.7598,
-   "pct": -1.37,
-   "pct_1m": -1.55,
+   "price": 7265.6099,
+   "change": -65.8301,
+   "pct": -0.9,
+   "pct_1m": -1.87,
    "spark": [
-    7344.73,
     7404.2002,
     7401.2598,
     7405.98,
@@ -184,19 +183,18 @@
     7418.9702,
     7393.3999,
     7331.4399,
-    7230.6802
+    7265.6099
    ],
    "asof": "2026-12-31"
   },
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "price": 24329.3398,
-   "change": -400.4805,
-   "pct": -1.62,
-   "pct_1m": -0.61,
+   "price": 24493.1699,
+   "change": -236.6504,
+   "pct": -0.96,
+   "pct_1m": -1.24,
    "spark": [
-    24479.2109,
     24800.0508,
     24689.0098,
     24773.0195,
@@ -218,19 +216,18 @@
     25090.6309,
     24936.3301,
     24729.8203,
-    24329.3398
+    24493.1699
    ],
    "asof": "2026-12-31"
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "price": 49319.7891,
-   "change": -642.7227,
-   "pct": -1.29,
-   "pct_1m": -2.96,
+   "price": 49520.7812,
+   "change": -441.7305,
+   "pct": -0.88,
+   "pct_1m": -2.78,
    "spark": [
-    50823.7305,
     50935.3281,
     51257.3203,
     51156.8711,
@@ -252,19 +249,18 @@
     50481.9219,
     50455.9414,
     49962.5117,
-    49319.7891
+    49520.7812
    ],
    "asof": "2026-12-31"
   },
   "BTC-USD": {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
-   "price": 49085.4688,
-   "change": -852.7344,
-   "pct": -1.71,
-   "pct_1m": -17.55,
+   "price": 49349.7812,
+   "change": 26.5938,
+   "pct": 0.05,
+   "pct_1m": -17.23,
    "spark": [
-    59535.6602,
     59621.582,
     58867.9922,
     52760.8906,
@@ -295,19 +291,19 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49085.4688
+    49323.1875,
+    49349.7812
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "ETH-USD": {
    "symbol": "ETH-USD",
    "name": "Ethereum",
-   "price": 1580.86,
-   "change": -13.6969,
-   "pct": -0.86,
-   "pct_1m": -4.94,
+   "price": 1600.1801,
+   "change": 2.5707,
+   "pct": 0.16,
+   "pct_1m": -3.7,
    "spark": [
-    1663.0746,
     1661.6531,
     1645.0164,
     1610.955,
@@ -338,19 +334,19 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1580.86
+    1597.6094,
+    1600.1801
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "SOL-USD": {
    "symbol": "SOL-USD",
    "name": "Solana",
-   "price": 59.33,
-   "change": -1.0358,
-   "pct": -1.72,
-   "pct_1m": -18.13,
+   "price": 60.22,
+   "change": 0.4585,
+   "pct": 0.77,
+   "pct_1m": -16.84,
    "spark": [
-    72.4694,
     72.412,
     70.4426,
     68.7946,
@@ -381,19 +377,19 @@
     60.0131,
     59.279,
     60.3658,
-    59.33
+    59.7615,
+    60.22
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "USDINR=X": {
    "symbol": "USDINR=X",
    "name": "USD/INR",
-   "price": 93.58,
-   "change": 0.0075,
-   "pct": 0.01,
-   "pct_1m": 0.64,
+   "price": 93.63,
+   "change": -0.0513,
+   "pct": -0.05,
+   "pct_1m": 1.47,
    "spark": [
-    92.988,
     92.2693,
     92.5252,
     92.9859,
@@ -415,19 +411,19 @@
     92.8391,
     93.4999,
     93.5725,
-    93.58
+    93.6813,
+    93.63
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "EURINR=X": {
    "symbol": "EURINR=X",
    "name": "EUR/INR",
-   "price": 98.9494,
-   "change": -0.4146,
-   "pct": -0.42,
-   "pct_1m": 0.17,
+   "price": 98.7235,
+   "change": -0.4765,
+   "pct": -0.48,
+   "pct_1m": -1.66,
    "spark": [
-    98.777,
     100.386,
     100.366,
     100.676,
@@ -449,19 +445,19 @@
     99.41,
     99.655,
     99.364,
-    98.9494
+    99.2,
+    98.7235
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "EURUSD=X": {
    "symbol": "EURUSD=X",
    "name": "EUR/USD",
-   "price": 1.0549,
-   "change": -0.0081,
-   "pct": -0.76,
-   "pct_1m": -3.52,
+   "price": 1.0552,
+   "change": -0.0045,
+   "pct": -0.43,
+   "pct_1m": -3.04,
    "spark": [
-    1.0933,
     1.0883,
     1.0858,
     1.0844,
@@ -483,19 +479,19 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0549
+    1.0597,
+    1.0552
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "GBPINR=X": {
    "symbol": "GBPINR=X",
    "name": "GBP/INR",
-   "price": 118.7777,
-   "change": -0.3486,
-   "pct": -0.29,
-   "pct_1m": -2.49,
+   "price": 118.6479,
+   "change": -0.3314,
+   "pct": -0.28,
+   "pct_1m": -1.41,
    "spark": [
-    121.8096,
     120.3481,
     120.4465,
     121.0401,
@@ -517,19 +513,19 @@
     118.9276,
     119.4433,
     119.1263,
-    118.7777
+    118.9793,
+    118.6479
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold",
-   "price": 3590.8,
-   "change": 57.2,
-   "pct": 1.62,
-   "pct_1m": -2.05,
+   "price": 3596.7,
+   "change": 63.0999,
+   "pct": 1.79,
+   "pct_1m": -0.85,
    "spark": [
-    3665.8,
     3627.7,
     3679.5,
     3770.8999,
@@ -551,19 +547,18 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3590.8
+    3596.7
    ],
    "asof": "2026-12-31"
   },
   "SI=F": {
    "symbol": "SI=F",
    "name": "Silver",
-   "price": 42.585,
-   "change": 2.311,
-   "pct": 5.74,
-   "pct_1m": -0.78,
+   "price": 42.442,
+   "change": 2.168,
+   "pct": 5.38,
+   "pct_1m": -0.83,
    "spark": [
-    42.918,
     42.798,
     44.237,
     45.926,
@@ -585,19 +580,18 @@
     41.553,
     41.133,
     40.274,
-    42.585
+    42.442
    ],
    "asof": "2026-12-31"
   },
   "CL=F": {
    "symbol": "CL=F",
    "name": "WTI Crude",
-   "price": 80.56,
-   "change": 4.2,
-   "pct": 5.5,
-   "pct_1m": -2.23,
+   "price": 80.87,
+   "change": 4.51,
+   "pct": 5.91,
+   "pct_1m": -6.41,
    "spark": [
-    82.4,
     86.41,
     86.99,
     84.36,
@@ -619,19 +613,18 @@
     79.89,
     78.93,
     76.36,
-    80.56
+    80.87
    ],
    "asof": "2026-12-31"
   },
   "BZ=F": {
    "symbol": "BZ=F",
    "name": "Brent Crude",
-   "price": 89.49,
-   "change": 2.46,
-   "pct": 2.83,
-   "pct_1m": -6.45,
+   "price": 90.33,
+   "change": 3.3,
+   "pct": 3.79,
+   "pct_1m": -4.71,
    "spark": [
-    95.66,
     94.79,
     95.33,
     92.94,
@@ -653,19 +646,18 @@
     90.15,
     89.37,
     87.03,
-    89.49
+    90.33
    ],
    "asof": "2026-12-31"
   },
   "RELIANCE.NS": {
    "symbol": "RELIANCE.NS",
    "name": "Reliance",
-   "price": 1231.0,
-   "change": 10.3,
-   "pct": 0.84,
-   "pct_1m": -11.02,
+   "price": 1220.1,
+   "change": -10.9,
+   "pct": -0.89,
+   "pct_1m": -10.88,
    "spark": [
-    1383.4,
     1369.1,
     1349.1,
     1335.7,
@@ -687,19 +679,19 @@
     1230.4,
     1221.0,
     1220.7,
-    1231.0
+    1231.0,
+    1220.1
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "TCS.NS": {
    "symbol": "TCS.NS",
    "name": "TCS",
-   "price": 2518.8999,
-   "change": 86.5,
-   "pct": 3.56,
-   "pct_1m": -3.13,
+   "price": 2491.0,
+   "change": -27.8999,
+   "pct": -1.11,
+   "pct_1m": -5.11,
    "spark": [
-    2600.2,
     2625.1001,
     2522.3,
     2500.0,
@@ -721,19 +713,19 @@
     2492.3999,
     2470.7,
     2432.3999,
-    2518.8999
+    2518.8999,
+    2491.0
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "HDFCBANK.NS": {
    "symbol": "HDFCBANK.NS",
    "name": "HDFC Bank",
-   "price": 847.9,
-   "change": 16.1,
-   "pct": 1.94,
-   "pct_1m": -3.02,
+   "price": 843.55,
+   "change": -4.35,
+   "pct": -0.51,
+   "pct_1m": -2.82,
    "spark": [
-    874.3,
     868.05,
     858.15,
     862.0,
@@ -755,19 +747,19 @@
     857.55,
     850.75,
     831.8,
-    847.9
+    847.9,
+    843.55
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "INFY.NS": {
    "symbol": "INFY.NS",
    "name": "Infosys",
-   "price": 1086.4,
-   "change": -1.6,
-   "pct": -0.15,
-   "pct_1m": -8.27,
+   "price": 1074.9,
+   "change": -11.5,
+   "pct": -1.06,
+   "pct_1m": -8.65,
    "spark": [
-    1184.4,
     1176.7,
     1156.0,
     1151.8,
@@ -789,19 +781,19 @@
     1093.3,
     1088.5,
     1088.0,
-    1086.4
+    1086.4,
+    1074.9
    ],
-   "asof": "2026-12-31"
+   "asof": "2027-01-01"
   },
   "AAPL": {
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 336.155,
-   "change": -3.825,
-   "pct": -1.13,
-   "pct_1m": -5.04,
+   "price": 337.33,
+   "change": -2.65,
+   "pct": -0.78,
+   "pct_1m": -3.95,
    "spark": [
-    354.0,
     351.19,
     350.95,
     346.85,
@@ -823,19 +815,18 @@
     343.76,
     343.4,
     339.98,
-    336.155
+    337.33
    ],
    "asof": "2026-12-31"
   },
   "NVDA": {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 134.245,
-   "change": -2.425,
-   "pct": -1.77,
-   "pct_1m": -11.86,
+   "price": 134.85,
+   "change": -1.82,
+   "pct": -1.33,
+   "pct_1m": -13.79,
    "spark": [
-    152.3066,
     156.42,
     151.72,
     150.57,
@@ -857,19 +848,18 @@
     141.85,
     140.11,
     136.67,
-    134.245
+    134.85
    ],
    "asof": "2026-12-31"
   },
   "MSFT": {
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 453.72,
-   "change": -8.45,
-   "pct": -1.83,
-   "pct_1m": -6.87,
+   "price": 457.31,
+   "change": -4.86,
+   "pct": -1.05,
+   "pct_1m": -3.82,
    "spark": [
-    487.2,
     475.46,
     476.54,
     467.11,
@@ -891,7 +881,7 @@
     463.73,
     461.84,
     462.17,
-    453.72
+    457.31
    ],
    "asof": "2026-12-31"
   }
@@ -985,164 +975,256 @@
    "label": "India",
    "articles": [
     {
-     "id": "7b68b9875e93",
-     "title": "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
-     "link": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
+     "id": "45994028290d",
+     "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+     "link": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:05:42+00:00",
-     "summary": "The death toll from a coal mine explosion in Meghalaya has reached 13, with authorities arresting five people in connection with the incident.",
-     "explain": "Rat-hole mining is a process involving the digging of very small, narrow tunnels into the earth to reach thin coal seams. Because the tunnels are so small, they often lack proper structural support and safety measures, making them prone to collapse or flooding. The practice remains common in some regions despite legal prohibitions due to local economic dependence.",
-     "related": [
-      {
-       "date": "2026-12-16",
-       "title": "Bengal mine explosion LIVE updates: Death toll rises to 18 as rescuers find 10 more bodies",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-       "source": "India Latest News: Top National Headline"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "Bengal mine explosion LIVE: Officials say three more bodies recovered, death toll rises to 36",
-       "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-       "source": "India Latest News: Top National Headline"
-      }
-     ],
+     "published": "2027-01-01T08:43:14+00:00",
+     "summary": "The family of an Indian national who drowned in Australia is seeking emergency visa assistance from the Indian government.",
+     "explain": "When an Indian citizen passes away or faces a severe emergency abroad, the MEA's consular division acts as a bridge between the family and foreign government authorities. Consular assistance is critical in navigating bureaucratic hurdles like visa restrictions, particularly when immediate travel is required for repatriation or legal identification purposes.",
+     "related": [],
      "story": {
-      "id": "india-meghalaya-coal-mine-explosion",
-      "title": "Meghalaya Coal Mine Explosion",
-      "so_far": "Mining accidents in India's Northeast are frequently linked to 'rat-hole' mining, an unregulated and hazardous method of extracting coal from narrow, deep tunnels. These operations often bypass environmental and safety regulations, leading to structural instability and tragic cave-ins that draw government scrutiny.",
+      "id": "india-emergency-consular-assistance-for-citize",
+      "title": "Emergency Consular Assistance for Citizens",
+      "so_far": "The Ministry of External Affairs (MEA) periodically provides consular support to Indian citizens abroad during emergencies, such as medical crises or accidental deaths. This support often includes coordinating with host countries to expedite visa processes for family members to travel for funerals or legal procedures.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Authorities have arrested five suspects following the recovery of three additional bodies from the blast site.",
-        "link": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
+        "date": "2027-01-01",
+        "text": "The family of an Indian national who drowned in Australia is seeking emergency visa assistance from the Indian government.",
+        "link": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "6b629f039130",
-     "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
-     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+     "id": "bbe516e74d58",
+     "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+     "link": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:40:19+00:00",
-     "summary": "West Bengal's education department is implementing a 'one class, one teacher' model for primary education.",
-     "explain": "The 'one class, one teacher' model suggests that a single instructor handles all core subjects for a specific grade. The state government argues this is efficient because primary educators are trained to manage a general curriculum, potentially reducing staffing shortages in smaller schools.",
+     "published": "2027-01-01T08:41:57+00:00",
+     "summary": "Tensions persist between India and Bangladesh following the sentencing of former Prime Minister Sheikh Hasina.",
+     "explain": "Extradition is the formal process where one country asks another to surrender an individual to face criminal charges. Because Bangladesh has sentenced the former leader and is now seeking her return, this creates a major diplomatic standoff, as India must balance its international legal obligations with its bilateral relationship with the new administration in Dhaka.",
      "related": [],
      "story": {
-      "id": "india-west-bengal-primary-education-reform",
-      "title": "West Bengal Primary Education Reform",
-      "so_far": "Educational reforms in India often focus on streamlining resources and optimizing teacher deployment. State governments frequently experiment with staffing models to ensure that primary schools, particularly in rural areas, can maintain consistent instruction across the core curriculum.",
+      "id": "india-india-bangladesh-diplomatic-tensions",
+      "title": "India-Bangladesh Diplomatic Tensions",
+      "so_far": "Sheikh Hasina, the long-time Prime Minister of Bangladesh, resigned and left the country in August 2024 following widespread civil unrest and protests. In November 2025, a Bangladeshi tribunal sentenced her to death in absentia for her role in the crackdown against protesters, creating a complex diplomatic situation regarding her asylum and potential extradition.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "The state government announced that primary teachers will now be responsible for teaching all subjects rather than relying on separate teachers for each discipline.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+        "date": "2026-11-13",
+        "text": "The scheduled consular dialogue has been officially postponed due to diplomatic frictions.",
+        "link": "https://www.thehindu.com/news/national/amidst-simmering-tensions-india-bangladesh-consular-dialogue-postponed/article71694931.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Tensions persist between India and Bangladesh following the sentencing of former Prime Minister Sheikh Hasina.",
+        "link": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "2e3a70e06ef8",
-     "title": "Swapan Dasgupta defends Lagnajita Chakraborty, says BJP does not believe in banning artists",
-     "link": "https://www.thehindu.com/news/national/west-bengal/swapan-dasgupta-defends-lagnajita-chakraborty-says-bjp-does-not-believe-in-banning-artists/article71877387.ece",
+     "id": "837690fc516b",
+     "title": "Three IT corridor routes to get additional Telangana RTC buses",
+     "link": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:37:11+00:00",
-     "summary": "A political controversy has emerged following a shortened concert by singer Lagnajita Chakraborty, involving a local Member of Parliament.",
-     "explain": null,
+     "published": "2027-01-01T08:29:34+00:00",
+     "summary": "Telangana's Road Transport Corporation is adding 31 buses to high-traffic IT corridor routes.",
+     "explain": "Public transport expansion involves adjusting routes and adding vehicle capacity based on ridership data and commuter demand. By focusing on IT corridors, the local government aims to provide a more reliable alternative to individual car or motorcycle travel, thereby easing traffic congestion on major metropolitan arteries.",
      "related": [],
      "story": {
-      "id": "india-west-bengal-political-discourse",
-      "title": "West Bengal Political Discourse",
-      "so_far": "Durga Puja in West Bengal is both a significant religious festival and a major cultural event where political parties often set up information stalls. Recent tensions have surfaced between political groups over the use of these public spaces for ideological promotion.",
+      "id": "india-telangana-public-transport-expansion",
+      "title": "Telangana Public Transport Expansion",
+      "so_far": "Telangana's state-run bus service (RTC) regularly updates its fleet and routes to manage the rapid urbanization and growth of the IT sector in Hyderabad. Improving connectivity to major commercial hubs is a frequent policy goal to reduce private vehicle congestion.",
       "timeline": [
        {
-        "date": "2026-10-20",
-        "text": "Chief Minister Suvendu Adhikari commented on the presence of political book stalls at religious festival grounds.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/left-parties-should-sell-books-from-party-offices-not-at-durga-puja-pandals-says-west-bengal-cm/article71605199.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-04",
-        "text": "Chief Minister Mamata Banerjee is publicly addressing voter dissatisfaction while criticizing the internal dynamics of the INDIA opposition alliance.",
-        "link": "https://www.ndtv.com/india-news/delimitation-mamata-banerjees-apology-to-bengal-voters-and-a-warning-for-india-bloc-12419518#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-14",
-        "text": "Mamata Banerjee and Suvendu Adhikari are trading barbs over residency and land-related political narratives.",
-        "link": "https://www.ndtv.com/india-news/my-house-my-land-mamata-banerjees-big-pushback-suvendu-adhikaris-dare-12458166#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "BJP leader Swapan Dasgupta defended the artist amid accusations from MP Saumitra Khan that the singer was at fault for the event's disruption.",
-        "link": "https://www.thehindu.com/news/national/west-bengal/swapan-dasgupta-defends-lagnajita-chakraborty-says-bjp-does-not-believe-in-banning-artists/article71877387.ece",
+        "date": "2027-01-01",
+        "text": "Telangana's Road Transport Corporation is adding 31 buses to high-traffic IT corridor routes.",
+        "link": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
      }
     },
     {
-     "id": "13b788a33059",
-     "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+     "id": "df46ce312340",
+     "title": "‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next",
+     "link": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:36:33+00:00",
-     "summary": "Official updates from the Gurez avalanche site report at least 28 deaths with dozens still missing.",
-     "explain": "This is a rescue effort following a natural disaster. In the aftermath of an avalanche, the immediate priority is locating survivors buried beneath the snow, which is made difficult by freezing conditions and potentially unstable snowpack. The state administration has deployed resources to aid the affected families and manage the recovery process.",
+     "published": "2027-01-01T08:28:47+00:00",
+     "summary": "Actor Vijay Antony has announced a new project directed by the maker of the film 'Ayothi'.",
+     "explain": "This announcement refers to a professional collaboration in the film industry. Industry updates of this type signal shifting creative partnerships and the upcoming production slates of regional film studios.",
      "related": [],
      "story": {
-      "id": "india-gurez-avalanche-disaster",
-      "title": "Gurez Avalanche Disaster",
-      "so_far": "The Gurez Valley in Jammu and Kashmir is a high-altitude, remote region that is extremely susceptible to heavy snowfall and avalanches during the winter months. Local authorities maintain emergency response protocols to manage the risks posed to isolated mountain settlements.",
+      "id": "india-tamil-cinema-industry-updates",
+      "title": "Tamil Cinema Industry Updates",
+      "so_far": "The Tamil film industry, often called Kollywood, frequently features collaborations between established actors known for content-driven roles and directors who have achieved critical success with social-realism or drama films.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "A massive avalanche has struck a village in the Gurez area of Jammu and Kashmir, resulting in significant loss of life and buried houses.",
-        "link": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "The casualty count has reached 28 confirmed deaths, and ongoing search operations are attempting to locate 63 individuals reported missing.",
-        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+        "date": "2027-01-01",
+        "text": "Actor Vijay Antony has announced a new project directed by the maker of the film 'Ayothi'.",
+        "link": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece",
         "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Regional political leadership has confirmed they are closely monitoring the search and rescue operations following the Gurez avalanche.",
-        "link": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-        "source": "NDTV News Search Records Found 1000"
        }
       ]
      }
     },
     {
-     "id": "075c147e911d",
-     "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+     "id": "c86b05b8657d",
+     "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
+     "link": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:33:22+00:00",
-     "summary": "A deadly avalanche in the Bandipora district of Kashmir has killed at least 31 people, with dozens remaining missing.",
-     "explain": "An avalanche occurs when a large mass of snow, ice, and rocks falls down a mountainside, often triggered by heavy snowfall or temperature shifts. When they strike isolated villages in mountainous terrain, rescue operations are severely hampered by blocked roads and poor communication, leaving residents stranded.",
+     "published": "2027-01-01T08:28:19+00:00",
+     "summary": "The Chengalpattu government medical college hospital is set to construct a new multi-storey outpatient facility.",
+     "explain": "An 'outpatient block' is a specialized section of a hospital where patients receive care without being admitted to an inpatient ward for overnight stays. Building larger blocks is a standard government response to overcrowding in public healthcare facilities, ensuring that more people can receive diagnostic and minor medical services efficiently.",
      "related": [],
      "story": {
-      "id": "india-kashmir-avalanche-disaster",
-      "title": "Kashmir Avalanche Disaster",
-      "so_far": "The Himalayan regions of Kashmir are prone to severe winter weather, including frequent avalanches that can cut off remote villages for days or weeks. Local infrastructure is often tested during these months, and the state government frequently coordinates search-and-rescue operations alongside paramilitary forces.",
+      "id": "india-public-health-infrastructure-development",
+      "title": "Public Health Infrastructure Development",
+      "so_far": "Public hospitals in Tamil Nadu are undergoing expansion as part of state efforts to modernize and increase the capacity of government-run medical institutions. These projects are usually funded through public health budgets to accommodate a growing number of outpatient visits.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "At least 31 individuals have died in Gund Gul Sheikh village, prompting criticism from locals regarding the speed of the administration's disaster response.",
-        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+        "date": "2027-01-01",
+        "text": "The Chengalpattu government medical college hospital is set to construct a new multi-storey outpatient facility.",
+        "link": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "99df54574ca4",
+     "title": "Visakhapatnam region to get ₹6.75 crore in job incentives at Rozgar Mela on January 2",
+     "link": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2027-01-01T08:24:17+00:00",
+     "summary": "Approximately 9,000 new employees will receive job incentives at a Rozgar Mela event in Visakhapatnam.",
+     "explain": "Employment incentives refer to financial grants or subsidies provided by the government to either the employer or the employee to encourage formal hiring. These job fairs are key platforms for the government to demonstrate progress on its commitment to creating new jobs for first-time workers.",
+     "related": [],
+     "story": {
+      "id": "india-rozgar-mela-employment-initiatives",
+      "title": "Rozgar Mela Employment Initiatives",
+      "so_far": "The Rozgar Mela is a central government campaign aimed at accelerating large-scale recruitment across public and private sectors to boost youth employment. These events act as job fairs where appointment letters and government-backed incentives are distributed to successful candidates.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Approximately 9,000 new employees will receive job incentives at a Rozgar Mela event in Visakhapatnam.",
+        "link": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "69264e34e062",
+     "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
+     "link": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2027-01-01T08:23:59+00:00",
+     "summary": "A year-end review reflects on the growing influence and political engagement of India's youth in 2026.",
+     "explain": "This article discusses the changing role of young people in Indian political discourse. It suggests that after a year characterized by protests and social media activism in 2026, the youth are now focused on long-term societal aspirations and exerting influence on governance as they enter 2027.",
+     "related": [],
+     "story": {
+      "id": "india-political-tensions-and-youth-unrest",
+      "title": "Political Tensions and Youth Unrest",
+      "so_far": "The split in the Shiv Sena has led to a highly polarized political environment in Maharashtra. Competing factions often hold public rallies during major festivals like Dussehra to demonstrate popular support and define their political narratives for the public.",
+      "timeline": [
+       {
+        "date": "2026-10-23",
+        "text": "Protesters were detained by Delhi police during a march to the Election Commission headquarters, signaling continued unrest.",
+        "link": "https://www.thehindu.com/news/national/samyukt-kisan-morcha-anti-cec-protest-gyanesh-kumar-live-updates-jantar-mantar-ramila-ground-delhi-october-23/article71615036.ece",
         "source": "India Latest News: Top National Headline"
        },
        {
-        "date": "2026-12-31",
-        "text": "Officials confirmed that all planned New Year festivities have been called off to demonstrate solidarity with the victims of the Gurez-area avalanche.",
-        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+        "date": "2026-10-30",
+        "text": "The MVA coalition won all three Graduates' constituencies, signaling shifts in political support within the state.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/setbacks-for-bjp-in-maharashtra-mlc-maha-vikas-aghadi-congress-nagpur-ncp-shiv-sena/article71643394.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-10-30",
+        "text": "Prominent political rivals displayed personal camaraderie through public jibes at a social event.",
+        "link": "https://www.ndtv.com/india-news/devendra-fadnavis-thackeray-cousins-trade-hilarious-jibes-at-book-launch-12256125#publisher=newsstand",
+        "source": "NDTV News Search Records Found 1000"
+       },
+       {
+        "date": "2026-11-02",
+        "text": "The Union Home Minister has launched a campaign rally in Hyderabad with a strong message regarding the state of democracy.",
+        "link": "https://www.thehindu.com/news/national/telangana/amit-shah-in-hyderabad-for-padayatra/article71656185.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-11-20",
+        "text": "The state administration has promised an impartial investigation into claims of excessive police force against youth political activists.",
+        "link": "https://www.thehindu.com/news/national/kerala/cm-promises-action-over-alleged-attacks-on-youth-congress-workers-student-activists/article71725388.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-08",
+        "text": "Rahul Gandhi expressed support for Youth Congress protestors detained during demonstrations against the Delimitation Bill.",
+        "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-08",
+        "text": "Rahul Gandhi met with workers who were detained after protesting against Opposition MPs regarding the Delimitation Bill.",
+        "link": "https://indianexpress.com/article/india/rahul-gandhi-meets-detained-indian-youth-congress-workers-10-janpath-delimitation-bill-protests-10997124/",
+        "source": "India | The Indian Express"
+       },
+       {
+        "date": "2026-12-19",
+        "text": "Rohit Pawar required medical treatment due to health complications stemming from his participation in recent political demonstrations.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalised-in-pune-with-fever-weakness-after-nagpur-protests/article71834285.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-22",
+        "text": "A political leader commented on the need for balancing contemporary youth activism with historical context.",
+        "link": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-25",
+        "text": "The political support for activist Manoj Jarange's health is increasing as his condition deteriorates during his agitation.",
+        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-must-act-on-jaranges-demands-amid-rising-tensions-ncpsp-mp/article71855816.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-27",
+        "text": "Uddhav Thackeray convened a meeting with his party's BMC councilors to address rumors of internal instability.",
+        "link": "https://www.thehindu.com/news/cities/mumbai/uddhav-thackeray-meets-shiv-sena-ubt-bmc-councillors-amid-split-buzz/article71861469.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "The youth are increasingly transitioning from spontaneous protest movements to more defined social and political advocacy as they move into 2027.",
+        "link": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
+        "source": "India Latest News: Top National Headline"
+       }
+      ]
+     }
+    },
+    {
+     "id": "8311bdb6501d",
+     "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+     "link": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
+     "source": "India Latest News: Top National Headline",
+     "published": "2027-01-01T08:20:56+00:00",
+     "summary": "Air India's CEO acknowledges progress in customer experience while noting significant work remains to be done.",
+     "explain": "Airlines frequently undertake 'customer experience' improvements to rehabilitate their brand reputation after long periods of decline. This involves upgrading cabin interiors, service protocols, and digital booking systems to ensure reliability for passengers at major aviation hubs like Mumbai and Bengaluru.",
+     "related": [],
+     "story": {
+      "id": "india-air-india-operational-transformation",
+      "title": "Air India Operational Transformation",
+      "so_far": "Since its acquisition by the Tata Group, Air India has been undergoing a massive operational overhaul aimed at fleet expansion, improving on-time performance, and upgrading in-flight services to compete with major international carriers.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Air India's CEO acknowledges progress in customer experience while noting significant work remains to be done.",
+        "link": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
@@ -1150,10 +1232,10 @@
     },
     {
      "id": "23ae174744a6",
-     "title": "New Year celebrations LIVE: World rings in 2027",
+     "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:31:45+00:00",
+     "published": "2027-01-01T08:17:57+00:00",
      "summary": "The Jammu and Kashmir administration has cancelled official New Year celebrations in Kashmir to mourn the victims of the recent avalanche.",
      "explain": null,
      "related": [],
@@ -1178,92 +1260,23 @@
      }
     },
     {
-     "id": "8937378ded0d",
-     "title": "Refusing to marry isn’t rape if promise wasn’t dishonest: Chhattisgarh HC",
-     "link": "https://www.thehindu.com/news/national/chhattisgarh/refusing-to-marry-isnt-rape-if-promise-wasnt-dishonest-chhattisgarh-hc/article71877099.ece",
+     "id": "2c94dfc59f69",
+     "title": "Left leaders, KUWJ condemn Union govt’s broadcast ban on Reporter TV",
+     "link": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
      "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:19:56+00:00",
-     "summary": "The Chhattisgarh High Court ruled that breaking a promise to marry does not automatically constitute rape under the law.",
-     "explain": "Under Indian law, sexual intercourse based on a false promise of marriage can sometimes be treated as rape if it is proven that the consent for the act was obtained through deception. This ruling narrows the scope by emphasizing that the 'dishonest intention' must exist at the inception of the relationship, not just at the time the relationship ends.",
+     "published": "2027-01-01T08:16:57+00:00",
+     "summary": "Political leaders and journalist groups in Kerala are protesting the Union government's broadcast ban on Reporter TV.",
+     "explain": "A broadcast ban is an administrative order preventing a television station from transmitting its content to the public. When such bans occur, critics often argue they represent a move toward state control of the media, while the government typically justifies them through regulatory compliance or national security concerns.",
      "related": [],
      "story": {
-      "id": "india-legal-interpretations-of-consent",
-      "title": "Legal Interpretations of Consent",
-      "so_far": "Indian courts frequently face cases involving 'false promises of marriage' in the context of sexual relations. Judicial interpretation is crucial here, as it differentiates between a consensual relationship that later ended and one where the consent was obtained through deliberate deception from the start.",
+      "id": "india-media-freedom-and-broadcast-regulation",
+      "title": "Media Freedom and Broadcast Regulation",
+      "so_far": "Broadcasting in India is regulated by the Ministry of Information and Broadcasting, which holds the power to suspend or revoke licenses for security reasons or content violations. Decisions to ban media outlets often trigger debates regarding freedom of speech and the limits of executive power over news organizations.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "The court clarified that a rape conviction requires proof that the accused never intended to marry the partner at the time the promise was made.",
-        "link": "https://www.thehindu.com/news/national/chhattisgarh/refusing-to-marry-isnt-rape-if-promise-wasnt-dishonest-chhattisgarh-hc/article71877099.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "61950a55ef43",
-     "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
-     "link": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:19:23+00:00",
-     "summary": "A new government campaign in Karnataka aims to retain agricultural labor in rural areas by offering increased employment days.",
-     "explain": "The campaign is a strategy to combat rural-to-urban migration by expanding work opportunities under government-sponsored rural employment schemes. By increasing the number of guaranteed work days, the government hopes to provide financial security to farmers and laborers during periods when traditional agriculture is not viable.",
-     "related": [],
-     "story": {
-      "id": "india-rural-employment-and-labor-retention",
-      "title": "Rural Employment and Labor Retention",
-      "so_far": "India's rural economy often struggles with seasonal migration, where agricultural workers move to urban centers in search of more consistent wages. State governments use public works programs to incentivize workers to stay in their villages during drought or off-season periods.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "The state launched the 'Namooralle Dudiyona Ba' campaign, promising 175 days of employment in drought-affected taluks through local governance bodies.",
-        "link": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a47cb5993a96",
-     "title": "Upper Caste groups hold protest in Lucknow against UGC equity rules",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T17:07:24+00:00",
-     "summary": "Protesters in Lucknow clashed with police while demonstrating against university equity policies.",
-     "explain": "University equity rules typically refer to government-mandated policies aimed at increasing the representation of under-represented groups (like SC/ST/OBC) in student admissions and faculty hiring. Protesters often argue that such policies affect the competitive landscape of university entry and hiring processes.",
-     "related": [],
-     "story": {
-      "id": "india-protests-against-academic-equity-rules",
-      "title": "Protests Against Academic Equity Rules",
-      "so_far": "Reservation and equity policies in Indian higher education are highly contentious. They involve quotas for marginalized communities, which occasionally trigger protests from groups who believe these policies disadvantage merit-based candidates or represent systemic shifts in institutional access.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Upper-caste protesters blocked streets and clashed with police in Lucknow while attempting to reach the Chief Minister's residence to voice opposition to University Grants Commission (UGC) policies.",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "0ce9497d6b03",
-     "title": "‘MARS gang’ responsible for Chhattisgarh Assembly vandalism: Bhupesh Baghel",
-     "link": "https://www.thehindu.com/news/national/chhattisgarh/mars-gang-responsible-for-chhattisgarh-assembly-vandalism-bhupesh-baghel/article71877530.ece",
-     "source": "India Latest News: Top National Headline",
-     "published": "2026-12-31T16:56:29+00:00",
-     "summary": "Congress leader Bhupesh Baghel accused a specific group of bureaucrats for a security breach at the Chhattisgarh Assembly.",
-     "explain": "The Chhattisgarh Assembly is the legislative body where state laws are drafted. When a 'security breach' occurs, it implies unauthorized individuals or groups gained access to restricted areas. Allegations involving senior civil servants (IAS/IPS) are particularly significant because these officials are the permanent administrative staff tasked with managing and securing state infrastructure.",
-     "related": [],
-     "story": {
-      "id": "india-chhattisgarh-assembly-security-breach",
-      "title": "Chhattisgarh Assembly Security Breach",
-      "so_far": "The security of state assemblies is a high-priority concern in Indian politics. Breaches are treated as major lapses, frequently leading to intense political finger-pointing between the ruling party and the opposition, who often demand investigations into the accountability of top officials.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Bhupesh Baghel alleged that a group dubbed the 'MARS gang,' consisting of four senior IAS and IPS officers, facilitated the breach.",
-        "link": "https://www.thehindu.com/news/national/chhattisgarh/mars-gang-responsible-for-chhattisgarh-assembly-vandalism-bhupesh-baghel/article71877530.ece",
+        "date": "2027-01-01",
+        "text": "Political leaders and journalist groups in Kerala are protesting the Union government's broadcast ban on Reporter TV.",
+        "link": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
         "source": "India Latest News: Top National Headline"
        }
       ]
@@ -1275,147 +1288,298 @@
    "label": "World",
    "articles": [
     {
-     "id": "f1ab0737d2bb",
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-31T17:53:40+00:00",
-     "summary": "An avalanche has struck a remote village in Kashmir, resulting in at least 31 deaths. Rescue operations are currently underway to locate dozens of people who remain missing.",
-     "explain": "An avalanche occurs when a large mass of snow, ice, and debris slides down a mountain slope. They are highly dangerous in mountainous regions like Kashmir, where sudden weather changes can destabilize heavy snowpack. Recovery efforts are often hindered by the remote nature of the terrain and the risk of secondary avalanches.",
-     "related": [],
-     "story": {
-      "id": "world-kashmir-avalanche-tragedy",
-      "title": "Kashmir Avalanche Tragedy",
-      "so_far": "Kashmir is a mountainous region with complex topography that is frequently prone to severe weather and natural disasters. Avalanches are a recurring hazard in the area during winter months, often impacting isolated communities with limited access to emergency infrastructure.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "A major avalanche in a remote Kashmir valley has left at least 31 dead and many others missing.",
-        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "23ae174744a6",
-     "title": "New Year celebrations LIVE: World rings in 2027",
-     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-31T17:31:45+00:00",
-     "summary": "The Jammu and Kashmir administration has cancelled official New Year celebrations in Kashmir to mourn the victims of the recent avalanche.",
-     "explain": null,
-     "related": [],
-     "story": {
-      "id": "india-kashmir-avalanche-disaster",
-      "title": "Kashmir Avalanche Disaster",
-      "so_far": "The Himalayan regions of Kashmir are prone to severe winter weather, including frequent avalanches that can cut off remote villages for days or weeks. Local infrastructure is often tested during these months, and the state government frequently coordinates search-and-rescue operations alongside paramilitary forces.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "At least 31 individuals have died in Gund Gul Sheikh village, prompting criticism from locals regarding the speed of the administration's disaster response.",
-        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
-        "source": "India Latest News: Top National Headline"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Officials confirmed that all planned New Year festivities have been called off to demonstrate solidarity with the victims of the Gurez-area avalanche.",
-        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-        "source": "India Latest News: Top National Headline"
-       }
-      ]
-     }
-    },
-    {
-     "id": "181ea424bd3a",
-     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-     "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+     "id": "d48b56389c70",
+     "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-31T16:58:52+00:00",
-     "summary": "Former Panamanian President Ricardo Martinelli has been sentenced to 10 years in prison for money laundering. The charges stem from bribes he accepted from the Brazilian construction firm Odebrecht during his term from 2009 to 2014.",
-     "explain": "Money laundering is the process of making illegally obtained money appear legitimate by cycling it through various bank accounts or businesses. The Odebrecht scandal is a massive corruption case where the company paid billions in bribes to politicians across Latin America in exchange for government contracts. This conviction marks a significant legal development in Panama's efforts to hold former officials accountable.",
+     "published": "2027-01-01T07:08:24+00:00",
+     "summary": "Abuja held its first official New Year fireworks display to celebrate the arrival of 2027.",
+     "explain": "Fireworks displays are common global traditions used to mark the start of a calendar year. This is a local cultural milestone for the city of Abuja as it adopts these public celebrations.",
      "related": [],
      "story": {
-      "id": "world-panama-ex-president-martinelli-sentenced",
-      "title": "Panama Ex-President Martinelli Sentenced",
-      "so_far": "The Odebrecht scandal, also known as 'Operation Car Wash' in some regions, involved widespread corporate bribery of government officials across Latin America to secure lucrative public works contracts. Ricardo Martinelli served as Panama's president from 2009 to 2014, and his administration was later scrutinized for extensive corruption and misuse of public funds.",
+      "id": "world-nigeria-celebrates-new-year",
+      "title": "Nigeria celebrates new year",
+      "so_far": "This event marks a shift in how Nigeria's capital, Abuja, celebrates the arrival of the new year, moving toward larger public demonstrations similar to those in other global capitals.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Ricardo Martinelli has received a 10-year prison sentence for money laundering involving the Odebrecht scandal.",
-        "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+        "date": "2027-01-01",
+        "text": "The Nigerian capital hosted its inaugural official fireworks show for New Year's Day 2027.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
         "source": "Al Jazeera – Breaking News, World News a"
        }
       ]
      }
     },
     {
-     "id": "d47b2fed2947",
-     "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-31T16:12:15+00:00",
-     "summary": "Al Jazeera staff honored their colleague, cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref, Sudan.",
-     "explain": "A drone strike is an attack conducted by an unmanned aerial vehicle, often used for precision targeting in war zones. The conflict in Sudan involves competing military factions fighting for control of the country, which has caused significant civilian casualties and threatened infrastructure like hotels and media centers. The death of journalists in such zones highlights the dangers of reporting from active war fronts.",
+     "id": "e22110e6e640",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "published": "2027-01-01T06:13:43+00:00",
+     "summary": "President Trump stated that no military strikes are currently planned against Iran, despite tensions between the two nations.",
+     "explain": "The U.S. and Iran have been in a long-standing dispute over Iran's nuclear program and its influence in the Middle East. 'Misbehaving' is a political term used here to describe actions the U.S. deems aggressive, and 'locked and loaded' is a common colloquialism for being militarily prepared for combat.",
      "related": [
       {
-       "date": "2026-11-26",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
+       "date": "2026-12-30",
+       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News"
+      }
+     ],
+     "story": {
+      "id": "world-u-s-iran-diplomatic-standoff",
+      "title": "U.S.-Iran Diplomatic Standoff",
+      "so_far": "The U.S. and Iran have been in a long-standing diplomatic standoff over Iran's nuclear ambitions and regional activities. Previous attempts at diplomacy have frequently stalled due to domestic political pressure in the U.S. and mutual mistrust.",
+      "timeline": [
+       {
+        "date": "2026-11-03",
+        "text": "Multiple defensive strikes were reported on Qeshm Island, marking a significant escalation in the recent cycle of regional activity.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/us-conducts-series-of-defensive-strikes-against-iran?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-07",
+        "text": "The U.S. is using financial incentives to gather intelligence on Iran's nuclear program amidst threats of potential military strikes.",
+        "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-11-07",
+        "text": "The U.S. government announced a $20 million reward through the Rewards for Justice program for intelligence related to Iran's nuclear activities.",
+        "link": "https://www.thehindu.com/news/international/united-states-offers-20-million-reward-for-information-on-irans-nuclear-program-centcom/article71677324.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-12",
+        "text": "Trump publicly distanced himself from reports of pending negotiations between his Vice President and Iranian officials.",
+        "link": "https://www.thehindu.com/news/international/trump-says-us-does-not-need-a-deal-with-iran/article71695103.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-13",
+        "text": "President Trump declared that the U.S. does not need a deal with Iran, potentially overruling reported efforts by Vice President Vance to initiate high-level talks.",
+        "link": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-13",
+        "text": "Iran intensified rhetoric and reported a tactical strike on a U.S. military asset in the Persian Gulf region.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/13-11-reported-resul-serdar-iran-basij?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-13",
+        "text": "The IAEA issued a renewed demand for site access, pointing to a long-term information gap regarding Iran's nuclear activities.",
+        "link": "https://www.thehindu.com/news/international/un-nuclear-watchdog-urges-iran-to-take-steps-towards-inspections/article71697585.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-27",
+        "text": "The U.S. military forcibly intercepted and disabled a ship violating an Iranian blockade, signaling an escalation in maritime enforcement.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The U.S. government has formally committed to maintaining its current strategy of economic pressure on Iran.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-20",
+        "text": "Foreign policy analysts argue that a formal agreement with Iran is currently politically unfeasible for the Trump administration.",
+        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "President Trump publicly dismissed immediate plans for military action against Iran, while Tehran has expressed a willingness to engage in regional diplomatic talks.",
+        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "President Trump explicitly stated that no military action is 'imminent' against Iran, responding to media reports and heated rhetoric from Tehran.",
+        "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "3c8ca7149d24",
+     "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+     "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2027-01-01T05:59:38+00:00",
+     "summary": "Major cities across the globe held traditional fireworks and music events to ring in 2027.",
+     "explain": "The International Date Line determines which parts of the world enter the new day first. These celebrations involve synchronized public events that promote communal spirit.",
+     "related": [
       {
-       "date": "2026-12-22",
-       "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+       "date": "2026-12-31",
+       "title": "Photos: New Year 2027 celebrations around the world",
+       "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
        "source": "Al Jazeera – Breaking News, World News a"
       }
      ],
      "story": {
-      "id": "world-al-jazeera-cameraman-killed-in-sudan",
-      "title": "Al Jazeera Cameraman Killed in Sudan",
-      "so_far": "Sudan has been engulfed in a violent civil war since April 2023 between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF), leading to a dire humanitarian crisis and widespread destruction. Journalists covering the conflict face extreme risks, with multiple reporters killed while attempting to document the fighting in various parts of the country.",
+      "id": "world-global-new-year-celebrations",
+      "title": "Global New Year Celebrations",
+      "so_far": "New Year's Eve and Day are marked by public celebrations across different time zones. The transition from one year to the next is a globally observed tradition centered on hope for the coming year.",
       "timeline": [
        {
         "date": "2026-12-31",
-        "text": "Al Jazeera employees held a tribute to commemorate the life of Eltayib Hassan following his death in Sudan.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+        "text": "Kiritimati and other Pacific islands were the first regions globally to enter 2027.",
+        "link": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Major global hubs including Sydney, London, and New York held traditional New Year's celebrations.",
+        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "52534f7e7d07",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+     "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2027-01-01T05:29:17+00:00",
+     "summary": "President Trump clarified there are no immediate plans for strikes on Iran, contrasting with earlier rumors of military escalation.",
+     "explain": "This development serves as a 'de-escalation' signal, meaning a move to lower the intensity of a conflict. It matters because it suggests a potential cooling of rhetoric despite ongoing underlying tensions.",
+     "related": [
+      {
+       "date": "2026-12-30",
+       "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-u-s-iran-diplomatic-standoff",
+      "title": "U.S.-Iran Diplomatic Standoff",
+      "so_far": "The U.S. and Iran have been in a long-standing diplomatic standoff over Iran's nuclear ambitions and regional activities. Previous attempts at diplomacy have frequently stalled due to domestic political pressure in the U.S. and mutual mistrust.",
+      "timeline": [
+       {
+        "date": "2026-11-03",
+        "text": "Multiple defensive strikes were reported on Qeshm Island, marking a significant escalation in the recent cycle of regional activity.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/3/us-conducts-series-of-defensive-strikes-against-iran?traffic_source=rss",
         "source": "Al Jazeera – Breaking News, World News a"
        },
        {
-        "date": "2026-12-31",
-        "text": "Al-Tayeb Hassan was identified as the Al Jazeera cameraman killed in the drone attack on a hotel in Gedaref.",
-        "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-07",
+        "text": "The U.S. is using financial incentives to gather intelligence on Iran's nuclear program amidst threats of potential military strikes.",
+        "link": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
+       },
+       {
+        "date": "2026-11-07",
+        "text": "The U.S. government announced a $20 million reward through the Rewards for Justice program for intelligence related to Iran's nuclear activities.",
+        "link": "https://www.thehindu.com/news/international/united-states-offers-20-million-reward-for-information-on-irans-nuclear-program-centcom/article71677324.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-12",
+        "text": "Trump publicly distanced himself from reports of pending negotiations between his Vice President and Iranian officials.",
+        "link": "https://www.thehindu.com/news/international/trump-says-us-does-not-need-a-deal-with-iran/article71695103.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-13",
+        "text": "President Trump declared that the U.S. does not need a deal with Iran, potentially overruling reported efforts by Vice President Vance to initiate high-level talks.",
+        "link": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-13",
+        "text": "Iran intensified rhetoric and reported a tactical strike on a U.S. military asset in the Persian Gulf region.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/13-11-reported-resul-serdar-iran-basij?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-13",
+        "text": "The IAEA issued a renewed demand for site access, pointing to a long-term information gap regarding Iran's nuclear activities.",
+        "link": "https://www.thehindu.com/news/international/un-nuclear-watchdog-urges-iran-to-take-steps-towards-inspections/article71697585.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-27",
+        "text": "The U.S. military forcibly intercepted and disabled a ship violating an Iranian blockade, signaling an escalation in maritime enforcement.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-10",
+        "text": "The U.S. government has formally committed to maintaining its current strategy of economic pressure on Iran.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-20",
+        "text": "Foreign policy analysts argue that a formal agreement with Iran is currently politically unfeasible for the Trump administration.",
+        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "President Trump publicly dismissed immediate plans for military action against Iran, while Tehran has expressed a willingness to engage in regional diplomatic talks.",
+        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "President Trump explicitly stated that no military action is 'imminent' against Iran, responding to media reports and heated rhetoric from Tehran.",
+        "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "8594dedf3339",
+     "title": "World welcomes 2027 with fireworks and hopes for peace",
+     "link": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-31T20:33:45+00:00",
+     "summary": "Pacific nations were the first in the world to welcome 2027.",
+     "explain": "Due to their geographic location just west of the International Date Line, these Pacific islands start their day hours ahead of most of the rest of the world.",
+     "related": [],
+     "story": {
+      "id": "world-global-new-year-celebrations",
+      "title": "Global New Year Celebrations",
+      "so_far": "New Year's Eve and Day are marked by public celebrations across different time zones. The transition from one year to the next is a globally observed tradition centered on hope for the coming year.",
+      "timeline": [
+       {
+        "date": "2026-12-31",
+        "text": "Kiritimati and other Pacific islands were the first regions globally to enter 2027.",
+        "link": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Major global hubs including Sydney, London, and New York held traditional New Year's celebrations.",
+        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
        }
       ]
      }
     },
     {
      "id": "55aab9096a0e",
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "published": "2026-12-31T14:55:56+00:00",
+     "published": "2026-12-31T20:15:31+00:00",
      "summary": "A temporary ceasefire between Russia and Ukraine has commenced for the New Year, aiming to halt fighting until January 1.",
      "explain": "A ceasefire is a temporary suspension of hostilities agreed upon by opposing sides. This pause is intended to provide a brief respite from the ongoing conflict that has persisted since the 2022 invasion, while also setting the stage for potential U.S.-brokered diplomatic talks in January.",
      "related": [
       {
        "date": "2026-12-15",
-       "title": "Russia and Ukraine conduct largest prisoner swap of war",
-       "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-12-15",
        "title": "Russia and Ukraine free 1,000 prisoners of war",
        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-       "source": "Al Jazeera – Breaking News, World News a"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
        "source": "Al Jazeera – Breaking News, World News a"
       },
       {
@@ -1430,12 +1594,6 @@
       "title": "Diplomatic Talks on Ukraine",
       "so_far": "The war in Ukraine has persisted since 2022, characterized by a mix of frontline ground combat and frequent Russian aerial bombardments targeting both infrastructure and urban centers. These attacks are intended to degrade Ukrainian logistics and weaken civilian morale while Western nations attempt to negotiate a diplomatic resolution.",
       "timeline": [
-       {
-        "date": "2026-12-24",
-        "text": "A schedule has been set for three 48-hour pauses in fighting covering Christmas, New Year's, and Orthodox Christmas.",
-        "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-        "source": "World News: Latest International News & "
-       },
        {
         "date": "2026-12-24",
         "text": "Despite the truce, both sides report violations, following an attack that killed 17 people and damaged critical infrastructure in Kyiv.",
@@ -1501,6 +1659,12 @@
         "text": "Kremlin officials have indicated that U.S.-brokered discussions regarding the war's conclusion could begin as early as next month.",
         "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
         "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-31",
+        "text": "Both nations agreed to a two-day New Year ceasefire and are actively working on further prisoner exchanges.",
+        "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+        "source": "World News: Latest International News & "
        }
       ]
      }
@@ -1529,131 +1693,234 @@
      }
     },
     {
-     "id": "6ffe06b511cc",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-31T10:52:37+00:00",
-     "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed during a drone strike that hit a hotel in Gedaref, Sudan, amid reports of multiple explosions across the city.",
-     "explain": "A drone strike is an attack conducted by an unmanned aerial vehicle, often used for precision targeting in war zones. The conflict in Sudan involves competing military factions fighting for control of the country, which has caused significant civilian casualties and threatened infrastructure like hotels and media centers. The death of journalists in such zones highlights the dangers of reporting from active war fronts.",
+     "id": "98f199cfa0f6",
+     "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2026-12-31T08:29:55+00:00",
+     "summary": "Russia and Ukraine observed a temporary two-day ceasefire for the New Year, despite reports of ongoing violations.",
+     "explain": "A ceasefire is a temporary suspension of fighting. Prisoner swaps are agreements where both sides trade captured personnel, which is often a feature of ongoing diplomatic efforts during the war between Russia and Ukraine.",
      "related": [
       {
-       "date": "2026-11-26",
-       "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-       "link": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
+       "date": "2026-12-15",
+       "title": "Russia and Ukraine conduct largest prisoner swap of war",
+       "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
        "source": "Al Jazeera – Breaking News, World News a"
       },
       {
-       "date": "2026-12-22",
-       "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+       "date": "2026-12-15",
+       "title": "Russia and Ukraine free 1,000 prisoners of war",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
        "source": "Al Jazeera – Breaking News, World News a"
-      }
-     ],
-     "story": {
-      "id": "world-al-jazeera-cameraman-killed-in-sudan",
-      "title": "Al Jazeera Cameraman Killed in Sudan",
-      "so_far": "Sudan has been engulfed in a violent civil war since April 2023 between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF), leading to a dire humanitarian crisis and widespread destruction. Journalists covering the conflict face extreme risks, with multiple reporters killed while attempting to document the fighting in various parts of the country.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Al Jazeera employees held a tribute to commemorate the life of Eltayib Hassan following his death in Sudan.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Al-Tayeb Hassan was identified as the Al Jazeera cameraman killed in the drone attack on a hotel in Gedaref.",
-        "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "ef9a43954d47",
-     "title": "Photos: New Year 2027 celebrations around the world",
-     "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News a",
-     "published": "2026-12-31T10:38:07+00:00",
-     "summary": "Cities around the globe celebrated the arrival of New Year 2027 with fireworks, light displays, and public gatherings.",
-     "explain": "New Year's celebrations are annual global events marking the start of the Gregorian calendar year. These celebrations typically involve large-scale public events, such as fireworks and concerts, and are often used as a measure of national morale or a moment for international cultural observation.",
-     "related": [],
-     "story": {
-      "id": "world-new-year-2027-celebrations",
-      "title": "New Year 2027 Celebrations",
-      "so_far": "Cities around the globe celebrated the arrival of New Year 2027 with fireworks, light displays, and public gatherings.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Countries worldwide have officially transitioned into the year 2027 with international festivities.",
-        "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News a"
-       }
-      ]
-     }
-    },
-    {
-     "id": "24ba0c8e390d",
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "published": "2026-12-31T07:20:23+00:00",
-     "summary": "President Trump has signed legislation banning the sale of Chinese-made vehicles in the U.S. market, citing national security concerns and the need to protect domestic industry jobs.",
-     "explain": "The U.S. government is concerned that modern cars, which act like mobile computers, collect vast amounts of data including location tracking and audio. By banning Chinese cars, the administration aims to prevent foreign entities from accessing this data or creating economic reliance on foreign supply chains. This is part of a broader trend of 'de-risking' the U.S. economy from Chinese influence.",
-     "related": [],
-     "story": {
-      "id": "world-u-s-ban-on-chinese-automobiles",
-      "title": "U.S. Ban on Chinese Automobiles",
-      "so_far": "In an effort to prevent Chinese manufacturers from capturing significant U.S. market share, the government has moved to restrict their access. Legislators have raised concerns that vehicles equipped with sophisticated sensors could harvest data on American drivers and infrastructure, posing a national security threat.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "A new law has been enacted to block Chinese cars from the U.S. market to address data privacy and economic competition.",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "The legislation formally sets the ban duration until at least 2042 to ensure long-term stability for domestic manufacturers.",
-        "link": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
-        "source": "World News: Latest International News & "
-       }
-      ]
-     }
-    },
-    {
-     "id": "0b67071dced2",
-     "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
-     "link": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
-     "source": "World News: Latest International News & ",
-     "published": "2026-12-31T05:57:21+00:00",
-     "summary": "Kering CEO Jean-Marc Duplaic de Meo has apologized after a leaked video showed him disparaging Gucci's top customers.",
-     "explain": "The controversy began when a private video of the CEO surfaced, in which he referred to customers spending over 100,000 euros annually as 'crazy people' and suggested they were being 'milked like cows.' For a luxury brand that thrives on exclusivity and brand prestige, such comments can damage the company's reputation among its wealthiest clientele.",
-     "related": [
+      },
+      {
+       "date": "2026-12-25",
+       "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      },
       {
        "date": "2026-12-30",
-       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-       "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+       "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News"
       }
      ],
      "story": {
-      "id": "world-kering-ceo-gucci-customer-backlash",
-      "title": "Kering CEO Gucci Customer Backlash",
-      "so_far": "Kering is a French multinational corporation that owns several high-end luxury brands, most notably Gucci. The company relies heavily on ultra-high-net-worth individuals to sustain its premium market position.",
+      "id": "world-diplomatic-talks-on-ukraine",
+      "title": "Diplomatic Talks on Ukraine",
+      "so_far": "The war in Ukraine has persisted since 2022, characterized by a mix of frontline ground combat and frequent Russian aerial bombardments targeting both infrastructure and urban centers. These attacks are intended to degrade Ukrainian logistics and weaken civilian morale while Western nations attempt to negotiate a diplomatic resolution.",
       "timeline": [
        {
+        "date": "2026-12-24",
+        "text": "Despite the truce, both sides report violations, following an attack that killed 17 people and damaged critical infrastructure in Kyiv.",
+        "link": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-25",
+        "text": "A U.S.-brokered 48-hour Christmas truce began on December 23, 2026, and appears to be largely holding despite mutual accusations of violations.",
+        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-25",
+        "text": "President Trump confirmed he has spoken with both Vladimir Putin and the Ukrainian president regarding the current holiday truce.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-26",
+        "text": "Russia resumed missile attacks on Kyiv's infrastructure immediately after a temporary Christmas truce expired.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-26",
+        "text": "Russian strikes killed one person and injured thirteen others, while also damaging a residential building and a school.",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-26",
+        "text": "Missile attacks resumed on Kyiv immediately after the 48-hour Christmas truce lapsed.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-26",
+        "text": "Multiple explosions confirmed the end of the ceasefire period as Russia resumed targeting the capital.",
+        "link": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
         "date": "2026-12-30",
-        "text": "Kering officially walked back the CEO's comments, claiming they were taken out of the context of a wider discussion.",
-        "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "text": "Deadly strikes occurred on both sides as they simultaneously coordinated a major prisoner exchange.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+       },
+       {
+        "date": "2026-12-30",
+        "text": "Russian forces launched missile strikes against civilian targets in Kyiv just before a planned New Year ceasefire.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-31",
+        "text": "A New Year's ceasefire is currently in effect following a series of deadly strikes from both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
        },
        {
         "date": "2026-12-31",
-        "text": "The CEO issued an apology after calling top-tier luxury spenders 'crazy' and comparing them to livestock.",
-        "link": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
+        "text": "Kremlin officials have indicated that U.S.-brokered discussions regarding the war's conclusion could begin as early as next month.",
+        "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
         "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-12-31",
+        "text": "Both nations agreed to a two-day New Year ceasefire and are actively working on further prisoner exchanges.",
+        "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+        "source": "World News: Latest International News & "
+       }
+      ]
+     }
+    },
+    {
+     "id": "4826bd4badbb",
+     "title": "Israeli attacks in Gaza kill 13, including two children",
+     "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News a",
+     "published": "2027-01-01T08:36:29+00:00",
+     "summary": "Israeli strikes in Gaza resulted in the deaths of 13 people, including children.",
+     "explain": "This story tracks the humanitarian situation in Gaza, where intense conflict persists. The loss of life in these strikes further complicates the delivery of aid and the survival of the local population.",
+     "related": [
+      {
+       "date": "2026-11-02",
+       "title": "Israeli strikes kill three people in Gaza, medics say",
+       "link": "https://www.thehindu.com/news/international/israeli-strikes-kill-three-people-in-gaza-medics-say/article71657806.ece",
+       "source": "World News: Latest International News & "
+      },
+      {
+       "date": "2026-11-29",
+       "title": "Myanmar air raids kill at least 70 civilians, including children",
+       "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+       "source": "Al Jazeera – Breaking News, World News a"
+      }
+     ],
+     "story": {
+      "id": "world-wfp-aid-cuts-in-gaza",
+      "title": "WFP Aid Cuts in Gaza",
+      "so_far": "Gaza remains in a severe humanitarian crisis. With international aid agencies like the WFP forced to cut support due to funding shortages, the population faces extreme scarcity of food, shelter, and water, compounded by harsh seasonal weather.",
+      "timeline": [
+       {
+        "date": "2026-10-19",
+        "text": "The WFP confirmed it is cutting aid for 500,000 people in Gaza, reducing its reach from 1.6 million to 1.1 million beneficiaries.",
+        "link": "https://www.thehindu.com/news/international/world-food-programme-says-ending-aid-for-half-million-in-gaza-due-to-funding-shortfall/article71602337.ece",
+        "source": "World News: Latest International News & "
+       },
+       {
+        "date": "2026-11-06",
+        "text": "Residents are resorting to scavenging for infrastructure materials as international aid remains constrained.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/6/gaza-turns-discarded-cooking-pots-into-seawalls?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-11",
+        "text": "A young professional athlete has been killed in Gaza, highlighting the ongoing civilian toll of the regional conflict.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/israel-kills-gaza-goalkeeper-days-after-playing-in-cup-for-slain-athletes?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-19",
+        "text": "New military operations in central Gaza have triggered further displacement for residents already struggling with aid shortages.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/families-flee-gazas-bureij-camp-as-israel-launches-new-offensive?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-26",
+        "text": "Severe winter weather is worsening the humanitarian crisis in Gaza, exacerbating the impact of previous aid shortages.",
+        "link": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-11-27",
+        "text": "Medical experts report that one in eight children in Gaza is stunted due to severe malnutrition, complicating the ongoing humanitarian crisis.",
+        "link": "https://www.aljazeera.com/features/2026/11/27/will-i-get-taller-gazas-children-suffer-stunting-amid-war-blockade?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-02",
+        "text": "Inclement winter weather is further destabilizing the already fragile situation of displaced Palestinians residing in tent encampments.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-21",
+        "text": "The French foreign minister visited Gaza to personally oversee the delivery of humanitarian aid.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2026-12-30",
+        "text": "First-hand reporting highlights the ongoing difficulty of daily survival for civilians in Gaza.",
+        "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Continued violence has killed 13 people in Gaza, including members of a media worker's family, amid the ongoing humanitarian crisis.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News a"
+       }
+      ]
+     }
+    },
+    {
+     "id": "23ae174744a6",
+     "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "source": "World News: Latest International News & ",
+     "published": "2027-01-01T08:17:57+00:00",
+     "summary": "The Jammu and Kashmir administration has cancelled official New Year celebrations in Kashmir to mourn the victims of the recent avalanche.",
+     "explain": null,
+     "related": [],
+     "story": {
+      "id": "india-kashmir-avalanche-disaster",
+      "title": "Kashmir Avalanche Disaster",
+      "so_far": "The Himalayan regions of Kashmir are prone to severe winter weather, including frequent avalanches that can cut off remote villages for days or weeks. Local infrastructure is often tested during these months, and the state government frequently coordinates search-and-rescue operations alongside paramilitary forces.",
+      "timeline": [
+       {
+        "date": "2026-12-31",
+        "text": "At least 31 individuals have died in Gund Gul Sheikh village, prompting criticism from locals regarding the speed of the administration's disaster response.",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+        "source": "India Latest News: Top National Headline"
+       },
+       {
+        "date": "2026-12-31",
+        "text": "Officials confirmed that all planned New Year festivities have been called off to demonstrate solidarity with the victims of the Gurez-area avalanche.",
+        "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+        "source": "India Latest News: Top National Headline"
        }
       ]
      }
@@ -1664,268 +1931,376 @@
    "label": "Business & Finance",
    "articles": [
     {
-     "id": "80a7febc8404",
-     "title": "Govt extends duty-free cotton imports till June 30",
-     "link": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+     "id": "97169cb8561d",
+     "title": "Skoda Auto India posts record sales of 77,172 units in 2026, registers 6.2% growth",
+     "link": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:17:01+00:00",
-     "summary": "The Indian government has extended the duty-free import window for cotton until June 30, 2027.",
-     "explain": "Import duties are taxes on goods brought into a country. By making cotton imports duty-free, the government lowers costs for textile manufacturers, helping them remain competitive. This move aims to prevent price spikes for raw materials that could hurt the production of clothing and fabric.",
+     "published": "2027-01-01T07:35:04+00:00",
+     "summary": "Skoda Auto India achieved record annual sales of 77,172 units in 2026, marking a 6.2% growth compared to the previous year. The company also expanded its market presence to 350 touchpoints across 193 cities.",
+     "explain": "Automotive sales data is a key economic indicator in India, reflecting consumer sentiment and purchasing power. Manufacturers often track 'customer touchpoints,' which refer to physical locations like showrooms and service centers, to measure their ability to reach and support customers.",
+     "related": [],
+     "story": {
+      "id": "business-indian-automotive-industry-annual-growth",
+      "title": "Indian Automotive Industry Annual Growth",
+      "so_far": "The Indian automotive market has seen steady growth as manufacturers expand their dealer networks and introduce new models to meet rising consumer demand. Major players in both the four-wheeler and two-wheeler segments are competing to increase their market share through aggressive expansion in both tier-1 and smaller cities.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Skoda Auto India reported record annual sales for 2026, driven by an expanded dealer network.",
+        "link": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Kia India reached a sales milestone of 330,000 units in 2026.",
+        "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/kia-india-reports-record-sales-of-3-3-lakh-units-in-2026-seltos-sales-jump-83/articleshow/137218335.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Mahindra & Mahindra saw strong double-digit growth in its December 2026 sales figures.",
+        "link": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Honda recorded 6% growth in December, reinforcing its position in the Indian two-wheeler market.",
+        "link": "https://www.thehindubusinessline.com/companies/honda-motorcycle-scooter-india-posts-6-growth-in-december-sales/article71879572.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "cc4ce6f5c6bc",
+     "title": "Kia reports record sales of 3.3 lkh units in 2026",
+     "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/kia-india-reports-record-sales-of-3-3-lakh-units-in-2026-seltos-sales-jump-83/articleshow/137218335.cms",
+     "source": "Economic Times",
+     "published": "2027-01-01T07:11:09+00:00",
+     "summary": "Kia India reported record annual sales of 330,000 units for the 2026 calendar year.",
+     "explain": "Kia, a major South Korean automaker, has become a significant player in the Indian market by focusing on SUVs and connected vehicle technology. Sales milestones like these are closely watched by industry analysts to gauge the brand's competitive standing against established rivals.",
      "related": [
       {
-       "date": "2026-11-25",
-       "title": "Timeline for duty-free raw sugar imports extended till March 2027",
-       "link": "https://www.thehindubusinessline.com/economy/agri-business/timeline-for-duty-free-raw-sugar-imports-extended-till-march-2027/article71741830.ece",
+       "date": "2026-12-30",
+       "title": "Restaurant bankruptcies hit record high in 2026",
+       "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+       "source": "Business News"
+      }
+     ],
+     "story": {
+      "id": "business-indian-automotive-industry-annual-growth",
+      "title": "Indian Automotive Industry Annual Growth",
+      "so_far": "The Indian automotive market has seen steady growth as manufacturers expand their dealer networks and introduce new models to meet rising consumer demand. Major players in both the four-wheeler and two-wheeler segments are competing to increase their market share through aggressive expansion in both tier-1 and smaller cities.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Skoda Auto India reported record annual sales for 2026, driven by an expanded dealer network.",
+        "link": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Kia India reached a sales milestone of 330,000 units in 2026.",
+        "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/kia-india-reports-record-sales-of-3-3-lakh-units-in-2026-seltos-sales-jump-83/articleshow/137218335.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Mahindra & Mahindra saw strong double-digit growth in its December 2026 sales figures.",
+        "link": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Honda recorded 6% growth in December, reinforcing its position in the Indian two-wheeler market.",
+        "link": "https://www.thehindubusinessline.com/companies/honda-motorcycle-scooter-india-posts-6-growth-in-december-sales/article71879572.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "456e3105afa0",
+     "title": "M&M reports 29% growth in December sales at 1.11 lakh units",
+     "link": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2027-01-01T06:45:25+00:00",
+     "summary": "Mahindra & Mahindra (M&M) recorded a 29% increase in total sales for December 2026, reaching 111,000 units. Domestic passenger vehicle sales specifically grew by 23% year-over-year.",
+     "explain": "Mahindra & Mahindra is a leading Indian multinational automotive manufacturing corporation. Strong monthly sales reports often influence stock market performance, as they provide evidence of sustained demand for the company's vehicle lineup.",
+     "related": [],
+     "story": {
+      "id": "business-indian-automotive-industry-annual-growth",
+      "title": "Indian Automotive Industry Annual Growth",
+      "so_far": "The Indian automotive market has seen steady growth as manufacturers expand their dealer networks and introduce new models to meet rising consumer demand. Major players in both the four-wheeler and two-wheeler segments are competing to increase their market share through aggressive expansion in both tier-1 and smaller cities.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Skoda Auto India reported record annual sales for 2026, driven by an expanded dealer network.",
+        "link": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Kia India reached a sales milestone of 330,000 units in 2026.",
+        "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/kia-india-reports-record-sales-of-3-3-lakh-units-in-2026-seltos-sales-jump-83/articleshow/137218335.cms",
+        "source": "Economic Times"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Mahindra & Mahindra saw strong double-digit growth in its December 2026 sales figures.",
+        "link": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Honda recorded 6% growth in December, reinforcing its position in the Indian two-wheeler market.",
+        "link": "https://www.thehindubusinessline.com/companies/honda-motorcycle-scooter-india-posts-6-growth-in-december-sales/article71879572.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "79a7d85b5abe",
+     "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty erase early losses as auto stocks gain",
+     "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2027-01-01T08:39:04+00:00",
+     "summary": "Indian stock markets rebounded from initial losses on January 1, 2027, driven by gains in the automotive sector following positive year-end sales reports.",
+     "explain": "The Sensex and Nifty are the primary benchmark indices for the Bombay Stock Exchange (BSE) and the National Stock Exchange (NSE). When auto stocks gain, it often signals investor confidence in consumer demand, which can help pull up the broader index.",
+     "related": [
+      {
+       "date": "2026-12-22",
+       "title": "Sensex today | Stock Market Live: Sensex crashes 1,000 pts, Nifty down 1%, trades below 25,300; Nifty Bank falls 1%",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-22nd-december-2026/article71842764.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-12-23",
+       "title": "Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-12-24",
+       "title": "Sensex today | Stock Market Live: Sensex drops 700 pts, Nifty slips near 25,300; Airtel, Unilever lead losers",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-12-28",
+       "title": "Sensex today | Stock Market Live: Sensex rises 150 pts, Nifty crosses 25,300 in volatile trade",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-12-30",
+       "title": "Sensex today | Stock Market Live: Sensex down 400 pts, Nifty trades at 25,116.40; BSE, Jio Finance top losers",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece",
+       "source": "Business News Today: Latest Business New"
+      },
+      {
+       "date": "2026-12-31",
+       "title": "Sensex today | Stock Market Live: Sensex surges 510 points, Nifty gains 150 points",
+       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
        "source": "Business News Today: Latest Business New"
       }
      ],
      "story": {
-      "id": "business-duty-free-cotton-import-extension",
-      "title": "Duty-Free Cotton Import Extension",
-      "so_far": "The Indian textile industry frequently relies on imported cotton to manage supply volatility and ensure cost competitiveness in global markets. Periodic duty exemptions are used by the government to stabilize domestic raw material prices and support manufacturing output.",
+      "id": "business-indian-stock-market-trends",
+      "title": "Indian Stock Market Trends",
+      "so_far": "The Indian stock market, represented by indices like the Sensex and Nifty, frequently fluctuates based on macroeconomic data, corporate earnings, and sectoral performance. Investors closely monitor the interplay between major industries and index stability.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "The deadline for duty-free cotton imports was extended to June 30, 2027, to support the textile and apparel sectors.",
-        "link": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+        "date": "2026-10-28",
+        "text": "Infosys shares dropped 1.4% after the company lowered its fiscal year 2027 revenue outlook, contrasting with a broader surge in smallcap stocks.",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-october-2026/article71631075.ece",
         "source": "Business News Today: Latest Business New"
        },
        {
-        "date": "2026-12-31",
-        "text": "Customs duty exemptions for cotton imports have been extended, providing continued relief to the textile industry.",
-        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
+        "date": "2026-11-03",
+        "text": "Market participants are preparing for a positive opening fueled by global geopolitical and election trends.",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3-november-2026/article71657258.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-12",
+        "text": "The Sensex and Nifty are trading cautiously while market participants anticipate the upcoming inflation report.",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-12-november-2026/article71689385.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-12",
+        "text": "Investors are tracking specific market movements driven by institutional placements and corporate management changes at companies like Bajaj Finance and Tata Power.",
+        "link": "https://www.thehindubusinessline.com/markets/buzzing-stocks-bajaj-finance-tata-power-adani-enterprises-sandur-manganese-alivus-life-aurobindo-pharma/article71692162.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2026-11-16",
+        "text": "Markets are showing resilience driven by corporate earnings and foreign buying, counterbalancing global uncertainties.",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16th-november-2026/article71705118.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Auto stocks led a market recovery on the first trading day of 2027.",
+        "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+        "source": "Business News Today: Latest Business New"
+       }
+      ]
+     }
+    },
+    {
+     "id": "1cf6010a872a",
+     "title": "Honda Motorcycle & Scooter India posts 6% growth in December sales",
+     "link": "https://www.thehindubusinessline.com/companies/honda-motorcycle-scooter-india-posts-6-growth-in-december-sales/article71879572.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2027-01-01T08:35:32+00:00",
+     "summary": "Honda Motorcycle & Scooter India reported a 6% growth in sales for December 2026, dispatching 475,000 units.",
+     "explain": "Two-wheelers are the most common mode of transport in India, and Honda is a market leader in this segment. Tracking their dispatch numbers (the count of vehicles sent from factories to dealers) provides insight into production efficiency and retail readiness.",
+     "related": [],
+     "story": {
+      "id": "business-indian-automotive-industry-annual-growth",
+      "title": "Indian Automotive Industry Annual Growth",
+      "so_far": "The Indian automotive market has seen steady growth as manufacturers expand their dealer networks and introduce new models to meet rising consumer demand. Major players in both the four-wheeler and two-wheeler segments are competing to increase their market share through aggressive expansion in both tier-1 and smaller cities.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Skoda Auto India reported record annual sales for 2026, driven by an expanded dealer network.",
+        "link": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
+        "source": "Business News Today: Latest Business New"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "Kia India reached a sales milestone of 330,000 units in 2026.",
+        "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/kia-india-reports-record-sales-of-3-3-lakh-units-in-2026-seltos-sales-jump-83/articleshow/137218335.cms",
         "source": "Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "e2de5e0bf038",
-     "title": "Govt extends customs duty exemption on cotton imports",
-     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
-     "source": "Economic Times",
-     "published": "2026-12-31T16:04:02+00:00",
-     "summary": "The government has extended the customs duty exemption on cotton imports, consistent with the extension until June 30, 2027.",
-     "explain": "Customs duties are taxes levied on goods imported from abroad. An exemption allows companies to bring these goods into the country without paying the usual tax. This is a common policy tool used to lower manufacturing costs when domestic supply of a raw material is constrained.",
-     "related": [],
-     "story": {
-      "id": "business-duty-free-cotton-import-extension",
-      "title": "Duty-Free Cotton Import Extension",
-      "so_far": "The Indian textile industry frequently relies on imported cotton to manage supply volatility and ensure cost competitiveness in global markets. Periodic duty exemptions are used by the government to stabilize domestic raw material prices and support manufacturing output.",
-      "timeline": [
+       },
        {
-        "date": "2026-12-31",
-        "text": "The deadline for duty-free cotton imports was extended to June 30, 2027, to support the textile and apparel sectors.",
-        "link": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+        "date": "2027-01-01",
+        "text": "Mahindra & Mahindra saw strong double-digit growth in its December 2026 sales figures.",
+        "link": "https://www.thehindubusinessline.com/companies/mm-reports-29-growth-in-december-sales-at-111-lakh-units/article71879274.ece",
         "source": "Business News Today: Latest Business New"
        },
        {
-        "date": "2026-12-31",
-        "text": "Customs duty exemptions for cotton imports have been extended, providing continued relief to the textile industry.",
-        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
-        "source": "Economic Times"
+        "date": "2027-01-01",
+        "text": "Honda recorded 6% growth in December, reinforcing its position in the Indian two-wheeler market.",
+        "link": "https://www.thehindubusinessline.com/companies/honda-motorcycle-scooter-india-posts-6-growth-in-december-sales/article71879572.ece",
+        "source": "Business News Today: Latest Business New"
        }
       ]
      }
     },
     {
-     "id": "c8fb7f160914",
-     "title": "Musk gives 9.2 million children $300 in SpaceX shares",
-     "link": "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
-     "source": "Economic Times",
-     "published": "2026-12-31T16:59:30+00:00",
-     "summary": "Elon Musk has distributed $300 worth of SpaceX shares to 9.2 million children.",
-     "explain": "SpaceX is a private aerospace company, meaning its shares are not traded on public stock exchanges. By gifting these shares, Musk is distributing equity in his private company, which is an unusual move for high-net-worth individuals.",
+     "id": "9283a9139d43",
+     "title": "Tamil Nadu CM Vijay seeks ₹8,000-crore aid from Centre to tackle drought across 38 districts",
+     "link": "https://www.thehindubusinessline.com/news/national/tamil-nadu-cm-vijay-seeks-8000-crore-aid-from-centre-to-tackle-drought-across-38-districts/article71879583.ece",
+     "source": "Business News Today: Latest Business New",
+     "published": "2027-01-01T08:35:20+00:00",
+     "summary": "Tamil Nadu Chief Minister Vijay has requested ₹8,000 crore in aid from the central government to address drought conditions across 38 districts. The funds are designated for water supply, farmer relief, and extended rural employment programs.",
+     "explain": "Drought relief involves government intervention to manage limited water resources and provide financial buffers for farmers whose crops have failed. The request for '50 additional days of employment' refers to an expansion of the MGNREGA program, a government scheme that guarantees 100 days of work to rural households.",
      "related": [],
      "story": {
-      "id": "business-musk-spacex-share-distribution",
-      "title": "Musk SpaceX Share Distribution",
-      "so_far": "Elon Musk is a prominent entrepreneur known for leading SpaceX and Tesla. His actions often involve unconventional wealth management and high-profile philanthropic or symbolic gestures that garner significant media attention.",
+      "id": "business-tamil-nadu-drought-relief-efforts",
+      "title": "Tamil Nadu Drought Relief Efforts",
+      "so_far": "Tamil Nadu periodically faces severe water scarcity due to irregular monsoons, which negatively impacts its agrarian economy. Drought mitigation has become a recurring political and economic priority for the state leadership.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Elon Musk distributed a total of $2.76 billion worth of SpaceX shares to millions of children.",
-        "link": "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
-        "source": "Economic Times"
+        "date": "2027-01-01",
+        "text": "The state government of Tamil Nadu has requested federal financial assistance to combat widespread drought.",
+        "link": "https://www.thehindubusinessline.com/news/national/tamil-nadu-cm-vijay-seeks-8000-crore-aid-from-centre-to-tackle-drought-across-38-districts/article71879583.ece",
+        "source": "Business News Today: Latest Business New"
        }
       ]
      }
     },
     {
-     "id": "fd9c0ba09ddf",
-     "title": "Editorial. Hope amidst chaos",
-     "link": "https://www.thehindubusinessline.com/opinion/editorial/hope-amidst-chaos/article71876715.ece",
+     "id": "3b6706497c73",
+     "title": "12 grapes, ₹1 lakh gold coin: India’s quirky New Year’s Eve shopping trends",
+     "link": "https://www.thehindubusinessline.com/news/variety/12-grapes-1-lakh-gold-coin-indias-quirky-new-years-eve-shopping-trends/article71879558.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:59:21+00:00",
-     "summary": "A business editorial suggests that the economic challenges faced throughout the past year may be easing as the world enters 2027.",
-     "explain": "An editorial is an opinion piece written by the publication's editors rather than an objective news reporter. It reflects the outlet's perspective on broader trends, such as the hope that economic volatility is stabilizing.",
+     "published": "2027-01-01T08:33:42+00:00",
+     "summary": "Quick-commerce platforms in India saw increased demand for luxury and traditional items during New Year’s Eve, alongside a notable rise in customer tipping.",
+     "explain": "Quick-commerce represents a shift in retail where convenience is the premium service. The mention of 'quirky' trends refers to the platforms' ability to capture data on consumer micro-behaviors, such as purchasing gold coins or specific festive goods at the last minute.",
      "related": [],
      "story": {
-      "id": "business-economic-outlook-for-2027",
-      "title": "Economic Outlook for 2027",
-      "so_far": "The global economy has dealt with high inflation, interest rate hikes, and geopolitical instability throughout the mid-2020s. Analysts and market participants are closely monitoring these trends to forecast business growth and investment stability.",
+      "id": "business-quick-commerce-holiday-shopping-trends",
+      "title": "Quick-Commerce Holiday Shopping Trends",
+      "so_far": "Quick-commerce, the rapid delivery of groceries and small items, has exploded in popularity in urban India. Platforms are increasingly competing by offering a wider array of products, from household staples to high-end gifts, for delivery within minutes.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Market commentary indicates a cautiously optimistic outlook for the global business environment as the new year begins.",
-        "link": "https://www.thehindubusinessline.com/opinion/editorial/hope-amidst-chaos/article71876715.ece",
+        "date": "2027-01-01",
+        "text": "Data shows a surge in high-value and symbolic purchases via quick-commerce apps during the end-of-year festive period.",
+        "link": "https://www.thehindubusinessline.com/news/variety/12-grapes-1-lakh-gold-coin-indias-quirky-new-years-eve-shopping-trends/article71879558.ece",
         "source": "Business News Today: Latest Business New"
        }
       ]
      }
     },
     {
-     "id": "21724d8cae09",
-     "title": "Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO",
-     "link": "https://www.thehindubusinessline.com/markets/baroda-bnp-paribas-mf-mops-up-828-cr-via-balanced-hybrid-nfo/article71876308.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:52:01+00:00",
-     "summary": "Baroda BNP Paribas Mutual Fund raised ₹828 crore through a new balanced hybrid investment fund.",
-     "explain": "A Balanced Hybrid fund invests in both stocks (equities) and bonds (debt), aiming to balance the high growth potential of stocks with the safety of debt. B-30 cities refer to the top 30 geographical locations by assets under management in India, with locations outside these being 'beyond-30' (B-30), which are currently the target for growth in financial services.",
+     "id": "c314c6a92556",
+     "title": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+     "link": "https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html",
+     "source": "mint - companies",
+     "published": "2027-01-01T08:30:33+00:00",
+     "summary": "Tejas Networks has secured a $77 million international contract to supply 4G equipment and services starting in FY28. This deal comes amid significant historical volatility in the company’s stock price.",
+     "explain": "A base station is a piece of networking hardware that allows mobile devices to connect to a cellular network. Securing international deals is critical for Indian tech firms to diversify their revenue beyond domestic government contracts.",
      "related": [],
      "story": {
-      "id": "business-mutual-fund-investment-trends",
-      "title": "Mutual Fund Investment Trends",
-      "so_far": "The Indian mutual fund industry is experiencing rapid growth, driven by increasing financial literacy and participation from smaller cities. Investment houses frequently launch New Fund Offers (NFOs) to capture this rising appetite for market-linked savings.",
+      "id": "business-tejas-networks-international-expansion",
+      "title": "Tejas Networks International Expansion",
+      "so_far": "Tejas Networks is an Indian optical and data networking products company. Like many tech hardware firms, it has faced fluctuating market interest as it balances R&D investment with competitive bidding for international infrastructure projects.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Baroda BNP Paribas saw significant retail participation in its latest fund launch, with nearly half of the investors coming from tier-2 and tier-3 cities.",
-        "link": "https://www.thehindubusinessline.com/markets/baroda-bnp-paribas-mf-mops-up-828-cr-via-balanced-hybrid-nfo/article71876308.ece",
-        "source": "Business News Today: Latest Business New"
+        "date": "2027-01-01",
+        "text": "Tejas Networks won a $77 million contract, providing a potential boost after a period of stock decline.",
+        "link": "https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html",
+        "source": "mint - companies"
        }
       ]
      }
     },
     {
-     "id": "d6c67bbcf7ff",
-     "title": "Stress in rural India",
-     "link": "https://www.thehindubusinessline.com/data-stories/visually/stress-in-rural-india/article71877671.ece",
+     "id": "7f8453c443b4",
+     "title": "Northern Arc Capital targets AUM growth of over 25%, bets on D2C lending",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/northern-arc-capital-targets-aum-growth-of-over-25-bets-on-d2c-lending/article71879527.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:51:21+00:00",
-     "summary": "Low reservoir levels are creating significant stress for rural India, potentially impacting future agricultural yields.",
-     "explain": "The 'rabi' crop is the agricultural season for crops sown in winter and harvested in spring. Reservoir storage refers to the water held in major man-made dams used for irrigation; low levels mean farmers have less water to rely on, which can lead to lower harvests and financial hardship for rural communities.",
+     "published": "2027-01-01T08:25:50+00:00",
+     "summary": "Northern Arc Capital plans to grow its Assets Under Management (AUM) by over 25% and aims to shift 70% of its lending to direct-to-customer (D2C) channels by FY27.",
+     "explain": "AUM (Assets Under Management) is a measure of the total market value of all financial assets a company manages. D2C lending allows the firm to bypass intermediaries, potentially increasing their profit margins and giving them more direct control over borrower relationships.",
      "related": [],
      "story": {
-      "id": "business-reservoir-levels-and-agricultural-risk",
-      "title": "Reservoir Levels and Agricultural Risk",
-      "so_far": "Water management is a recurring environmental and economic issue in India. Seasonal fluctuations and irrigation demand dictate the operational levels of reservoirs, which support both farming and urban water usage.",
+      "id": "business-northern-arc-capital-expansion",
+      "title": "Northern Arc Capital Expansion",
+      "so_far": "Northern Arc is a financial services platform that specializes in credit distribution. It has historically focused on institutional lending but is now evolving its business model to capture retail credit demand directly.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Strained reservoir levels are expected to negatively affect the upcoming rabi crop harvest.",
-        "link": "https://www.thehindubusinessline.com/data-stories/visually/stress-in-rural-india/article71877671.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Water storage in major reservoirs has fallen to 52% of national capacity, raising concerns about supply availability for the coming months.",
-        "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-reservoirs-storage-situation-turns-grim-as-water-level-drops-below-40-in-north-and-south/article71877425.ece",
+        "date": "2027-01-01",
+        "text": "Northern Arc Capital is pivoting its strategy to emphasize direct-to-customer lending to fuel AUM growth.",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/northern-arc-capital-targets-aum-growth-of-over-25-bets-on-d2c-lending/article71879527.ece",
         "source": "Business News Today: Latest Business New"
        }
       ]
      }
     },
     {
-     "id": "e2f9aaca0db7",
-     "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
-     "link": "https://www.thehindubusinessline.com/economy/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan/article71877193.ece",
+     "id": "ddcba605902b",
+     "title": "UPI transactions hit record 25.85 billion in December",
+     "link": "https://www.thehindubusinessline.com/money-and-banking/upi-transactions-hit-record-2585-billion-in-december/article71879523.ece",
      "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:50:22+00:00",
-     "summary": "Israel is taking steps to revive the India-Middle East-Europe Economic Corridor (IMEC) project.",
-     "explain": "IMEC is a proposed infrastructure network designed to reduce transport costs and time for goods moving between India, the Middle East, and Europe. It is seen as a strategic counterbalance to other regional logistics initiatives.",
+     "published": "2027-01-01T08:23:24+00:00",
+     "summary": "Unified Payments Interface (UPI) transactions reached a record 25.85 billion in December 2026, a 4.5% increase from the previous month.",
+     "explain": "UPI is an instant real-time payment system that facilitates inter-bank transactions by using a mobile interface. The steady growth in transaction volume is a key indicator of the 'digitization of the economy' in India.",
      "related": [],
      "story": {
-      "id": "business-reviving-imec-infrastructure-project",
-      "title": "Reviving IMEC Infrastructure Project",
-      "so_far": "The IMEC project was originally unveiled in 2023 as an ambitious plan to create a transit network linking Asia and Europe via rail and shipping lanes through the Middle East. Geopolitical tensions in the region have significantly delayed its implementation.",
+      "id": "business-upi-digital-payments-growth",
+      "title": "UPI Digital Payments Growth",
+      "so_far": "The UPI system, developed by the National Payments Corporation of India (NPCI), has revolutionized retail payments in India. Its ease of use and instant bank-to-bank transfers have made it the primary choice for everything from small street-vendor purchases to large online transactions.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "Israel has established a cabinet panel tasked with finalizing plans for the long-delayed IMEC project within four months.",
-        "link": "https://www.thehindubusinessline.com/economy/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan/article71877193.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a3be2914c0b0",
-     "title": "Institutional, foreign investors acquire 8% stake in TAC InfoSec",
-     "link": "https://www.thehindubusinessline.com/info-tech/institutional-foreign-investors-acquire-8-stake-in-tac-infosec/article71877377.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:47:33+00:00",
-     "summary": "Institutional and foreign investors have purchased an 8% stake in TAC InfoSec.",
-     "explain": "Institutional investors are large organizations, such as pension funds or insurance companies, that invest money on behalf of others. Their interest in a specific company usually signals confidence in the firm's growth potential or the strength of the industry it serves.",
-     "related": [],
-     "story": {
-      "id": "business-cybersecurity-investment-growth",
-      "title": "Cybersecurity Investment Growth",
-      "so_far": "Cybersecurity has become a top priority for businesses and governments globally due to the rise in digital infrastructure and data breaches. Companies specializing in digital protection are increasingly attracting venture capital and institutional funding.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Investors acquired an 8% stake in the cybersecurity firm TAC InfoSec, highlighting the sector's continued appeal.",
-        "link": "https://www.thehindubusinessline.com/info-tech/institutional-foreign-investors-acquire-8-stake-in-tac-infosec/article71877377.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "a786d1407e44",
-     "title": "DCB Bank detects cybersecurity incident, says no financial impact on customers",
-     "link": "https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:45:58+00:00",
-     "summary": "DCB Bank reported a cybersecurity incident, though confirmed that no financial data was affected.",
-     "explain": "A cybersecurity incident involves unauthorized access to computer systems. In the banking sector, such incidents are highly sensitive as they risk customer financial information. Even if no money is lost, the disclosure is required for transparency and to prevent future vulnerabilities.",
-     "related": [
-      {
-       "date": "2026-12-29",
-       "title": "Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected",
-       "link": "https://www.thehindubusinessline.com/money-and-banking/bandhan-bank-detects-cybersecurity-incident-says-banking-operations-remain-unaffected/article71867616.ece",
-       "source": "Business News Today: Latest Business New"
-      }
-     ],
-     "story": {
-      "id": "business-financial-sector-cybersecurity-risks",
-      "title": "Financial Sector Cybersecurity Risks",
-      "so_far": "Digital banking has expanded rapidly in India, but it has also increased the surface area for cyberattacks. The Reserve Bank of India (RBI) mandates strict reporting for any system breaches to protect consumer assets.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "DCB Bank is the latest Indian bank to disclose a cybersecurity breach, bringing the total number of reported cases in 2026 to 384.",
-        "link": "https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece",
-        "source": "Business News Today: Latest Business New"
-       }
-      ]
-     }
-    },
-    {
-     "id": "1ab96b414703",
-     "title": "India’s reservoirs’ storage situation turns grim as water level drops below 40% in North and South",
-     "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-reservoirs-storage-situation-turns-grim-as-water-level-drops-below-40-in-north-and-south/article71877425.ece",
-     "source": "Business News Today: Latest Business New",
-     "published": "2026-12-31T16:41:19+00:00",
-     "summary": "Major reservoir water levels in India have dropped significantly, falling below 40% in key northern and southern regions.",
-     "explain": "Reservoir levels are the amount of water stored behind a dam. When levels fall, it limits the water available for drinking and irrigation. This is a critical metric for economists as it often serves as a leading indicator for food inflation and rural economic distress.",
-     "related": [],
-     "story": {
-      "id": "business-reservoir-levels-and-agricultural-risk",
-      "title": "Reservoir Levels and Agricultural Risk",
-      "so_far": "Water management is a recurring environmental and economic issue in India. Seasonal fluctuations and irrigation demand dictate the operational levels of reservoirs, which support both farming and urban water usage.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Strained reservoir levels are expected to negatively affect the upcoming rabi crop harvest.",
-        "link": "https://www.thehindubusinessline.com/data-stories/visually/stress-in-rural-india/article71877671.ece",
-        "source": "Business News Today: Latest Business New"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Water storage in major reservoirs has fallen to 52% of national capacity, raising concerns about supply availability for the coming months.",
-        "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-reservoirs-storage-situation-turns-grim-as-water-level-drops-below-40-in-north-and-south/article71877425.ece",
+        "date": "2027-01-01",
+        "text": "UPI transactions hit a new all-time high in December 2026, continuing a trend of rapid digital adoption.",
+        "link": "https://www.thehindubusinessline.com/money-and-banking/upi-transactions-hit-record-2585-billion-in-december/article71879523.ece",
         "source": "Business News Today: Latest Business New"
        }
       ]
@@ -1937,370 +2312,302 @@
    "label": "Markets & Crypto",
    "articles": [
     {
-     "id": "c913ec2c9e0f",
-     "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-     "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-30T08:50:53+00:00",
-     "summary": "South Korea's antitrust regulator has blocked Naver Financial's $11 billion acquisition of the crypto exchange Dunamu. The move aims to prevent excessive market concentration in digital assets, search, and payments.",
-     "explain": "Antitrust regulators work to prevent single companies from becoming too dominant, as this can stifle competition and give them excessive influence over consumer prices and services. By blocking this merger, the South Korean government is attempting to ensure the digital asset market remains competitive and is not unfairly influenced by a dominant tech conglomerate.",
-     "related": [],
-     "story": {
-      "id": "markets-naver-acquisition-of-dunamu-blocked",
-      "title": "Naver Acquisition of Dunamu Blocked",
-      "so_far": "Naver Financial, the financial arm of the South Korean tech giant Naver, announced a massive $11.34 billion deal in late 2025 to acquire Dunamu, the operator of Upbit, one of South Korea's largest crypto exchanges. This deal faced intense scrutiny from regulators concerned about the combined company's potential to monopolize financial data, internet search, and digital currency services.",
-      "timeline": [
-       {
-        "date": "2026-12-30",
-        "text": "South Korea's antitrust regulator has blocked Naver Financial's $11 billion acquisition of the crypto exchange Dunamu. The move aims to prevent excessive market concentration in digital assets, search, and payments.",
-        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "be793d71c697",
-     "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-     "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-30T07:44:17+00:00",
-     "summary": "South Korean regulators blocked Naver Financial's attempt to acquire the operator of the Upbit crypto exchange, citing anti-competition concerns.",
-     "explain": "The FTC (Fair Trade Commission) is a regulatory body that enforces competition laws. They block mergers if they believe a single company will gain too much power and stop other companies from competing fairly.",
-     "related": [],
-     "story": {
-      "id": "markets-south-korea-crypto-market-regulation",
-      "title": "South Korea Crypto Market Regulation",
-      "so_far": "Upbit is one of South Korea's largest cryptocurrency exchanges. The South Korean government has been increasingly focused on preventing monopolies in the growing fintech and crypto space to protect market competition.",
-      "timeline": [
-       {
-        "date": "2026-12-30",
-        "text": "The FTC rejected the merger, stating it would hurt competition across crypto trading, payments, and stablecoin markets.",
-        "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "14e14701548e",
-     "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-     "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-31T17:32:01+00:00",
-     "summary": "Bitcoin struggles to maintain the $50,000 price level as US stock markets experience a year-end decline.",
-     "explain": "A psychological level like $50,000 is a price point where traders often feel more confident or nervous, creating a barrier that is difficult for a currency to move past. When investors are anxious about future economic conditions, they often sell off 'risk assets' like Bitcoin and stocks simultaneously, leading to the collective price drop seen at year's end.",
-     "related": [],
-     "story": {
-      "id": "markets-bitcoin-long-term-market-outlook",
-      "title": "Bitcoin Long-term Market Outlook",
-      "so_far": "Bitcoin is a decentralized digital currency often referred to as 'digital gold' due to its fixed supply. Investors debate its role in portfolios, with proponents citing its potential for high growth and detractors pointing to its extreme price volatility and lack of intrinsic industrial value.",
-      "timeline": [
-       {
-        "date": "2026-12-21",
-        "text": "Rising geopolitical instability and expectations of a January interest rate hike have pressured Bitcoin, pushing it toward the $45,000 level.",
-        "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-21",
-        "text": "Analysts identify five key pressures—including US rate hikes and shifting interest toward quantum computing and AI—as the primary catalysts for the current Bitcoin sell-off.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-22",
-        "text": "Bitcoin is facing pressure from a broader tech market slump and significant outflows from investment vehicles.",
-        "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-24",
-        "text": "Bitcoin is testing the $50,000 level amid easing international tensions, despite concerns over light trading activity during the Christmas period.",
-        "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-25",
-        "text": "Despite hitting the $50,000 mark, analytical data indicates that the recent sell-off cycle may not have reached its bottom.",
-        "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-27",
-        "text": "An anecdotal report highlights individual investors moving savings into Bitcoin as a 'Plan B' asset during market uncertainty.",
-        "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-28",
-        "text": "Bitcoin is heading toward back-to-back annual losses, coinciding with a broader decline in gold performance.",
-        "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-28",
-        "text": "Bitcoin price action is currently being tempered by rising geopolitical uncertainty and a strong U.S. dollar.",
-        "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-28",
-        "text": "The company has suspended its Bitcoin acquisition strategy, opting instead to repurchase $243 million in preferred shares.",
-        "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-29",
-        "text": "Institutional inflows into Bitcoin ETFs have remained strong, with total annual withdrawals representing only a fraction of the initial investment since launch.",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-30",
-        "text": "Bitcoin is seeing price fluctuations as markets await clues from the Federal Reserve regarding monetary policy for early 2027.",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "Bitcoin is testing the $50,000 support level amidst a broader year-end slump in US equity markets.",
-        "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "4a27c7d607b5",
-     "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-     "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-31T16:59:29+00:00",
-     "summary": "A prominent researcher has warned that certain Ethereum privacy protocols are vulnerable to potential draining of funds.",
-     "explain": "A 'privacy protocol' is a software layer built on top of a blockchain to hide the identity of senders and receivers. If a flaw is found in the underlying math (the 'elliptic curve'), hackers could theoretically exploit the code to bypass security and withdraw the funds held in the protocol's liquidity pool.",
-     "related": [],
-     "story": {
-      "id": "markets-ethereum-privacy-protocol-vulnerability",
-      "title": "Ethereum Privacy Protocol Vulnerability",
-      "so_far": "Ethereum is the second-largest blockchain network, famous for 'smart contracts' that execute automatically. Privacy protocols on the network allow users to obscure their transaction history, but these tools often rely on complex mathematical formulas—like elliptic curves—that can contain hidden bugs.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Ethereum researcher Justin Drake alerted users to potential security flaws in pools utilizing the BN254 elliptic curve, warning that millions in assets could be at risk.",
-        "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "7776ec06fbe6",
-     "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
-     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-31T16:43:31+00:00",
-     "summary": "A review of the 2026 US market highlights specific stocks that generated massive returns for investors.",
-     "explain": "Wealth-creator stocks are companies whose share prices have grown significantly over a specific period, often due to exceeding earnings expectations or leading their industry in innovation. Investors track these lists to understand which sectors, such as AI or energy, were most profitable during the year.",
-     "related": [],
-     "story": {
-      "id": "markets-top-us-wealth-creator-stocks",
-      "title": "Top US Wealth-Creator Stocks",
-      "so_far": "The US stock market is the world's largest, driven by major indices like the S&P 500 and the Nasdaq. In any given year, a mix of established tech giants and smaller, high-growth firms compete for capital, with returns varying wildly based on industry trends, interest rate policies, and corporate innovation.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "Analysts identify the top-performing US stocks of 2026, with some companies yielding returns as high as 760%.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "df08658f56a3",
-     "title": "Dollar may wrong-foot bears again in 2027, say investors",
-     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-31T15:07:10+00:00",
-     "summary": "Investors expect the US dollar to remain strong in 2027 despite some market predictions of weakness.",
-     "explain": "When the Federal Reserve raises interest rates, the dollar becomes more attractive to global investors because they can earn a higher return on dollar-based investments like US bonds. 'Wrong-footing the bears' means the market anticipated the dollar would fall, but the opposite occurred, causing losses for those who bet against it.",
-     "related": [],
-     "story": {
-      "id": "markets-global-currency-market-trends",
-      "title": "Global Currency Market Trends",
-      "so_far": "The value of currencies like the yuan is influenced by national economic health and global trade sentiment. When investors lose 'risk appetite,' they often sell assets in emerging markets or currencies considered riskier and move capital into the US dollar, which is viewed as a safer, more stable store of value.",
-      "timeline": [
-       {
-        "date": "2026-12-01",
-        "text": "Gold continues to trade lower due to the strengthening US dollar.",
-        "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-02",
-        "text": "Gold prices are facing downward pressure as a stronger US dollar attracts investors, diverting capital away from non-yielding assets.",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-06",
-        "text": "Emerging market investors are bucking the traditional trend of fleeing to the US dollar despite expectations of tightening US monetary policy.",
-        "link": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-08",
-        "text": "The Indian rupee has strengthened to a one-week high, supported by robust foreign institutional inflows into local stocks.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-09",
-        "text": "Gold prices are being supported by a decline in Treasury yields even as the Federal Reserve maintains a cautious stance on interest rates.",
-        "link": "https://www.livemint.com/market/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes-11796860560199.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-14",
-        "text": "The dollar is gaining value as a defensive measure ahead of global policy announcements.",
-        "link": "https://www.livemint.com/market/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-11797211717386.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-16",
-        "text": "Precious metals on Indian exchanges (MCX) dropped as traders reacted to the prospect of higher interest rates in the United States.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-19",
-        "text": "The yen strengthened following a Bank of Japan rate hike, but the U.S. dollar index maintained its longest weekly growth streak since 2023.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-21",
-        "text": "The dollar holds steady near 21-month highs as investors focus on upcoming US core PCE data and central bank minutes.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
-        "source": "Markets-Economic Times"
-       },
-       {
-        "date": "2026-12-22",
-        "text": "WGC forecasts suggest gold's future price will be heavily contingent on central bank policies and the strength of the US dollar in 2027.",
-        "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year-11797952246826.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-25",
-        "text": "Chinese stocks have wiped out all gains made following a recent government pledge of support, as investors remain skeptical of effective policy execution.",
-        "link": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
-        "source": "mint - markets"
-       },
-       {
-        "date": "2026-12-31",
-        "text": "The dollar maintained strength throughout 2026 due to higher interest rates, and analysts expect this trend to continue into 2027 as the Federal Reserve hints at further hikes.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
-        "source": "Markets-Economic Times"
-       }
-      ]
-     }
-    },
-    {
-     "id": "22db1cc2fc38",
-     "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
-     "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+     "id": "e9efd986734f",
+     "title": "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
+     "link": "https://www.livemint.com/market/stock-market-news/newly-listed-small-cap-pharma-stock-ujin-pharma-rebounds-18-after-10-crash-in-previous-session-11798790483633.html",
      "source": "mint - markets",
-     "published": "2026-12-31T14:55:00+00:00",
-     "summary": "Indian pharmaceutical stocks outperformed other sectors in 2026, citing strong domestic and global demand.",
-     "explain": "Pharma is often considered a 'defensive' sector because people require medicine regardless of whether the economy is doing well or poorly. A 'weight-loss drug' boom refers to the recent global surge in demand for medical treatments for obesity, which has become a major revenue driver for pharmaceutical companies.",
-     "related": [],
-     "story": {
-      "id": "markets-indian-pharma-market-performance",
-      "title": "Indian Pharma Market Performance",
-      "so_far": "The Indian pharmaceutical industry is often called the 'pharmacy of the world' due to its massive production of generic medicines. In recent years, Indian firms have moved beyond simple generics into complex, high-margin research and development to compete globally.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "The Nifty Pharma index concluded 2026 with a 38.5% gain, driven by successful weight-loss drug launches and a shift in global supply chains.",
-        "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
-        "source": "mint - markets"
-       }
-      ]
-     }
-    },
-    {
-     "id": "78f7a83e386d",
-     "title": "Here’s what happened in crypto today",
-     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph.com News",
-     "published": "2026-12-31T14:10:18+00:00",
-     "summary": "Daily overview of crypto trends and regulatory updates provided by industry news sources.",
-     "explain": "DeFi stands for 'Decentralized Finance,' which uses blockchain technology to provide financial services like lending and trading without a traditional bank. 'Web3' refers to the next version of the internet built on decentralization principles.",
-     "related": [],
-     "story": {
-      "id": "markets-daily-cryptocurrency-market-summary",
-      "title": "Daily Cryptocurrency Market Summary",
-      "so_far": "Cryptocurrency markets are notoriously active 24/7, with constant developments in regulation, blockchain technology, and decentralized finance (DeFi). Investors rely on daily summaries to keep track of the volatile and fast-moving nature of these digital assets.",
-      "timeline": [
-       {
-        "date": "2026-12-31",
-        "text": "This article serves as a routine recap of the significant regulatory, DeFi, and price-movement events occurring in the crypto space on the final day of 2026.",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News"
-       }
-      ]
-     }
-    },
-    {
-     "id": "d1d33fde04b4",
-     "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
-     "link": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
-     "source": "mint - markets",
-     "published": "2026-12-31T14:01:45+00:00",
-     "summary": "Crypto-related thefts hit a record $9 billion in 2026, heavily skewed by the Binance hack.",
-     "explain": "A 'heist' in the crypto world occurs when hackers identify a vulnerability in an exchange's security code or an 'admin key' to transfer funds to their own wallets. Because crypto transactions are generally irreversible, these assets are often permanently lost, leading to significant market volatility.",
+     "published": "2027-01-01T08:29:07+00:00",
+     "summary": "A newly listed small-cap pharmaceutical stock experienced a volatile session, rebounding 18% after a 10% decline in the previous session.",
+     "explain": "A 'small-cap' stock is a company with a smaller total market value, often considered riskier than established 'blue-chip' companies. When a stock rebounds after a crash, it means the price recovered quickly from a sharp drop. This volatility is common in small-cap stocks because there is often less information and lower trading volume keeping the price stable.",
      "related": [
       {
-       "date": "2026-11-02",
-       "title": "North Korea Denies Role in $6.3 Billion Binance Crypto Heist",
-       "link": "https://www.livemint.com/market/north-korea-denies-role-in-6-3-billion-binance-crypto-heist-11793662674891.html",
+       "date": "2026-12-01",
+       "title": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+       "link": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-07",
+       "title": "Small-cap stock under ₹50 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
+       "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-17",
+       "title": "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
+       "link": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-30",
+       "title": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
+       "link": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-crash-9-whats-driving-pharma-stock-lower-today-after-multibagger-return-of-135-in-2026-11798615613659.html",
        "source": "mint - markets"
       }
      ],
      "story": {
-      "id": "markets-2026-crypto-hack-statistics",
-      "title": "2026 Crypto Hack Statistics",
-      "so_far": "The cryptocurrency industry has faced persistent security issues as exchanges and bridges (which move funds between chains) become primary targets for state-sponsored or organized criminal hackers. 2025 and 2026 saw massive fluctuations in how much capital was stolen.",
+      "id": "markets-small-cap-market-volatility",
+      "title": "Small-Cap Market Volatility",
+      "so_far": "Small-cap stocks represent companies with relatively small market capitalizations. They are frequently characterized by higher volatility and thinner trading volumes compared to large-cap companies, often leading to rapid price swings based on speculative news or retail investor activity.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "While individual smaller attacks decreased in frequency, total losses to crypto hacks reached an all-time record of $9.06 billion in 2026, primarily due to the Binance breach.",
-        "link": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+        "date": "2026-12-23",
+        "text": "The stock surged nearly 14% to ₹549.50, outperforming the major Nifty and Sensex indices.",
+        "link": "https://www.livemint.com/market/stock-market-news/up-10-in-a-month-why-small-cap-energy-stock-jindal-drilling-and-industries-is-rising-13-despite-sensex-nifty-fall-11798008759309.html",
+        "source": "mint - markets"
+       },
+       {
+        "date": "2027-01-01",
+        "text": "The unnamed small-cap pharma stock saw an intraday high of ₹228.54 following its recent listing.",
+        "link": "https://www.livemint.com/market/stock-market-news/newly-listed-small-cap-pharma-stock-ujin-pharma-rebounds-18-after-10-crash-in-previous-session-11798790483633.html",
         "source": "mint - markets"
        }
       ]
      }
     },
     {
-     "id": "dbd953798a5f",
-     "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
-     "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
-     "source": "Markets-Economic Times",
-     "published": "2026-12-31T13:22:16+00:00",
-     "summary": "Adani Group stocks showed mixed performance in 2026, with a net gain in group market capitalization.",
-     "explain": "Market capitalization is the total dollar value of a company's outstanding shares of stock. When a large group has mixed performance, it means that while some subsidiaries are growing rapidly due to successful projects, others might be struggling with debt, regulatory scrutiny, or operational delays.",
-     "related": [],
+     "id": "d428f2b1d6a7",
+     "title": "Star Cement shares rally 14% after recent crash, biggest 1-day surge in over 5 years. What triggered the turnaround?",
+     "link": "https://www.livemint.com/market/stock-market-news/star-cement-shares-rally-14-after-recent-crash-biggest-1-day-surge-in-over-5-years-what-triggered-the-turnaround-11798788731286.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T07:47:04+00:00",
+     "summary": "Star Cement shares surged 14% on January 1, 2027, marking one of the stock's most significant single-day gains in five years.",
+     "explain": "A 14% surge is a massive move for a single day, indicating either high interest from buyers or a 'correction' where the price rises after being unfairly beaten down. The company, which produces cement, relies heavily on India's real estate and infrastructure sectors, so its stock price often mirrors the health of the broader construction industry.",
+     "related": [
+      {
+       "date": "2026-11-24",
+       "title": "Nvidia shares tumble 9% after biggest rally in over two decades as AI-related concerns return",
+       "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-tumble-9-after-biggest-rally-in-over-two-decades-as-ai-related-concerns-return-11795537721863.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-31",
+       "title": "Jeena Sikho Lifecare shares rally 18% after recent crash, biggest 1-day surge since June. What triggered the turnaround?",
+       "link": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-rally-18-after-recent-crash-biggest-1-day-surge-since-june-what-triggered-the-turnaround-11798701615958.html",
+       "source": "mint - markets"
+      }
+     ],
      "story": {
-      "id": "markets-adani-group-market-performance",
-      "title": "Adani Group Market Performance",
-      "so_far": "The Adani Group is a massive Indian conglomerate with interests ranging from infrastructure and ports to green energy and power generation. Its stocks are heavily watched by both domestic and international investors as a proxy for India's infrastructure development and corporate growth.",
+      "id": "markets-star-cement-market-rebound",
+      "title": "Star Cement Market Rebound",
+      "so_far": "Star Cement is an infrastructure-related company whose performance is tied to construction demand and industrial spending in India. The company faced a difficult 2026, seeing its market valuation drop significantly over the course of the year.",
       "timeline": [
        {
-        "date": "2026-12-31",
-        "text": "The Adani Group saw 2026 market capitalization grow by 12%, though performance was split: Adani Power and Adani Ports surged, while other group companies declined.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+        "date": "2027-01-01",
+        "text": "The stock gained 14% on the first day of 2027 after experiencing a 35% decline throughout 2026.",
+        "link": "https://www.livemint.com/market/stock-market-news/star-cement-shares-rally-14-after-recent-crash-biggest-1-day-surge-in-over-5-years-what-triggered-the-turnaround-11798788731286.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "8895dafb46c4",
+     "title": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
+     "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T07:43:28+00:00",
+     "summary": "Several major Indian companies have announced dividends, bonus issues, and stock splits for January 2027.",
+     "explain": "A 'dividend' is a payment made by a company to its shareholders from its profits. A 'stock split' divides existing shares into multiple smaller pieces, reducing the price per share but keeping total value the same. A 'bonus issue' provides free extra shares to existing owners. These actions are usually signs of a healthy, profitable company rewarding its investors.",
+     "related": [
+      {
+       "date": "2026-11-21",
+       "title": "Upcoming dividend, split, rights issue record dates next week, Nov 23-27: Pashupati Cotspin, Zee Ent, Varvee, and more",
+       "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-rights-issue-record-dates-next-week-nov-23-27-pashupati-cotspin-zee-ent-varvee-and-more-11795245232145.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": {
+      "id": "markets-january-2027-corporate-actions",
+      "title": "January 2027 Corporate Actions",
+      "so_far": "Corporate actions such as dividends, splits, and bonuses are events that impact a company's share price and number of shares outstanding. Investors track these 'record dates' to ensure they qualify for the benefits provided by the company.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Companies like TCS, IRCTC, and Sheetal Cool Products have scheduled various shareholder rewards and restructuring events for the month.",
+        "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "64b6c08f062d",
+     "title": "Hindustan Copper vs Vedanta vs Hindalco Industries: Best copper stock to buy in new year 2027? Here's what experts say",
+     "link": "https://www.livemint.com/market/stock-market-news/hindustan-copper-vs-vedanta-vs-hindalco-industries-best-copper-stock-to-buy-in-new-year-2027-heres-what-experts-say-11798785594779.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T07:28:54+00:00",
+     "summary": "Market analysts suggest that copper stocks, including Hindustan Copper and Hindalco, may be strong investment candidates for 2027.",
+     "explain": "A 'satellite allocation' refers to a small portion of an investment portfolio dedicated to higher-risk or high-growth assets, meant to supplement a core stable strategy. As the world builds more electric vehicles and green energy grids, the need for copper is expected to rise, making these stocks attractive to those betting on long-term industrial demand.",
+     "related": [],
+     "story": {
+      "id": "markets-copper-sector-investment-outlook",
+      "title": "Copper Sector Investment Outlook",
+      "so_far": "Copper is an essential industrial metal used in wiring, electronics, and green energy infrastructure. The demand for copper is closely tied to the global transition toward renewable energy and the expansion of electrical grids.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Experts identify copper stocks as a strategic 'satellite' allocation for diversified portfolios in the coming year.",
+        "link": "https://www.livemint.com/market/stock-market-news/hindustan-copper-vs-vedanta-vs-hindalco-industries-best-copper-stock-to-buy-in-new-year-2027-heres-what-experts-say-11798785594779.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "eb02f5042c6d",
+     "title": "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
+     "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T07:24:05+00:00",
+     "summary": "Bajel Projects shares rose 14% following the announcement of a new ₹350 crore order.",
+     "explain": "An 'order win' is a contract secured by a company to provide services or products. For a construction or project-based firm like Bajel, these orders are the lifeblood of their business, as they represent guaranteed future work and income. Markets usually react positively when a company proves it can keep winning business.",
+     "related": [],
+     "story": {
+      "id": "markets-bajel-projects-order-win",
+      "title": "Bajel Projects Order Win",
+      "so_far": "Bajel Projects is a small-cap firm often involved in power and infrastructure projects. News of significant orders is typically treated as a positive signal for future revenue growth, often leading to immediate buying pressure on the stock.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "The company secured a new contract worth ₹350 crore, driving the stock price up to ₹145.50.",
+        "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "39ce18101d7a",
+     "title": "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
+     "link": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T07:00:39+00:00",
+     "summary": "Hirect shares saw a 20% jump on high trading volumes, despite remaining down 53% from their 52-week high.",
+     "explain": "An 'upper circuit' is a safety mechanism on stock exchanges where trading is paused for a stock once it hits a certain percentage of gain to prevent extreme speculation. A 'multibagger' is a term for a stock that has grown several times its original investment value. The fact that it is down 53% despite the long-term gains highlights how volatile even successful growth stocks can be.",
+     "related": [
+      {
+       "date": "2026-12-18",
+       "title": "AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?",
+       "link": "https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": {
+      "id": "markets-hirect-market-performance",
+      "title": "Hirect Market Performance",
+      "so_far": "Hirect is considered a 'multibagger' stock—one that has delivered massive returns (436%) over a five-year period. Despite this, the stock has struggled significantly in the shorter term, losing over half its value from its yearly peak.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "The stock hit its 'upper circuit' limit on January 1, 2027, following a period of steep decline.",
+        "link": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "e64b7543116f",
+     "title": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
+     "link": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T06:47:55+00:00",
+     "summary": "Motilal Oswal projects 17% potential returns for Mrs Bectors Food Specialities as the company aims to double its revenue by 2031.",
+     "explain": "FMCG stands for 'Fast-Moving Consumer Goods,' which are everyday products like snacks and bread that sell quickly at relatively low prices. A 'CAGR' (Compound Annual Growth Rate) is the mean annual growth rate of an investment over a specified period. The company aims for mid-teen growth, meaning it expects its business to grow by roughly 15% each year.",
+     "related": [],
+     "story": {
+      "id": "markets-mrs-bectors-food-growth-outlook",
+      "title": "Mrs Bectors Food Growth Outlook",
+      "so_far": "Mrs Bectors Food is an FMCG (Fast-Moving Consumer Goods) company focused on bakery products. FMCG companies are generally considered defensive stocks because people tend to buy their products regardless of economic conditions.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Analysts have issued a positive outlook based on the company's long-term revenue targets and brand expansion strategy.",
+        "link": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
+        "source": "mint - markets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "039bcf0c338f",
+     "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
+     "source": "Markets-Economic Times",
+     "published": "2027-01-01T06:28:37+00:00",
+     "summary": "Investors are questioning whether Nvidia can recover in 2027 after a difficult year that saw its market value drop by $1.3 trillion.",
+     "explain": "Nvidia produces the most critical hardware for the AI revolution. When a stock 'wipes out' market value, it means the total worth of the company fell, which affects both institutional and retail investors. Investors are now weighing whether the AI market has peaked or if Nvidia still has room to grow despite government trade hurdles.",
+     "related": [],
+     "story": {
+      "id": "markets-nvidia-market-recovery-outlook",
+      "title": "Nvidia Market Recovery Outlook",
+      "so_far": "Nvidia has been a primary beneficiary of the AI boom, producing high-end chips that power major AI models. However, it has faced headwinds including U.S. government export restrictions on chips to China and intense competition from other silicon designers.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Following a 28% decline in 2026, market participants are monitoring if Nvidia can regain its previous record valuation.",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
         "source": "Markets-Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "7c8dace203ac",
+     "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+     "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+     "source": "Markets-Economic Times",
+     "published": "2027-01-01T06:13:51+00:00",
+     "summary": "Experts predict further tightening by the RBI in 2027, with the repo rate expected to climb to 6.5% or higher.",
+     "explain": "'Fixed income' markets refer to investments like government and corporate bonds that pay a set rate of interest. 'Tightening' refers to the central bank increasing interest rates to reduce the supply of money in the economy. This is a common strategy to fight inflation; as interest rates rise, bond yields (the interest paid to the holder) usually rise, too.",
+     "related": [],
+     "story": {
+      "id": "markets-india-fixed-income-market-outlook",
+      "title": "India Fixed Income Market Outlook",
+      "so_far": "The RBI uses the 'repo rate' (the rate at which it lends money to commercial banks) to control inflation. When the rate is high, borrowing becomes more expensive, which slows down the economy but helps curb rising prices.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "Market participants expect a period of high-interest rates before a 'prolonged pause' by the central bank.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+        "source": "Markets-Economic Times"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a11925669978",
+     "title": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
+     "link": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
+     "source": "mint - markets",
+     "published": "2027-01-01T06:06:11+00:00",
+     "summary": "Ujaas Energy, a multibagger stock, reached its 20% upper circuit on the first day of the year.",
+     "explain": "An 'upper circuit' is the maximum price a stock is allowed to rise to in one day before trading is stopped to manage volatility. A 'multibagger' is a stock that has grown significantly in price over a period of time. This company's massive rally is driven by the global transition toward renewable energy, where investors are betting that solar and green energy companies will be the winners of the future.",
+     "related": [
+      {
+       "date": "2026-12-02",
+       "title": "Multibagger small-cap stock hits 5% upper circuit despite fall in Sensex, Nifty; gives 142% YTD returns | Should you buy",
+       "link": "https://www.livemint.com/market/stock-market-news/multibagger-small-cap-stock-dee-development-hits-5-upper-circuit-despite-fall-in-sensex-nifty-gives-142-ytd-returns-11796194454644.html",
+       "source": "mint - markets"
+      },
+      {
+       "date": "2026-12-07",
+       "title": "Small-cap stock under ₹50 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
+       "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+       "source": "mint - markets"
+      }
+     ],
+     "story": {
+      "id": "markets-ujaas-energy-share-price-surge",
+      "title": "Ujaas Energy Share Price Surge",
+      "so_far": "Ujaas Energy operates in the renewable energy sector, which has been a major focus of recent industrial policy in India. The company has gained significant attention from retail investors due to its massive rally over the last few years.",
+      "timeline": [
+       {
+        "date": "2027-01-01",
+        "text": "The stock gained 20% in a single session, continuing a trend of high growth over the last three years.",
+        "link": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
+        "source": "mint - markets"
        }
       ]
      }
